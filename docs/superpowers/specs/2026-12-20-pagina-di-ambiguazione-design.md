@@ -66,7 +66,7 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 
 - Tre pulsanti uniti, senza intestazione, come quelli delle colonne: **Mezzitoni**, **Tratti**, **Silhouette** (partenza: Silhouette).
 - Resa scelta > al passaggio del mouse: Mezzitoni > tratto; Tratti > mezzitoni; Silhouette > mezzitoni.
-- **Oggetti già visti** (desktop e telefono): dopo aver aperto la scheda, l'oggetto resta in mezzitoni, qualunque resa sia scelta. Il segno resta nei giorni seguenti (salvato nel browser), senza tasto per azzerarlo.
+- Su desktop non c'è il segno dei "già visti": vale solo sul telefono.
 - Il filtro tassonomie del vecchio sito è tolto.
 
 ## Telefono
