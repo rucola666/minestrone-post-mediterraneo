@@ -52,7 +52,8 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 
 ### Colonne
 
-- Niente cursore. 4 densità come pallini cliccabili, con i tasti + e − come scorciatoia. Il cambio è animato.
+- Niente cursore. 4 densità come pallini cliccabili (2, 4, 6, 8; partenza 6), con i tasti + e − come scorciatoia. Il cambio è animato.
+- Griglia "a cascata" come nel sito di metà laboratorio: colonne di pari larghezza, ogni immagine con le sue proporzioni, nella colonna più corta. Su desktop una colonna non scende sotto i 140 px: le densità che non ci stanno sono spente.
 
 ### Ordina
 

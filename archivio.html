@@ -12,7 +12,14 @@
 <body>
   <!-- ARCHIVIO: area di Rocco. La "pagina di ambiguazione". -->
   <header class="testata">
-    <nav><a href="index.html">Home</a> · <a href="archivio.html" aria-current="page">Archivio</a></nav>
+    <div class="testata-titolo cornice">
+      <p class="t-display"><a href="index.html">Minestrone<br>Post-Mediterraneo</a></p>
+      <p class="t-testo">Un archivio collettivo degli scambi nel Mar Mediterraneo</p>
+    </div>
+    <nav class="schede-nav" aria-label="Sezioni">
+      <a href="index.html">01 Home</a>
+      <a href="archivio.html" aria-current="page">02 Archivio</a>
+    </nav>
   </header>
 
   <div class="ambiguazione">
@@ -45,7 +52,7 @@
 
     <main class="risultati">
       <p id="conta" class="t-didascalia conta-risultati" aria-live="polite"></p>
-      <ul id="griglia" class="griglia"></ul>
+      <div id="griglia" class="griglia"></div>
       <p id="vuoto" class="vuoto" hidden>Nessun risultato. Prova a togliere un tag.</p>
     </main>
   </div>

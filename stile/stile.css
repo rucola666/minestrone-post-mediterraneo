@@ -137,9 +137,24 @@ dialog { border: var(--bordo); border-radius: var(--raggio-grande); color: var(-
 .interruttore input[type="checkbox"] { accent-color: var(--nero); }
 .interruttore:has(input:checked) input[type="checkbox"] { accent-color: var(--carta); }
 
-/* ---------- Sito: testata ---------- */
-main { padding: 16px; }
-.testata { padding: 12px 16px; border-bottom: var(--bordo); }
-.testata nav a { text-decoration: none; font-weight: var(--peso-evidenza); }
-.testata nav a:hover, .testata nav a[aria-current="page"] { color: var(--stato); }
+/* ---------- Testata e menu delle sezioni (dalla bozza) ---------- */
+.cornice { border: var(--bordo); border-radius: var(--raggio-grande); }
+.testata-titolo a { text-decoration: none; }
+.schede-nav { border-bottom: var(--bordo); }
+.schede-nav a {
+  text-decoration: none; border: var(--bordo); border-bottom: 0; border-radius: var(--raggio) var(--raggio) 0 0;
+  font-weight: var(--peso-evidenza); font-size: 14px;
+}
+.schede-nav a:hover { color: var(--stato); }
+.schede-nav a[aria-current="page"] { background: var(--stato); color: var(--carta); border-color: transparent; } /* scheda attiva: niente filetto, testo nel grigio della carta */
+
+/* ---------- Sito: impaginazione della testata (dalla base.css dell'app) ---------- */
+:root { --margine: clamp(12px, 2.2vw, 28px); }
+main { padding: 16px var(--margine); }
+.testata { display: grid; gap: 10px; padding: var(--margine) var(--margine) 0; }
+.testata-titolo { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 24px; padding: 14px 16px; }
+.testata-titolo .t-testo { max-width: 24ch; text-align: right; }
+.schede-nav { display: flex; flex-wrap: wrap; margin-top: 6px; }
+.schede-nav a { padding: 9px 16px 8px; margin-right: -1.5px; }
+@media (max-width: 900px) { .testata-titolo .t-testo { text-align: left; } }
 .nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

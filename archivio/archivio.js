@@ -33,17 +33,23 @@ function disegna() {
   conta.textContent = `${risultati.length} ${risultati.length === 1 ? 'oggetto' : 'oggetti'} · ${nImmagini} ${nImmagini === 1 ? 'immagine' : 'immagini'}`;
   vuoto.hidden = risultati.length > 0;
 
+  // Griglia "a cascata" (come nel sito di metà laboratorio): colonne di pari larghezza, ogni immagine
+  // con le sue proporzioni, messa nella colonna più corta così l'ordine di lettura resta da sinistra a destra.
   const resa = stato.tratto ? 'tratto' : 'mezzitoni';
-  const caselle = [];
+  const n = colonneEffettive();
+  const colonne = Array.from({ length: n }, () => { const c = document.createElement('div'); c.className = 'colonna'; return c; });
+  const altezze = new Array(n).fill(0);
   for (const { oggetto, immagini } of risultati) {
     for (const id of immagini) {
-      const li = document.createElement('li');
+      const dati = oggetto.immagini.find((i) => i.id === id) ?? {};
+      const proporzione = dati.larghezza && dati.altezza ? dati.altezza / dati.larghezza : 1;
       const b = document.createElement('button');
       b.className = 'casella';
       b.dataset.uid = oggetto.uid;
       b.dataset.img = id;
       b.title = oggetto.titolo;
       b.setAttribute('aria-label', oggetto.titolo);
+      b.style.aspectRatio = dati.larghezza && dati.altezza ? `${dati.larghezza} / ${dati.altezza}` : '1';
       b.style.viewTransitionName = `c-${oggetto.uid}-${id}`.replace(/[^\w-]/g, '_');
       const base = new Image(), rivela = new Image();
       base.className = 'base'; rivela.className = 'rivela';
@@ -52,18 +58,31 @@ function disegna() {
       base.src = urlImmagine(oggetto, id, tocco.matches && giaVisti.ha(oggetto.uid) ? 'mezzitoni' : 'silhouette-piena');
       rivela.src = urlImmagine(oggetto, id, resa);
       b.append(base, rivela);
-      li.append(b);
-      caselle.push(li);
+      const i = altezze.indexOf(Math.min(...altezze));
+      colonne[i].append(b);
+      altezze[i] += proporzione;
     }
   }
-  griglia.replaceChildren(...caselle);
-  disegnaColonne();
+  griglia.style.setProperty('--col', n);
+  griglia.replaceChildren(...colonne);
+  disegnaPallini();
   disegnaTag();
 }
 
-function disegnaColonne() {
-  griglia.style.setProperty('--col', stato.col);
-  pallini.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.col) === stato.col)));
+/** Colonne davvero usate: su desktop non più di quante ne stanno a 140 px l'una (come nel vecchio sito). */
+function colonneEffettive() {
+  if (telefono) return stato.col;
+  const larghezza = griglia.clientWidth || window.innerWidth;
+  return Math.max(1, Math.min(stato.col, Math.floor(larghezza / 140)));
+}
+
+function disegnaPallini() {
+  const massimo = Math.max(1, Math.floor((griglia.clientWidth || window.innerWidth) / 140));
+  pallini.querySelectorAll('button').forEach((b) => {
+    const n = Number(b.dataset.col);
+    b.setAttribute('aria-pressed', String(n === stato.col));
+    b.disabled = n > massimo && n !== stato.col; // non ci stanno nella finestra
+  });
 }
 
 function disegnaTag() {
@@ -86,9 +105,7 @@ function cambia(modifica, { animata = false } = {}) {
   modifica();
   aggiornaLink();
   if (animata && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.startViewTransition(disegnaColonne);
-  } else if (animata) {
-    disegnaColonne();
+    document.startViewTransition(disegna);
   } else {
     disegna();
   }
@@ -249,6 +266,14 @@ function sincronizzaComandi() {
   verso.value = stato.ord;
   tratto.checked = stato.tratto;
 }
+
+// la cascata si ridisegna quando cambia la larghezza della pagina
+let larghezzaPrima = griglia.clientWidth;
+new ResizeObserver(() => {
+  if (Math.abs(griglia.clientWidth - larghezzaPrima) < 40) return;
+  larghezzaPrima = griglia.clientWidth;
+  disegna();
+}).observe(griglia);
 
 sincronizzaComandi();
 disegna();

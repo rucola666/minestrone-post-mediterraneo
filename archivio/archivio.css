@@ -1,12 +1,14 @@
 /* Pagina di ambiguazione (area di Rocco). Colori, font e controlli vengono da stile/stile.css */
 
-.ambiguazione { display: grid; grid-template-columns: 240px 1fr; gap: 24px; padding: 16px; align-items: start; }
+.ambiguazione { display: grid; grid-template-columns: 240px 1fr; gap: 28px; padding: 20px var(--margine) 48px; align-items: start; }
 .comandi { position: sticky; top: 16px; display: flex; flex-direction: column; gap: 12px; }
 .comandi .t-etichetta { margin: 8px 0 -4px; }
 .riga { display: flex; gap: 8px; }
 .riga select { flex: 1; min-width: 0; }
 .solo-desktop { display: flex; flex-direction: column; gap: 12px; }
 .interruttore { display: inline-flex; align-items: center; gap: 8px; padding: 4px 12px; align-self: flex-start; cursor: pointer; }
+
+.risultati { padding: 0; min-width: 0; }
 
 /* Cerca e suggerimenti */
 .cerca { position: relative; }
@@ -28,13 +30,16 @@
 .pallini { display: flex; gap: 10px; align-items: center; }
 .pallini button { width: 18px; height: 18px; min-height: 0; padding: 0; border-width: 1.5px; border-radius: 50%; }
 .pallini button[aria-pressed="true"] { background: var(--nero); border-color: var(--nero); }
+.pallini button:disabled { opacity: .35; }
 .pallini button[aria-pressed="true"]:hover { background: var(--stato); border-color: var(--stato); }
 
 /* Griglia: immagini, una sopra l'altra (base e resa che si rivela) */
 .conta-risultati { margin: 0 0 12px; }
-.griglia { --col: 5; display: grid; grid-template-columns: repeat(var(--col), minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+/* cascata: colonne di pari larghezza, ogni immagine con la sua altezza (come nel sito di metà laboratorio) */
+.griglia { --col: 5; --spazio: 20px; display: grid; grid-template-columns: repeat(var(--col), minmax(0, 1fr)); gap: var(--spazio); align-items: start; }
+.colonna { display: grid; gap: var(--spazio); align-content: start; min-width: 0; }
 .casella {
-  all: unset; position: relative; display: block; width: 100%; aspect-ratio: 1; cursor: pointer;
+  all: unset; position: relative; display: block; width: 100%; cursor: pointer;
   -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none;
 }
 .casella:focus-visible { outline: 2px solid var(--stato); outline-offset: 2px; }
@@ -55,7 +60,7 @@
   .solo-desktop { display: none; }
   .tag-scelti { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .tag-scelti li { flex: none; }
-  .risultati { padding: 10px 8px; }
-  .griglia { --col: 3; gap: 6px; touch-action: pan-y; }
+  .risultati { padding: 10px var(--margine); }
+  .griglia { --spazio: 8px; touch-action: pan-y; }
   .conta-risultati { margin: 0 4px 8px; }
 }
