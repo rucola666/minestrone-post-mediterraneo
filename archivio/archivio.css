@@ -4,18 +4,6 @@
 .comandi { position: sticky; top: 16px; display: flex; flex-direction: column; gap: 12px; }
 .comandi .t-etichetta { margin: 8px 0 -4px; }
 .solo-desktop { display: flex; flex-direction: column; gap: 12px; }
-input.interruttore-binario {
-  appearance: none; -webkit-appearance: none; position: relative; align-self: flex-start; margin: 0;
-  width: 44px; height: 24px; border: var(--bordo); border-radius: 999px; background: transparent; cursor: pointer;
-  transition: background .15s;
-}
-input.interruttore-binario::after {
-  content: ""; position: absolute; top: 3px; left: 3px; width: 15px; height: 15px; border-radius: 50%;
-  background: var(--nero); transition: transform .15s;
-}
-input.interruttore-binario:hover { border-color: var(--stato); }
-input.interruttore-binario:checked { background: var(--stato); border-color: var(--stato); }
-input.interruttore-binario:checked::after { background: var(--carta); transform: translateX(20px); }
 
 .risultati { padding: 0; min-width: 0; }
 

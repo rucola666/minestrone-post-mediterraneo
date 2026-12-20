@@ -8,7 +8,7 @@ import { leggiStato, scriviStato, visti, COLONNE_DESKTOP, COLONNE_TELEFONO } fro
 const $ = (id) => document.getElementById(id);
 const campo = $('cerca'), lista = $('suggerimenti'), scelti = $('tag-scelti');
 const griglia = $('griglia'), conta = $('conta'), vuoto = $('vuoto');
-const campoOrdine = $('campo-ordine'), verso = $('verso'), tratto = $('tratto'), pallini = $('colonne');
+const campoOrdine = $('campo-ordine'), verso = $('verso'), rese = $('rese'), pallini = $('colonne');
 
 const misuraTelefono = matchMedia('(max-width: 699px)');
 const giaVisti = visti();
@@ -35,9 +35,10 @@ function disegna() {
 
   // Griglia "a cascata" (come nel sito di metà laboratorio): colonne di pari larghezza, ogni immagine
   // con le sue proporzioni, messa nella colonna più corta così l'ordine di lettura resta da sinistra a destra.
-  // base: silhouette, o tratto con l'interruttore acceso; al passaggio sempre mezzitoni.
+  // Resa scelta > al passaggio del mouse: Mezzitoni > tratto, Tratti > mezzitoni, Silhouette > mezzitoni.
   // Un oggetto già aperto nella scheda resta in mezzitoni (segno che è già stato navigato).
-  const resaBase = stato.tratto ? 'tratto' : 'silhouette-piena';
+  const resaBase = { mezzitoni: 'mezzitoni', tratto: 'tratto', silhouette: 'silhouette-piena' }[stato.resa];
+  const resaPassaggio = stato.resa === 'mezzitoni' ? 'tratto' : 'mezzitoni';
   const n = colonneEffettive();
   const colonne = Array.from({ length: n }, () => { const c = document.createElement('div'); c.className = 'colonna'; return c; });
   const altezze = new Array(n).fill(0);
@@ -58,7 +59,7 @@ function disegna() {
       base.alt = rivela.alt = ''; base.loading = rivela.loading = 'lazy'; base.decoding = rivela.decoding = 'async';
       base.draggable = rivela.draggable = false;
       base.src = urlImmagine(oggetto, id, giaVisti.ha(oggetto.uid) ? 'mezzitoni' : resaBase);
-      rivela.src = urlImmagine(oggetto, id, 'mezzitoni');
+      rivela.src = urlImmagine(oggetto, id, resaPassaggio);
       b.append(base, rivela);
       const i = altezze.indexOf(Math.min(...altezze));
       colonne[i].append(b);
@@ -68,6 +69,7 @@ function disegna() {
   griglia.style.setProperty('--col', n);
   griglia.replaceChildren(...colonne);
   disegnaPallini();
+  rese.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.resa === stato.resa)));
   disegnaTag();
 }
 
@@ -171,7 +173,7 @@ campo.addEventListener('keydown', (e) => {
   else if (e.key === 'Backspace' && !campo.value && stato.tag.length) togliTag(stato.tag.at(-1));
 });
 
-// ---------- Colonne, ordine, tratto (desktop) ----------
+// ---------- Colonne, ordine, rese (desktop) ----------
 
 for (const n of COLONNE_DESKTOP) {
   const b = document.createElement('button');
@@ -209,7 +211,10 @@ function mostraVerso() {
 }
 verso.addEventListener('click', () => { versoScelto = versoScelto === 'cresc' ? 'decr' : 'cresc'; mostraVerso(); });
 $('ordina').addEventListener('click', () => cambia(() => { stato.ord = campoOrdine.value; stato.verso = versoScelto; }));
-tratto.addEventListener('change', () => cambia(() => { stato.tratto = tratto.checked; }));
+rese.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-resa]');
+  if (b) cambia(() => { stato.resa = b.dataset.resa; });
+});
 
 // ---------- Griglia: clic, dito tenuto, pizzico ----------
 
@@ -276,7 +281,6 @@ function sincronizzaComandi() {
   campoOrdine.value = stato.ord;
   versoScelto = stato.verso;
   mostraVerso();
-  tratto.checked = stato.tratto;
 }
 
 // la cascata si ridisegna quando cambia la larghezza della pagina
