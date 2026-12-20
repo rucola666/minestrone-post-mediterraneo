@@ -1,6 +1,6 @@
 // Stato della vista dentro il link (così si può condividere) e "già visti" salvati sul telefono.
 
-export const COLONNE_DESKTOP = [2, 4, 6, 8];
+export const COLONNE_DESKTOP = [4, 6, 8, 10];
 export const COLONNE_TELEFONO = { min: 2, max: 5 };
 const partenza = (telefono) => ({ tag: [], col: telefono ? 3 : 6, ord: 'cresc', tratto: false });
 

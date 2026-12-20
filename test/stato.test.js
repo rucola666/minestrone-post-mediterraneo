@@ -8,7 +8,7 @@ test('partenza desktop e telefono', () => {
 });
 
 test('andata e ritorno', () => {
-  const s = { tag: ['caccia', 'Città & <b>'], col: 8, ord: 'decr', tratto: true };
+  const s = { tag: ['caccia', 'Città & <b>'], col: 10, ord: 'decr', tratto: true };
   assert.deepEqual(leggiStato(scriviStato(s), false), s);
 });
 
@@ -19,7 +19,7 @@ test('i valori di partenza non finiscono nel link', () => {
 
 test('valori non validi tornano alla partenza', () => {
   assert.deepEqual(leggiStato('?col=99&ord=x&tratto=forse', false), { tag: [], col: 6, ord: 'cresc', tratto: false });
-  assert.equal(leggiStato('?col=5', false).col, 6);
+  assert.equal(leggiStato('?col=2', false).col, 6);
   assert.equal(leggiStato('?col=4', true).col, 4);
   assert.equal(leggiStato('?col=7', true).col, 3);
 });

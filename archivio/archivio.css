@@ -26,12 +26,10 @@
 .tag-scelti button { display: inline-flex; gap: 6px; align-items: center; padding: 3px 10px; }
 .tag-scelti button span[aria-hidden] { font-size: 1.1em; line-height: 1; }
 
-/* Colonne: pallini */
-.pallini { display: flex; gap: 10px; align-items: center; }
-.pallini button { width: 18px; height: 18px; min-height: 0; padding: 0; border-width: 1.5px; border-radius: 50%; }
-.pallini button[aria-pressed="true"] { background: var(--nero); border-color: var(--nero); }
-.pallini button:disabled { opacity: .35; }
-.pallini button[aria-pressed="true"]:hover { background: var(--stato); border-color: var(--stato); }
+/* Colonne: pulsanti a segmenti, come la scelta della tassonomia nell'app */
+.segmenti { display: flex; flex-wrap: nowrap; gap: 0; }
+.segmenti > button { flex: 1 1 0; min-height: 38px; padding: 4px 0; margin-left: -1.5px; white-space: nowrap; }
+.segmenti > button:first-child { margin-left: 0; }
 
 /* Griglia: immagini, una sopra l'altra (base e resa che si rivela) */
 .conta-risultati { margin: 0 0 12px; }

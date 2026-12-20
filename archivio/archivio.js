@@ -13,6 +13,7 @@ const verso = $('verso'), tratto = $('tratto'), pallini = $('colonne');
 const misuraTelefono = matchMedia('(max-width: 699px)');
 const tocco = matchMedia('(hover: none)');   // telefono e tablet: niente mouse
 const giaVisti = visti();
+const LARGHEZZA_MINIMA = 90; // px: sotto questa larghezza una colonna non scende (desktop)
 
 const archivio = await caricaArchivio();
 const indice = costruisciIndice(archivio.oggetti);
@@ -69,15 +70,15 @@ function disegna() {
   disegnaTag();
 }
 
-/** Colonne davvero usate: su desktop non più di quante ne stanno a 140 px l'una (come nel vecchio sito). */
+/** Colonne davvero usate: su desktop non più di quante ne stanno a LARGHEZZA_MINIMA px l'una. */
 function colonneEffettive() {
   if (telefono) return stato.col;
   const larghezza = griglia.clientWidth || window.innerWidth;
-  return Math.max(1, Math.min(stato.col, Math.floor(larghezza / 140)));
+  return Math.max(1, Math.min(stato.col, Math.floor(larghezza / LARGHEZZA_MINIMA)));
 }
 
 function disegnaPallini() {
-  const massimo = Math.max(1, Math.floor((griglia.clientWidth || window.innerWidth) / 140));
+  const massimo = Math.max(1, Math.floor((griglia.clientWidth || window.innerWidth) / LARGHEZZA_MINIMA));
   pallini.querySelectorAll('button').forEach((b) => {
     const n = Number(b.dataset.col);
     b.setAttribute('aria-pressed', String(n === stato.col));
@@ -175,7 +176,7 @@ for (const n of COLONNE_DESKTOP) {
   const b = document.createElement('button');
   b.type = 'button';
   b.dataset.col = n;
-  b.title = `${n} colonne`;
+  b.textContent = n;
   b.setAttribute('aria-label', `${n} colonne`);
   b.addEventListener('click', () => cambia(() => { stato.col = n; }, { animata: true }));
   pallini.append(b);
