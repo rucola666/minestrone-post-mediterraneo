@@ -1,0 +1,201 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T11:01:22.824Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1500062206",
+    "codice_sistema": "ICCD16157555",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1500062206",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1500062206",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16157555",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:55:32.848Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Iside lactans ed Arpocrate (statuetta femminile seduta)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "statuetta femminile seduta (divinità femminile in trono nell'atto di allattare)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "statuetta femminile seduta divinità femminile in trono nell'atto di allattare",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "statuetta femminile in trono con bambino, su una base modanata, su cui è impressa, con lettere capitali greche, la firma dell'artigiano che l'ha realizzata",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Iside lactans ed Arpocrate"
+    ],
+    "notizie_storiche": "Isis la grande dea egizia della fertilità, garante delle piene del Nilo, madre per eccellenza e protettrice dei bambini, acquisì nel corso dei secoli un'enorme importanza anche al di fuori dell'Egitto; le immagini della dea Iside intenta ad allattare il figlio Horus, in Egitto, erano molto diffuse e questo culto dura a lungo anche in ambito romano, con i rituali connessi alla dea. in Occidente, la diffusione del suo culto si data a partire dal 333 a.C, data della costruzione di un tempio dedicatole nel Pireo. Da qui si sposta affrontando un lungo viaggio per terra e per mare, con tappe che collegano il Mediterraneo orientale con quello occidentale. Il culto isiaco in Italia si diffonde tramite le città marittime e portuali che lo accolgono per prime: dai porti siciliani arriva a quelli di Reggio, Ostia e Pozzuoli, tramite le quali il culto arriva e si diffonde nei contesti campani ed a Roma. La rilettura di alcune fonti epigrafiche relative all'antica Puteoli ha permesso di determinare una presenza radicata del culto già a partire dal II sec. a.C. (Sirano 2006, p. 154) La dea Iside raffigurata nell'atto di allattare il piccolo Harpocrate o di tenerlo semplicemente sulle ginocchia qui rappresentata rientra nella variante A (Isis lactans assisa su un trono) dello studio di V. Tran Tam Tinh (Idem, Isis Lactans. Corpus des monuments gréco-romains d'Isis allaitant Harpocrate. Avec la collaboration d'Yvette Labrecque. Leiden 1973, pp. 16 – 26). È stata datata tra la fine del primo secolo a.C. e l'inizio del primo secolo d.C. ed, in questo contesto, rappresenta un unicum",
+    "bibliografia": [
+      "bibliografia di corredo: De Caro S - 1992",
+      "Bragantini I - 2006",
+      "bibliografia di confronto: Sirano F - 2006"
+    ],
+    "luogo_conservazione": {
+      "valore": "Ercolano (NA)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla"
+    ],
+    "tecniche": [
+      "a incisione",
+      "ritocco a mano"
+    ],
+    "materia_tecnica_testo": "argilla/ a incisione/ ritocco a mano",
+    "categoria": "archeologico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:25:56",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:28:09",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:22:52",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 853,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:24:39",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:28:43",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img06",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:29:59",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img07",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:27:03",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img08",
+      "formato": "jpeg",
+      "larghezza": 853,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:27:30",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img09",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 853,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-10-25T14:21:25",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

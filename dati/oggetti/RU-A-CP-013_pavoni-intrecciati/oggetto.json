@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GCJMW6YH3JZYTDM619FC0Q",
+  "uid_fusi": [],
+  "codice": "RU-A-CP-013",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Pavoni intrecciati",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 12,
+  "creato_il": "2026-12-10T16:28:56.582Z",
+  "modificato_il": "2026-12-11T14:46:38.049Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1751,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 165,
+        "y": 1092,
+        "w": 1715,
+        "h": 1751
+      },
+      "uscita": {
+        "larghezza": 1715,
+        "altezza": 1751,
+        "stampa_max_cm": 14.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

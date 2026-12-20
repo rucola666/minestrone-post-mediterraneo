@@ -1,0 +1,66 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "ScavatoreMediterraneo",
+    "data": "2026-12-11T11:10:38.515Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "NA",
+    "nome": "Wikimedia Commons",
+    "id": "M126312456",
+    "titolo_file": "File:Equestrian statue of Marcus Aurelius (Rome).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Equestrian_statue_of_Marcus_Aurelius_(Rome).jpg",
+    "url_contesto": "https://it.wikipedia.org/wiki/Statua_equestre_di_Marco_Aurelio",
+    "diritti_immagini": "CC BY-SA 4.0",
+    "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribuzione": "\"Equestrian statue of Marcus Aurelius (Rome)\" di Merulana, CC BY-SA 4.0, via Wikimedia Commons",
+    "attribuzione_obbligatoria": true,
+    "condividi_allo_stesso_modo": true,
+    "diritti_metadati": "CC0 (dati strutturati); CC BY-SA 4.0 (testi della pagina)",
+    "estratto_il": "2026-12-09T23:05:04.374Z",
+    "categoria_fonte": "commons:Information"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Equestrian statue of Marcus Aurelius (Rome)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "Statua equestre di Marco Aurelio",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "statua equestre di marco aurelio",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Equestrian statue of Marcus Aurelius (Rome)",
+      "origine": "catalogo"
+    },
+    "soggetti_fonte": [
+      "Equestrian statue of Marcus Aurelius (Rome)"
+    ]
+  },
+  "artefatto": {},
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 4872,
+      "altezza": 8844,
+      "megapixel": 43.09,
+      "dpi_dichiarati": 350,
+      "canali": 3,
+      "data_ripresa": "2022-12-04T16:45:44",
+      "qualita": "stampa",
+      "stampa_max_cm": 74.9,
+      "derivata_da": null
+    }
+  ]
+}

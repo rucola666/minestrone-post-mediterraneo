@@ -1,0 +1,47 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1MQZ4B90CJXQM7KMCZKNBT",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-037",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "trozzella messapica",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0302023459"
+  ],
+  "revisione": 17,
+  "creato_il": "2026-12-17T09:18:44.875Z",
+  "modificato_il": "2026-12-17T11:34:23.635Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 462,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 208,
+        "y": 113,
+        "w": 423,
+        "h": 462
+      },
+      "uscita": {
+        "larghezza": 423,
+        "altezza": 462,
+        "stampa_max_cm": 3.9
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

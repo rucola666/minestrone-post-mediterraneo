@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JEHX710STE6KKXJGCH4C8P",
+  "uid_fusi": [],
+  "codice": "VB-A-ICCD-022",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Sicilia. Figura femminile (manifesto pubblicitario)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 27,
+  "creato_il": "2026-12-11T11:41:58.369Z",
+  "modificato_il": "2026-12-11T14:42:25.175Z",
+  "modificato_da": "vitamina_B",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 854,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

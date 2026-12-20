@@ -1,0 +1,59 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Rolandino",
+    "data": "2026-12-11T11:16:09.946Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Cinocefalo",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "1493",
+      "da": 1493,
+      "a": 1493,
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Rappresentazione di un Cinocefalo, da Schedel'sche Weltchronik di Hartmann Schedel - foglio XII - Particolare.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Hartmann Schedel"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 538,
+      "altezza": 488,
+      "megapixel": 0.26,
+      "dpi_dichiarati": 600,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.6,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

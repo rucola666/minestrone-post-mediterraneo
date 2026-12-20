@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GCHFW4RK039Z8WQH9QE5WX",
+  "uid_fusi": [],
+  "codice": "GG-A-ICCD-014",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Piramidi con sfinge (manifesto)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0500658933"
+  ],
+  "revisione": 8,
+  "creato_il": "2026-12-10T16:28:18.692Z",
+  "modificato_il": "2026-12-11T15:18:21.504Z",
+  "modificato_da": "Gal",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 895,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

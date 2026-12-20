@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JV17D675BR96NWVDCXXKWB",
+  "uid_fusi": [],
+  "codice": "GG-A-CP-030",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Piramide",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 14,
+  "creato_il": "2026-12-11T15:20:03.241Z",
+  "modificato_il": "2026-12-11T15:22:41.450Z",
+  "modificato_da": "Gal",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 977,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 977,
+        "altezza": 623,
+        "stampa_max_cm": 8.3
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

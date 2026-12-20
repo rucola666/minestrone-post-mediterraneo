@@ -1,0 +1,67 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "vitamina_B",
+    "data": "2026-12-11T15:06:38.598Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://bari.repubblica.it/cronaca/2018/06/30/foto/matera_luminarie-200431600/1/"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "luminarie",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "2026",
+      "da": 2026,
+      "a": 2026,
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Matera",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "etere",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "luminarie di Matera sono state progettate dalla premiata ditta Blasi Group (di Grottolella, AV), creando un percorso luminoso lungo oltre 3 chilometri nel cuore della città. L'allestimento ha unito le architetture in legno della tradizione meridionale a giochi di luce LED coordinati lungo tutto il tracciato della festa.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Blasi Group"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 990,
+      "altezza": 660,
+      "megapixel": 0.65,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.4,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "foto": {
+    "fotografo": "La repubblica",
+    "supporto": "digitale",
+    "tecnica": null,
+    "luogo_ripresa": "Matera (Basilicata, Italia)"
+  }
+}

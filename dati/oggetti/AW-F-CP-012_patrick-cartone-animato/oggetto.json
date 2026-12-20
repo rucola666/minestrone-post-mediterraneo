@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JTADB57877GQM0DTJ67NAK",
+  "uid_fusi": [],
+  "codice": "AW-F-CP-012",
+  "codici_precedenti": [],
+  "tipo": "ObjF",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Patrick Cartone animato",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 22,
+  "creato_il": "2026-12-11T15:07:35.653Z",
+  "modificato_il": "2026-12-17T12:58:57.051Z",
+  "modificato_da": "Sintomatico Mistero",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 498,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 105,
+        "y": 1,
+        "w": 361,
+        "h": 498
+      },
+      "uscita": {
+        "larghezza": 361,
+        "altezza": 498,
+        "stampa_max_cm": 4.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1MXM7GC7V7DFQBZJX33ZYQ",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-039",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "trozzella messapica",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0302023461"
+  ],
+  "revisione": 14,
+  "creato_il": "2026-12-17T09:21:50.321Z",
+  "modificato_il": "2026-12-17T13:00:19.586Z",
+  "modificato_da": "Sintomatico Mistero",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 468,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 224,
+        "y": 116,
+        "w": 343,
+        "h": 468
+      },
+      "uscita": {
+        "larghezza": 343,
+        "altezza": 468,
+        "stampa_max_cm": 4
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA22W885QNC2GFBFYTYY6AK2",
+  "uid_fusi": [],
+  "codice": "FP-A-BM-080",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Terracotta figure holding pine-cone",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "bm:1904,1113.3"
+  ],
+  "revisione": 12,
+  "creato_il": "2026-12-17T13:25:45.349Z",
+  "modificato_il": "2026-12-17T13:28:10.265Z",
+  "modificato_da": "Francesco Palazzo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 2500,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1914,
+        "altezza": 2500,
+        "stampa_max_cm": 21.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

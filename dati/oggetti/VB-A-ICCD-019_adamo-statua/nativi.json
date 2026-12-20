@@ -1,0 +1,106 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "vitamina_B",
+    "data": "2026-12-11T10:20:33.902Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0300185385",
+    "codice_sistema": "ICCD12029519",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0300185385",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0300185385",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD12029519",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:07:43.514Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Adamo (statua)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "statua (pendant)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "statua",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "statua entro nicchia",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Begarelli Antonio",
+        "date": null,
+        "ruolo": "bottega",
+        "uri": "https://w3id.org/arco/resource/Agent/71210cc30dbdd81bbf801b4f22289776"
+      }
+    ],
+    "datazione": {
+      "valore": "1559-1559",
+      "da": 1559,
+      "a": 1559,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Ente religioso cattolico",
+    "soggetti_fonte": [
+      "Adamo"
+    ],
+    "iconclass": [
+      "N. R"
+    ],
+    "notizie_storiche": "Secondo lo studioso Bonsanti le statue del vestibolo appartengono al gruppo di opere realizzate nel 1559 da Antonio Begarelli, e dalla sua bottega, come testimonia il contratto del 22 marzo 1559 (Bonsanti, 1992, pp. 222-223 ripreso in Piva, 2007, p. 50, che chiarisce il nome del committente, l'abate Andrea Pampuro da Asola, ripreso anche in Caleffi, 2010, p. 51). Begarelli nasce a Modena nel 1499 dove muore nel 1565 (voce a cura di Silla Zamboni, volume 7, 1970 in http://www.treccani.it/enciclopedia/antonio-begarelli_(Dizionario-Biografico) ed è considerato il maggior esponente della scultura emiliana in terracotta, influenzato da Guido Mazzoni e interprete del rinascimento maturo. Nella statua in esame il corpo nudo di Adamo si appoggia al tronco di fico il cui movimento funge da raccordo tra la curvatura della parete della nicchia e la posizione della figura del progenitore, che sembra esserne accolta. Nell'ultima fase della sua attività il Begarelli ha spesso come collaboratore il nipote Ludovico, pertanto il ciclo (per il quale si propone il riferimento orizzontale 0300185385) delle otto statue originariamente nel vestibolo e delle quattordici nelle navate laterali della basilica di San Benedetto Po sono riferite alla bottega di Antonio Begarelli (Caleffi, 2010, p. 51). Nel 1992 le statue del vestibolo versavano in condizioni \"disastrose\" (Bonsanti, 1992, p. 233) ma nel 2001 sono stati restaurate (Caleffi, 2010, p. 83). In seguito alla pulitura è stata recuperata la finitura a finto marmo bianco. Il gruppo di otto statue del vestibolo comprendeva oltre a quelle di Davide, di Adamo e di Eva (ancora “in situ”) quelle di Mosè, Aronne, Giosuè e Geremia spostate all’interno nel 1797 (Piva, 1981, p. 258). Le figure dell'Antico Testamento delle statue e degli stucchi del vestibolo svolgono la funzione di premessa al complesso programma iconografico dell'interno. Non è ancora possibile, tuttavia, precisare il significato iconologico svolto nel vestibolo dal momento che ancora sfugge l'esatta disposizione, fondamentale per una corretta lettura di insieme (a tal proposito si veda Piva, 1981, p. 253, pp. 258-260, ripreso in Piva, 2007, p. 70), delle statue spostate all'interno. E' possibile collegare solo la statua di Geremia alla nicchia di destra per la presenza in essa di un bassorilievo con un sole (Caleffi, 2010, p. 50)",
+    "bibliografia": [
+      "Caleffi O - 2010",
+      "Piva P - 2007",
+      "Piva P - 1981",
+      "Bonsanti G - 1992"
+    ],
+    "luogo_conservazione": {
+      "valore": "San Benedetto Po (MN)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "terracotta"
+    ],
+    "tecniche": [
+      "modellatura"
+    ],
+    "materia_tecnica_testo": "terracotta/ modellatura",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 960,
+      "altezza": 1280,
+      "megapixel": 1.23,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2015-09-08T12:17:51",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

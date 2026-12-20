@@ -1,0 +1,97 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:18:18.106Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500417545",
+    "codice_sistema": "ICCD5462596",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500417545",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500417545",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD5462596",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:44:56.728Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Scena di caccia (placchetta)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "placchetta (paio)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "placchetta",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Nella placchetta è raffigurata una scena di caccia ai leoni",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Belli Valerio Detto Valerio Vicentino",
+        "date": null,
+        "ruolo": "attribuito",
+        "uri": "https://w3id.org/arco/resource/Agent/14a25f047c71462b7c43739755733ecc"
+      }
+    ],
+    "datazione": {
+      "valore": "post 1468-ante 1546",
+      "da": 1468,
+      "a": 1546,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "scena di caccia"
+    ],
+    "notizie_storiche": "Opera proveniente dal museo Archeologico Nazionale di Venezia",
+    "luogo_conservazione": {
+      "valore": "Venezia (VE)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "bronzo"
+    ],
+    "tecniche": [
+      "fusione"
+    ],
+    "materia_tecnica_testo": "bronzo/ fusione",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 916,
+      "altezza": 974,
+      "megapixel": 0.89,
+      "dpi_dichiarati": 200,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

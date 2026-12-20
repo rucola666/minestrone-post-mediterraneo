@@ -1,0 +1,91 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:10:19.459Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0300680495",
+    "codice_sistema": "ICCD11340809",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/0300680495",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/0300680495",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11340809",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:06:01.572Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Argilla giallo rosata, liscio sul retro dove sono presenti due fori allineati",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "protome",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "protome",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Argilla giallo rosata, liscio sul retro dove sono presenti due fori allineati. Cava all'interno.||Testa di toro con orecchie grandi e sporgenti, ornata sulla fronte da una ghirlanda",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "-399 a.C - -300 ~",
+      "da": 399,
+      "a": 300,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Ente pubblico territoriale",
+    "soggetti_fonte": [
+      "protome"
+    ],
+    "bibliografia": [
+      "bibliografia di confronto: Stefani G - 1984"
+    ],
+    "luogo_conservazione": {
+      "valore": "Milano (MI)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla depurata"
+    ],
+    "tecniche": [
+      "a matrice"
+    ],
+    "materia_tecnica_testo": "argilla depurata/ a matrice",
+    "categoria": "archeologico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 768,
+      "altezza": 509,
+      "megapixel": 0.39,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

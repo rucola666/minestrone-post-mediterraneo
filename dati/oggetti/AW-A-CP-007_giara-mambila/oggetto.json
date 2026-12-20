@@ -1,0 +1,102 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JD6NTFKJBF0APGYM9HK56M",
+  "uid_fusi": [],
+  "codice": "AW-A-CP-007",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Giara Mambila",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 36,
+  "creato_il": "2026-12-11T11:18:21.775Z",
+  "modificato_il": "2026-12-11T15:13:29.678Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1335,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1581,
+        "y": 371,
+        "w": 655,
+        "h": 1335
+      },
+      "uscita": {
+        "larghezza": 655,
+        "altezza": 1335,
+        "stampa_max_cm": 11.3
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "lavoro/img02.png",
+        "lato_lungo": 1192,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1661,
+        "y": 472,
+        "w": 575,
+        "h": 1192
+      },
+      "uscita": {
+        "larghezza": 575,
+        "altezza": 1192,
+        "stampa_max_cm": 10.1
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "lavoro/img03.png",
+        "lato_lungo": 1229,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1636,
+        "y": 464,
+        "w": 532,
+        "h": 1229
+      },
+      "uscita": {
+        "larghezza": 532,
+        "altezza": 1229,
+        "stampa_max_cm": 10.4
+      }
+    },
+    {
+      "id": "img04",
+      "master": {
+        "file": "lavoro/img04.png",
+        "lato_lungo": 1267,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1610,
+        "y": 485,
+        "w": 626,
+        "h": 1267
+      },
+      "uscita": {
+        "larghezza": 626,
+        "altezza": 1267,
+        "stampa_max_cm": 10.7
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

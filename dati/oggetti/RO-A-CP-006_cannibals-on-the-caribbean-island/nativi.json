@@ -1,0 +1,59 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Rolandino",
+    "data": "2026-12-11T11:21:46.163Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "‘Cannibals on the Caribbean Island’",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "1525",
+      "da": 1525,
+      "a": 1525,
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "‘Cannibals on the Caribbean Island’, in Lorenz Fries, Uslegung der Mercarthen oder Carta Marina, Strasbourg Johannes Grüninger 1525",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "sconosciuto"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 762,
+      "altezza": 562,
+      "megapixel": 0.43,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": "2013-04-07T23:16:33",
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

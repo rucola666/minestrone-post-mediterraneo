@@ -1,0 +1,52 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T15:07:35.653Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Patrick Cartone animato",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Patrick, personaggio di fantasia. Ideato dal biologo marino e animatore Stephen Hillenburg, SpongeBob (SpongeBob SquarePants) è debuttato negli Stati Uniti il 1° maggio 1999 su Nickelodeon, diventando rapidamente uno dei fenomeni d'animazione più longevi e influenti della televisione mondiale.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Stephen Hillenburg"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "png",
+      "larghezza": 500,
+      "altezza": 499,
+      "megapixel": 0.25,
+      "dpi_dichiarati": 72,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "foto": {
+    "fotografo": null,
+    "supporto": null,
+    "tecnica": "Cartone animato",
+    "luogo_ripresa": null
+  }
+}

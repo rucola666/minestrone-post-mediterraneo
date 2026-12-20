@@ -1,0 +1,47 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GBGHY3F80KS499B9W5R2PP",
+  "uid_fusi": [],
+  "codice": "GG-A-ICCD-010",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Argilla giallo rosata, liscio sul retro dove sono presenti due fori allineati",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0300680495"
+  ],
+  "revisione": 13,
+  "creato_il": "2026-12-10T16:10:19.459Z",
+  "modificato_il": "2026-12-17T09:43:14.663Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 445,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 202,
+        "y": 7,
+        "w": 386,
+        "h": 445
+      },
+      "uscita": {
+        "larghezza": 386,
+        "altezza": 445,
+        "stampa_max_cm": 3.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

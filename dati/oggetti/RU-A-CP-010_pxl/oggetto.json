@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GCDRN7RZM5MGPWXC81Y44V",
+  "uid_fusi": [],
+  "codice": "RU-A-CP-010",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Pxl",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 8,
+  "creato_il": "2026-12-10T16:26:16.615Z",
+  "modificato_il": "2026-12-11T13:42:29.208Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1220,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 475,
+        "y": 1343,
+        "w": 1220,
+        "h": 1215
+      },
+      "uscita": {
+        "larghezza": 1220,
+        "altezza": 1215,
+        "stampa_max_cm": 10.3
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Rolandino",
+    "data": "2026-12-11T11:25:07.420Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://www.premioceleste.it/opera/ido:140510/"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "San Cristoforo traghettatore",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "2012",
+      "da": 2012,
+      "a": 2012,
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "San Cristoforo attraversa il fiume portando Cristo bambino sulle spalle.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Lorenzo Sperzaga"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 2500,
+      "altezza": 1779,
+      "megapixel": 4.45,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 21.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [
+      "mista"
+    ],
+    "dimensioni": {
+      "testo": "140x100cm"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GCPK6GA8BF59XX6SVDQEW8",
+  "uid_fusi": [],
+  "codice": "RU-A-CP-015",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "aquila, pavone,agnello",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 10,
+  "creato_il": "2026-12-10T16:31:05.937Z",
+  "modificato_il": "2026-12-11T15:32:58.211Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 2400,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 6,
+        "y": 753,
+        "w": 2219,
+        "h": 2400
+      },
+      "uscita": {
+        "larghezza": 2219,
+        "altezza": 2400,
+        "stampa_max_cm": 20.3
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

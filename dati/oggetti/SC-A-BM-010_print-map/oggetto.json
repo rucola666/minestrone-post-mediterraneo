@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JS3B668DR55TGMQ5G5XT42",
+  "uid_fusi": [],
+  "codice": "SC-A-BM-010",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "print; map",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "bm:1871,1209.92"
+  ],
+  "revisione": 6,
+  "creato_il": "2026-12-11T14:46:15.494Z",
+  "modificato_il": "2026-12-11T14:48:17.852Z",
+  "modificato_da": "ScavatoreMediterraneo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 2500,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 2500,
+        "altezza": 1836,
+        "stampa_max_cm": 21.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

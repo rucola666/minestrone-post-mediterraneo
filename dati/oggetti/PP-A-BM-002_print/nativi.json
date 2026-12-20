@@ -1,0 +1,69 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-10T16:16:58.151Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "1873,0809.460",
+    "url": "https://www.britishmuseum.org/collection/object/P_1873-0809-460",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-09T15:29:29.220Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "print",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "The Devil at centre, with three faces and three pairs of wings, standing in a pool and devouring a damned soul, against dark background; after Lodovico CigoliEngraving",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1591-1612",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "1591-1612",
+      "origine": "catalogo"
+    },
+    "inventario": "1873,0809.460",
+    "collezione": "British Museum, Prints and Drawings",
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "paper"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Height: 262 millimetres (trimmed)"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1863,
+      "altezza": 2500,
+      "megapixel": 4.66,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 21.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

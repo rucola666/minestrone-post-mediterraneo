@@ -1,0 +1,169 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Rucoletta",
+    "data": "2026-12-17T12:26:01.322Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "MdL",
+    "nome": "Musée du Louvre",
+    "id": "RF 2281",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010094360",
+    "diritti_immagini": "© Musée du Louvre - see https://collections.louvre.fr/en/page/cgu",
+    "attribuzione": "Musée du Louvre",
+    "estratto_il": "2026-12-08T22:59:39.221Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Saint Roch",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "Date de création/fabrication : 1550 - 1600",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Date de création/fabrication : 1550 - 1600",
+      "origine": "catalogo"
+    },
+    "soggetti_fonte": [
+      "albâtre"
+    ],
+    "inventario": "RF 2281",
+    "collezione": "Département des Sculptures du Moyen Age, de la Renaissance et des temps modernes, Musée du Louvre, Département des Sculptures du Moyen Age, de la Renaissance et des temps modernes",
+    "luogo_conservazione": {
+      "valore": "Musée du Louvre, Parigi",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "dimensioni": {
+      "testo": "Hauteur: 0,48 m; Largeur: 0,185 m; Profondeur: 0,11 m"
+    },
+    "provenienza": {
+      "previous_owner": "Mme David-Nillet, Adelaïde",
+      "owned_by": "Etat",
+      "held_by": "Musée du Louvre, Département des Sculptures du Moyen Age, de la Renaissance et des temps modernes"
+    },
+    "materiali": [],
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 3200,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 1005,
+      "altezza": 1500,
+      "megapixel": 1.51,
+      "dpi_dichiarati": 3200,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 3200,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 1003,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 3200,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img06",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img07",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img08",
+      "formato": "jpeg",
+      "larghezza": 842,
+      "altezza": 1500,
+      "megapixel": 1.26,
+      "dpi_dichiarati": 300,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

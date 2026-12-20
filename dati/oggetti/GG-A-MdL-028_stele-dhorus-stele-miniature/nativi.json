@@ -1,0 +1,114 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T11:11:27.057Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "MdL",
+    "nome": "Musée du Louvre",
+    "id": "E 1049",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010032756",
+    "diritti_immagini": "© Musée du Louvre - see https://collections.louvre.fr/en/page/cgu",
+    "attribuzione": "Musée du Louvre",
+    "estratto_il": "2026-12-08T23:00:04.438Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "stèle d'Horus ; stèle miniature",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Décor : divinité terrassant les animaux nuisibles ; Harpocrate (nu, mèche de l'enfance, disque lunaire, tenant, 2, serpent, scorpion, lion, oryx, debout) ; crocodile (2) dans le cintre ; tête de Bès au verso ; série de divinités ; Horus ; Thot ; Min",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "Date de création/fabrication : Basse Époque (bibliographie/travail de référence) (-664 - -332)",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Date de création/fabrication : Basse Époque (bibliographie/travail de référence) (-664 - -332)",
+      "origine": "catalogo"
+    },
+    "soggetti_fonte": [
+      "stèle miniature",
+      "stèle d'Horus",
+      "disque lunaire",
+      "Thot",
+      "tenant",
+      "dans le cintre",
+      "au verso",
+      "série de divinités",
+      "divinité terrassant les animaux nuisibles",
+      "debout",
+      "scorpion",
+      "serpent",
+      "crocodile",
+      "mèche de l'enfance",
+      "oryx",
+      "2",
+      "lion",
+      "Harpocrate",
+      "Horus",
+      "Min",
+      "tête de Bès",
+      "nu",
+      "Basse Époque",
+      "pierre"
+    ],
+    "inventario": "E 1049",
+    "collezione": "Département des Antiquités égyptiennes, Musée du Louvre, Département des Antiquités égyptiennes",
+    "luogo_conservazione": {
+      "valore": "Musée du Louvre, Parigi",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "pierre"
+    ],
+    "dimensioni": {
+      "testo": "Hauteur: 7,9 cm; Largeur: 3,3 cm; Epaisseur: 0,9 cm"
+    },
+    "provenienza": {
+      "previous_owner": "Clot, Antoine Barthélémy",
+      "owned_by": "Etat",
+      "held_by": "Musée du Louvre, Département des Antiquités égyptiennes"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1039,
+      "altezza": 1500,
+      "megapixel": 1.56,
+      "dpi_dichiarati": 72,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 1033,
+      "altezza": 1500,
+      "megapixel": 1.55,
+      "dpi_dichiarati": 72,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

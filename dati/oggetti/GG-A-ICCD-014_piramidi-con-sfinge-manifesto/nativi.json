@@ -1,0 +1,89 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:28:18.692Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500658933",
+    "codice_sistema": "ICCD11160977",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500658933",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500658933",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11160977",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:37:57.562Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Piramidi con sfinge (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: sfinge; piramidi. Categoria merceologica/ tipo evento: turismo; montagna; alberghi; tempo libero; feste; spettacolo; teatro; musica; ballo; gioco. Nomi: Miramonti Majestic Hotel; Una Notte in Oriente; Sunny Band; G. Altini. Luoghi: Belluno; Cortina d'Ampezzo",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1950-1950",
+      "da": 1950,
+      "a": 1950,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "piramidi con sfinge"
+    ],
+    "notizie_storiche": "NSC: Il manifesto, riferibile su basi stilistiche alla metà del Novecento, fu probabilmente eseguito nel 1950, anno in cui il 10 agosto cadde di giovedì; più improbabili paiono gli anni 1944 e 1961 nei quali si verificò la medesima coincidenza",
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 895,
+      "altezza": 1280,
+      "megapixel": 1.15,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-08-21T11:06:43",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

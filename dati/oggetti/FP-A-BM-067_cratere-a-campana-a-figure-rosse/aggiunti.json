@@ -1,0 +1,19 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "carro",
+      "cavallo",
+      "zeus"
+    ],
+    "tema": [
+      "corsa"
+    ],
+    "evoca": [
+      "potere",
+      "mito",
+      "animale"
+    ]
+  },
+  "immagini": {}
+}

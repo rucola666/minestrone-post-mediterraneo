@@ -1,0 +1,132 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-10T16:36:24.976Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1200186300-96",
+    "codice_sistema": "ICCD11472715",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/1200186300-96",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/1200186300-96",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11472715",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T17:44:38.067Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Tritoni e Scimmie (dipinto murale)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "dipinto murale (elemento d'insieme)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "dipinto murale",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "All'interno del riquadro rettangolare del basamento, sotto la figura dell'Arcangelo Michele, è raffigurato un gruppo di creature marine in lotta. Dipinto in primo piano e senza profondità, il monocromo è color bronzo. Fuori dalla finta cornice grigia sono raffigurati due babbuini che si scambiano dei frutti",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Bonaccorsi Pietro Detto Perin Del Vaga",
+        "date": null,
+        "ruolo": "e aiuti"
+      },
+      {
+        "nome": "Tibaldi Pellegrino",
+        "date": null,
+        "ruolo": "attribuito"
+      }
+    ],
+    "datazione": {
+      "valore": "1547-1547",
+      "da": 1547,
+      "a": 1547,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Tritoni e Scimmie"
+    ],
+    "iconclass": [
+      "92 H 39 1",
+      "25 F 22 (BABBUINI)"
+    ],
+    "notizie_storiche": "L'inserto divertito dei babbuini va ricondotto nell'ambito delle intrusioni di brani realistici quali le finte porte, ed è basato su una concezione illusionistica dello spazio. Questo aspetto testimonia, una volta di più, la concezione unitaria dell'intera decorazione e favorisce l'ipotesi della presenza di un progetto originale ideato da Perin del Vaga (Romani 1990)",
+    "luogo_conservazione": {
+      "valore": "Roma (RM)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "intonaco"
+    ],
+    "tecniche": [
+      "pittura a secco"
+    ],
+    "materia_tecnica_testo": "intonaco/ pittura a secco",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1072,
+      "altezza": 1090,
+      "megapixel": 1.17,
+      "dpi_dichiarati": 100,
+      "canali": 3,
+      "data_ripresa": "2011-05-26T08:14:43",
+      "qualita": "media",
+      "stampa_max_cm": 9.2,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 1956,
+      "altezza": 1292,
+      "megapixel": 2.53,
+      "dpi_dichiarati": 100,
+      "canali": 3,
+      "data_ripresa": "2011-05-27T10:20:11",
+      "qualita": "media",
+      "stampa_max_cm": 16.6,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03-r01",
+      "formato": "png",
+      "larghezza": 1178,
+      "altezza": 951,
+      "megapixel": 1.12,
+      "dpi_dichiarati": 100,
+      "canali": 3,
+      "data_ripresa": "2011-05-27T10:20:11",
+      "qualita": "media",
+      "stampa_max_cm": 10,
+      "derivata_da": "img03"
+    }
+  ]
+}

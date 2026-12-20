@@ -1,0 +1,61 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JBRM1MJ94P8PTK9X9XP9S1",
+  "uid_fusi": [],
+  "codice": "VB-A-ICCD-020",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Palermo Eterna Primavera (manifesto pubblicitario)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0500659620"
+  ],
+  "revisione": 25,
+  "creato_il": "2026-12-11T10:53:12.628Z",
+  "modificato_il": "2026-12-11T14:44:24.028Z",
+  "modificato_da": "vitamina_B",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 878,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    },
+    {
+      "id": "img01-r01",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 32,
+        "y": 547,
+        "w": 820,
+        "h": 623
+      },
+      "master": {
+        "file": "lavoro/img01-r01.png",
+        "lato_lungo": 820,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 820,
+        "altezza": 623,
+        "stampa_max_cm": 6.9
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

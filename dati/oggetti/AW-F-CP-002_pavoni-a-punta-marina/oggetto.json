@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JTMWXVVGN13YKDTAZS55CN",
+  "uid_fusi": [],
+  "codice": "AW-F-CP-002",
+  "codici_precedenti": [],
+  "tipo": "ObjF",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Pavoni a Punta Marina",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 13,
+  "creato_il": "2026-12-11T15:13:19.291Z",
+  "modificato_il": "2026-12-11T15:19:01.374Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 900,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 900,
+        "altezza": 504,
+        "stampa_max_cm": 7.6
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

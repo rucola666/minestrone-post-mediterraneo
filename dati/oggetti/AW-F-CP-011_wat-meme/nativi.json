@@ -1,0 +1,42 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T14:59:40.022Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Wat meme",
+      "origine": "calcolato"
+    },
+    "datazione": {
+      "valore": "2026-12-11",
+      "da": 2026,
+      "a": 2026,
+      "origine": "exif"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 602,
+      "altezza": 401,
+      "megapixel": 0.24,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": "2026-12-11T15:59:01",
+      "qualita": "bassa",
+      "stampa_max_cm": 5.1,
+      "derivata_da": null
+    }
+  ]
+}

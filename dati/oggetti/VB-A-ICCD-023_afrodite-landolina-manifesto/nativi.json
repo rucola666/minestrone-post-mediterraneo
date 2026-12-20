@@ -1,0 +1,91 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "vitamina_B",
+    "data": "2026-12-11T12:00:52.097Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500663254",
+    "codice_sistema": "ICCD11181148",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500663254",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500663254",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11181148",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:08:14.355Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Afrodite Landolina (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: statua; figura femminile acefala; fico d'India; teatro greco; erba; mare; cielo; vela; nuvola; città. Categoria merceologica/ tipo evento: turismo; enti di promozione turistica; istituzioni culturali; musei; museo archeologico. Nomi: Teatro Greco; Afrodite Landolina; Museo archeologico regionale Paolo Orsi; ENIT; Ente Nazionale per l'incremento dell'Industrie Turistiche; FS; Ferrovie dello Stato. Luoghi: Siracusa",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "ca 1946",
+      "da": 1946,
+      "a": 1946,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Afrodite Landolina",
+      "Teatro Greco di Siracusa",
+      "panorama di città sul mare"
+    ],
+    "notizie_storiche": "La scultura classica in primo piano è Afrodite o Venere Landolina, rinvenuta nel 1884 e conservata al Museo archeologico regionale Paolo Orsi di Siracusa [cfr. http://www.regione.sicilia.it/beniculturali/dirbenicult/info/beniinamovibili/SrVenere-landolina.html consultato il 12 giugno 2014]. Graficamente, il manifesto potrebbe essere datato alla seconda metà degli anni Quaranta, primi anni Cinquanta, tuttavia la presenza delle annotazioni sabaude nei marchi civili circoscrive l'esecuzione del manifesto entro il 1946",
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "fotocromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ fotocromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": "Altezza: 100 cm Larghezza: 67.4 cm"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 854,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2014-01-15T14:20:51",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

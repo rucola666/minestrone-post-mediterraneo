@@ -1,0 +1,61 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JS9WEG0FSDE3SZQ39B6MGW",
+  "uid_fusi": [],
+  "codice": "SC-A-ICCD-011",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Sfinge (calco)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0900608172"
+  ],
+  "revisione": 8,
+  "creato_il": "2026-12-11T14:49:49.776Z",
+  "modificato_il": "2026-12-11T14:58:53.820Z",
+  "modificato_da": "ScavatoreMediterraneo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 933,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    },
+    {
+      "id": "img01-r01",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 25,
+        "y": 157,
+        "w": 828,
+        "h": 913
+      },
+      "master": {
+        "file": "lavoro/img01-r01.png",
+        "lato_lungo": 913,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 828,
+        "altezza": 913,
+        "stampa_max_cm": 7.7
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

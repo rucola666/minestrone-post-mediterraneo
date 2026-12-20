@@ -1,0 +1,65 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-11T15:26:00.476Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6540&request_locale=it"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "S l1200",
+      "origine": "calcolato"
+    },
+    "datazione": {
+      "valore": "11/12/2026",
+      "da": 2026,
+      "a": 2026,
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Database Yu Gi Oh",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Giapponese",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Non può essere Evocato Normalmente/Posizionato. Deve essere Evocato Specialmente (dalla tua mano) offrendo come Tributo 1 \"Drago Armato LV7\". Puoi mandare 1 carta dalla tua mano al Cimitero; distruggi tutti i mostri scoperti controllati dal tuo avversario.",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "png",
+      "larghezza": 856,
+      "altezza": 1200,
+      "megapixel": 1.03,
+      "dpi_dichiarati": 72,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "Carta"
+    ],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": "10cm x 5cm"
+    }
+  }
+}

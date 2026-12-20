@@ -1,0 +1,86 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:07:07.088Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "124887",
+    "url": "https://www.britishmuseum.org/collection/object/W_1856-0909-51",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-09T22:44:34.259Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Neo-Assyrian relief",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Gypsum wall relief panel: split into three registers. The top register consists of a sequence of events. On the right a lion is being released from its cage by a small boy or eunuch, who is himself protected from the lion by a smaller cage. The lion advances left, and is hit by arrows shot by the king. They fail to kill it, and it leaps at the king who continues… shooting, guarded by a shield-bearer; eunuchs with spare arrows stand behind him. The central register is again read from right to left. On the right an Assyrian horseman, guarded by spearmen in a chariot, distracts a somewhat uninterested lion. The king comes up from the left and grabs the lion by the tail; the king's right hand, not visible here, held a mace ready to strike the lion over the head, as described in the accompanying caption. It is notable that much of the lion's tail has been chipped away, so that the lion has been, as it were, set loose.In the lower register dead lions are brought from the left. A musician with a plectrum plays a triumphant tune on a seven-stringed horizontal harp; there is another man beside him, perhaps a singer, unless we are to envisage a second harp. The tall stand is for burning incense. An elaborate table or altar, laid with a cloth, holds a bowl containing a leg of meat and a jaw, what may be a bunch of onions, and a smaller container. The king himself is pouring a libation, which the caption tells us is wine, over the bodies of four lions. Behind him stand attendants with fans and towels, his bodyguards, and grooms with the royal horses.View more about description",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "645BC-640BC",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Neo-Assyrian",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "Neo-Assyrian",
+      "origine": "catalogo"
+    },
+    "inventario": "124887",
+    "collezione": "British Museum, Middle East",
+    "luogo_rinvenimento": {
+      "valore": "North Palace (Nineveh), Room S (fallen into)",
+      "origine": "catalogo"
+    },
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "wall panel; relief",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "gypsum"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Height: 159 centimetres"
+    },
+    "provenienza": {
+      "place": "Excavated/Findspot: North Palace (Nineveh), Room S (fallen into)Asia: Middle East: Iraq: Iraq, North: Nineveh (historic - Iraq): Kouyunjik: North Palace (Nineveh)"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 2500,
+      "altezza": 1613,
+      "megapixel": 4.03,
+      "dpi_dichiarati": 1000,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 21.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

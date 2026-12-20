@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JSVWVPR91WA6FTY1G4NWWE",
+  "uid_fusi": [],
+  "codice": "AW-F-CP-011",
+  "codici_precedenti": [],
+  "tipo": "ObjF",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Wat meme",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 13,
+  "creato_il": "2026-12-11T14:59:40.022Z",
+  "modificato_il": "2026-12-11T15:13:14.013Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 602,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 602,
+        "altezza": 401,
+        "stampa_max_cm": 5.1
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

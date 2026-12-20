@@ -1,0 +1,171 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T11:15:56.010Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "MdL",
+    "nome": "Musée du Louvre",
+    "id": "E 10660",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010016516",
+    "diritti_immagini": "© Musée du Louvre - see https://collections.louvre.fr/en/page/cgu",
+    "attribuzione": "Musée du Louvre",
+    "estratto_il": "2026-12-08T23:00:06.747Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "figurine d'Horus harponneur",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Horus (debout, bras gauche avancé, bras droit levé, tenant, lance, ?, pagne chendjit, couronne pschent)",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "Date de création/fabrication : Basse Époque (attribution d'après style) (-664 - -332)",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Date de création/fabrication : Basse Époque (attribution d'après style) (-664 - -332)",
+      "origine": "catalogo"
+    },
+    "soggetti_fonte": [
+      "figurine d'Horus harponneur",
+      "lance",
+      "bras droit levé",
+      "bras gauche avancé",
+      "tenant",
+      "debout",
+      "couronne pschent",
+      "Horus",
+      "pagne chendjit",
+      "Basse Époque",
+      "alliage cuivreux"
+    ],
+    "inventario": "E 10660",
+    "collezione": "Département des Antiquités égyptiennes, Musée du Louvre, Département des Antiquités égyptiennes",
+    "luogo_conservazione": {
+      "valore": "Varsovie (Pologne), Muzeum Narodowe w Warszawie (Musée national à Varsovie), salle d'exposition",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "alliage cuivreux"
+    ],
+    "dimensioni": {
+      "testo": "Hauteur: 17,05 cm; Largeur: 5,5 cm; Hauteur avec accessoire: 19 cm"
+    },
+    "provenienza": {
+      "previous_owner": "M. Hoffmann, Jean Henri ; M. Posno, Gustave",
+      "owned_by": "Etat",
+      "held_by": "Musée du Louvre, Département des Antiquités égyptiennes"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 1500,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img06",
+      "formato": "jpeg",
+      "larghezza": 1067,
+      "altezza": 1500,
+      "megapixel": 1.6,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img07",
+      "formato": "jpeg",
+      "larghezza": 1065,
+      "altezza": 1500,
+      "megapixel": 1.6,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

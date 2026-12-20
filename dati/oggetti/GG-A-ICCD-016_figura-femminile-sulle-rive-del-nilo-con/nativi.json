@@ -1,0 +1,97 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:33:22.271Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500663913",
+    "codice_sistema": "ICCD11299961",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500663913",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500663913",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11299961",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:40:32.886Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Figura femminile sulle rive del Nilo con Sfinge e Piramidi (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: figura femminile; anfora; fiume; Nilo; Sfinge; Piramidi; palme. Categoria merceologica/ tipo evento: trasporti; trasporto marittimo; compagnia di navigazione. Nomi: Lloyd Triestino; Mare Adriatico; Espresso Settimanale Europa Egitto. Luoghi: Europa; Egitto; Trieste",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Riccobaldi Del Bava Giuseppe",
+        "date": "1887-1976",
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/5146638fb1f65f577bd401e50d477e5b"
+      }
+    ],
+    "datazione": {
+      "valore": "1930 - 1930 ~",
+      "da": 1930,
+      "a": 1930,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "figura femminile sulle rive del Nilo con Sfinge e Piramidi"
+    ],
+    "notizie_storiche": "La compagnia di navigazione \"LLoyd Triestino\" nacque nel 1836 come branca dell'\"Österreichischer Lloyd-Lloyd Austriaco\", sotto l'Impero asburgico, ed è fra le più antiche Compagnie di Navigazione al mondo. La sua sede centrale e direzione si trovano a Trieste. Dal 1 Marzo 2006 ha assunto il nome di \"Italia marittima\"",
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 854,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2014-01-21T15:02:45",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

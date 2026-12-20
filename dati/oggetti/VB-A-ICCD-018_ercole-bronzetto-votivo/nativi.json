@@ -1,0 +1,122 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "vitamina_B",
+    "data": "2026-12-11T10:12:17.239Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1100089872",
+    "codice_sistema": "ICCD12980381",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1100089872",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1100089872",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD12980381",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:08:35.480Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Ercole (bronzetto votivo)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "bronzetto votivo",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "bronzetto votivo",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "L`eroe è incedente con la gamba sinistra leggermente avanzata. Nella mano destra sollevata impugna la clava, nella sinistra abbassata era probabilmente l'arco; la leontè avvolge i fianchi. Sul volto i lineamenti sono resi da incisioni: i grandi occhi sono sottolieati dalle lunghe sopraccigli, la bocca è carnosa. Gli orecchi sono schiacciati sopra i capelli, che scendono sulla fronte con una frangia di treccioline. Le clavicole sono segnate da incisioni, le membra sono massicce e potenti, il corpo snello e allungato",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "ca 500 a.C-ca 500 a.C",
+      "da": -500,
+      "a": -500,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Ercole"
+    ],
+    "bibliografia": [
+      "Richardson E - 1983",
+      "Piceni Popolo - 1999",
+      "Percossi Serenelli E - 1981",
+      "Baldelli G - 1994-1995",
+      "Colonna G - 1970",
+      "Galli E - 1941"
+    ],
+    "luogo_conservazione": {
+      "valore": "Ancona (AN)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "fusione piena"
+    ],
+    "materia_tecnica_testo": "fusione piena",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 213,
+      "altezza": 511,
+      "megapixel": 0.11,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.3,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 209,
+      "altezza": 481,
+      "megapixel": 0.1,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.1,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 608,
+      "altezza": 1438,
+      "megapixel": 0.87,
+      "dpi_dichiarati": 72,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.2,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

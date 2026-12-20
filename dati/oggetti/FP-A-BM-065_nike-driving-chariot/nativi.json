@@ -1,0 +1,79 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:25:03.060Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "1910,0412.1.b",
+    "url": "https://www.britishmuseum.org/collection/object/G_1910-0412-1-b",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-09T22:45:06.447Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Nike driving chariot",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Cover of bronze mirror-case bearing relief of Nike driving chariot.",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "300BC-280BC",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Hellenistic",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "Hellenistic",
+      "origine": "catalogo"
+    },
+    "inventario": "1910,0412.1.b",
+    "collezione": "British Museum, Greek and Roman",
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "mirror-case",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "bronze"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Diameter: 17 centimetres"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1000,
+      "altezza": 935,
+      "megapixel": 0.94,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2009-04-06T09:33:15",
+      "qualita": "media",
+      "stampa_max_cm": 8.5,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

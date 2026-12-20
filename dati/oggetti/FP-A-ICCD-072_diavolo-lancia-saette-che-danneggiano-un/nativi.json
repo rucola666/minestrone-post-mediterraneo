@@ -1,0 +1,88 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:00:31.488Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500668235",
+    "codice_sistema": "ICCD11427948",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500668235",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500668235",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11427948",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T15:33:32.799Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Diavolo lancia saette che danneggiano un filo elettrico (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: demone; fulmini; arco; filo elettrico; lampadina; prese elettriche spina elettrica; interruttore. Categoria merceologica/ tipo evento: informazione e comunicazione; propaganda di educazione antinfortunistica; associazioni sociali. Nomi: ENPI; Ente nazionale di propaganda per la prevenzione degli infortuni",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "ca 1950-ca 1960",
+      "da": 1950,
+      "a": 1960,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "diavolo lancia saette che danneggiano un filo elettrico"
+    ],
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 854,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2014-04-10T08:50:44",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

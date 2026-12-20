@@ -1,0 +1,104 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:09:39.263Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1500569926",
+    "codice_sistema": "ICCD16842165",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1500569926",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1500569926",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16842165",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:02:09.690Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Testina di satiro",
+      "origine": "utente"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "statuetta/ testa (DI SILENO)",
+        "origine": "catalogo"
+      },
+      {
+        "valore": "Testina di satiro in visione frontale, dal copricapo escono alle due estremita' due…",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "statuetta/ testa di sileno",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "TESTINA DI SATIRO IN VISIONE FRONTALE, DAL COPRICAPO ESCONO ALLE DUE ESTREMITA' DUE CORNA E I CAPELLI PETTINATI IN AVANTI, DIVISI AL CENTRO E TERMINANTI IN UN RICCIOLO; LUNGA BARBA DISEGNATA DA PARTICOLARI INCISI, BAFFIARRICCIATI CHE SCENDONO VERSO IL BASSO. RETRO LISCIO. TRACCE DI COLORE ROSSO SUL VOLTO E DI AZZURRO SUI CAPELLI.;di piccole dimensioni",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "post 425-ante 400",
+      "da": -425,
+      "a": -400,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "statuetta/ testa"
+    ],
+    "luogo_conservazione": {
+      "valore": "Teano (CE)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "pigmento"
+    ],
+    "materia_tecnica_testo": "pigmento",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 1920,
+      "altezza": 1280,
+      "megapixel": 2.46,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 16.3,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 1920,
+      "megapixel": 2.46,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 16.3,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

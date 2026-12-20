@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JVNEX6FARZ1MESYPPW8KVF",
+  "uid_fusi": [],
+  "codice": "SC-F-CP-015",
+  "codici_precedenti": [],
+  "tipo": "ObjF",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Nero Whatsapp",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 12,
+  "creato_il": "2026-12-11T15:31:06.278Z",
+  "modificato_il": "2026-12-11T16:38:43.992Z",
+  "modificato_da": "Sintomatico Mistero",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 194,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 271,
+        "y": 112,
+        "w": 95,
+        "h": 194
+      },
+      "uscita": {
+        "larghezza": 95,
+        "altezza": 194,
+        "stampa_max_cm": 1.6
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

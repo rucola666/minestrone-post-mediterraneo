@@ -1,0 +1,110 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "vitamina_B",
+    "data": "2026-12-11T10:53:12.628Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500659620",
+    "codice_sistema": "ICCD11161014",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500659620",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500659620",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11161014",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:08:18.746Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Palermo Eterna Primavera (manifesto pubblicitario)",
+      "origine": "utente"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      },
+      {
+        "valore": "Anfora (manifesto)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: anfora biansata; agrumi; arancia; limone; pera; fico d'India; marionetta; pupo siciliano; paladino; paesaggio marino; Monte Pellegrino; architetture; chiesa di San Giovanni degli Eremiti; sole. Categoria merceologica/ tipo evento: turismo; enti di promozione turistica. Nomi: Ente Provinciale per il Turismo; ENIT; Ente Nazionale per l'incremento delle Industrie Turistiche. Luoghi: Palermo\n\nagrumi, fichi d'India e pupo siciliano davanti alle vedute del Monte Pellegrino e di San Giovanni degli Eremiti",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Studio Artass Croce"
+      }
+    ],
+    "datazione": {
+      "valore": "1949-1949",
+      "da": 1949,
+      "a": 1949,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "anfora"
+    ],
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": "Altezza: 100 cm Larghezza: 68.5 cm"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 878,
+      "altezza": 1280,
+      "megapixel": 1.12,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-08-29T09:54:33",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 820,
+      "altezza": 623,
+      "megapixel": 0.51,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-08-29T09:54:33",
+      "qualita": "bassa",
+      "stampa_max_cm": 6.9,
+      "derivata_da": "img01"
+    }
+  ]
+}

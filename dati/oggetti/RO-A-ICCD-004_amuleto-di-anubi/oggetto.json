@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JCRDVA1PWWJCFFAN5CDNQ5",
+  "uid_fusi": [],
+  "codice": "RO-A-ICCD-004",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Amuleto di Anubi",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 7,
+  "creato_il": "2026-12-11T11:10:34.860Z",
+  "modificato_il": "2026-12-11T11:38:34.260Z",
+  "modificato_da": "Rolandino",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 2216,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 880,
+        "altezza": 2216,
+        "stampa_max_cm": 18.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

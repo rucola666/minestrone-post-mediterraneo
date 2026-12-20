@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA22R2AQ3X9WVZA6C1TGYAET",
+  "uid_fusi": [],
+  "codice": "FP-A-BM-079",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "fountain-jet",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "bm:1856,1226.1007"
+  ],
+  "revisione": 10,
+  "creato_il": "2026-12-17T13:23:28.215Z",
+  "modificato_il": "2026-12-17T13:25:29.061Z",
+  "modificato_da": "Francesco Palazzo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 2500,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1866,
+        "altezza": 2500,
+        "stampa_max_cm": 21.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

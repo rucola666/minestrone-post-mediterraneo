@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GBWQ97857K3FGCPAHM785M",
+  "uid_fusi": [],
+  "codice": "PP-A-BM-002",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "print",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "bm:1873,0809.460"
+  ],
+  "revisione": 11,
+  "creato_il": "2026-12-10T16:16:58.151Z",
+  "modificato_il": "2026-12-15T19:12:41.719Z",
+  "modificato_da": "babau",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 2500,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1863,
+        "altezza": 2500,
+        "stampa_max_cm": 21.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

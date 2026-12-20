@@ -1,0 +1,95 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T10:40:04.656Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1200754324",
+    "codice_sistema": "ICCD11915809",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1200754324",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1200754324",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11915809",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:05:50.926Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Labbro ripiegato a profilo obliquo, collo cilindrico, spalla piana, anse orizzontali a…",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "hydria",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "hydria",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Labbro ripiegato a profilo obliquo, collo cilindrico, spalla piana, anse orizzontali a bastoncello impostate obliquamente, ansa verticale a nastro, corpo ovoidale, piede strombato. Decorazione accessoria: sul labbro, baccellature; all''esterno dell''orlo, meandro; sul collo, croce uncinata con bracci collegati da volute contrapposte; sulla spalla e nella zona inferiore del corpo, ramo di foglie d''edera alternate a corimbi; alla base del corpo, motivo a raggiera; intorno alle anse, foglioline; sul piede, baccellature. Rappresentazioni figurate: lato A) Europa vestita di chitone sul toro in movimento verso sinistra; al di sotto del toro, due pesci e due delfini guizzanti; davanti al toro, volatile; dietro, Nike con due corone nelle mani, in volo verso sinistra; lato B) due cavalli divergenti sollevati sulle zampe anteriori",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "hydria"
+    ],
+    "luogo_conservazione": {
+      "valore": "Roma (RM)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla",
+      "tornio"
+    ],
+    "materia_tecnica_testo": "argilla, tornio",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 481,
+      "altezza": 669,
+      "megapixel": 0.32,
+      "dpi_dichiarati": 94,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 5.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 481,
+      "altezza": 667,
+      "megapixel": 0.32,
+      "dpi_dichiarati": 94,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 5.6,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JCMR8EWDDZ5DS3RFSB96NQ",
+  "uid_fusi": [],
+  "codice": "AW-A-CP-006",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Giara Mambila",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 30,
+  "creato_il": "2026-12-11T11:08:34.446Z",
+  "modificato_il": "2026-12-11T15:13:46.502Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1295,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 361,
+        "y": 78,
+        "w": 636,
+        "h": 1295
+      },
+      "uscita": {
+        "larghezza": 636,
+        "altezza": 1295,
+        "stampa_max_cm": 11
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "lavoro/img02.png",
+        "lato_lungo": 1292,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1577,
+        "y": 232,
+        "w": 633,
+        "h": 1292
+      },
+      "uscita": {
+        "larghezza": 633,
+        "altezza": 1292,
+        "stampa_max_cm": 10.9
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "lavoro/img03.png",
+        "lato_lungo": 1301,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1585,
+        "y": 198,
+        "w": 612,
+        "h": 1301
+      },
+      "uscita": {
+        "larghezza": 612,
+        "altezza": 1301,
+        "stampa_max_cm": 11
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

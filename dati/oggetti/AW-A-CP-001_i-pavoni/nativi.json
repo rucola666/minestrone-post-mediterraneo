@@ -1,0 +1,73 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T10:01:51.541Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://www.museivillatorlonia.it/it/opera/i-pavoni?hl=en-GB"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "I pavoni",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "1912",
+      "da": 1912,
+      "a": 1912,
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Collezione Paschetto, Torre Pellice",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "La lunetta, eseguita da Cesare Picchiarini per la prima edizione della Mostra della Vetrata Artistica tenutasi nel 1912 a Roma, riscosse, proprio in quell’occasione, gli elogi della critica che ne mise in luce la perfetta fusione raggiunta tra le qualità cromatiche e l’equilibrio della composizione. L’accorta scelta delle paste vitree e dei vetri cabochons utilizzati dall’artista, concorrono a rendere ancor più preziosa l’opera, solidamente strutturata secondo un’impostazione speculare, in cui i due gruppi di tre pavoni affrontati sono separati da un grande vaso di cardi, da cui si sviluppano racemi a spirale.\nL’opera, acquistata sul mercato antiquario, era considerata dispersa, e solo di recente è stata individuata.\nSi tratta di una delle più belle e complesse creazioni nel campo della vetrata, ottenuta con vetri policromi, legati a piombo, dalle brillanti sfumature del verde, del blu e del giallo, a comporre un intricato disegno.\nArricchiscono la composizione numerose gemme e cabochons multicolori, mentre i minuti tasselli in vetro legati a piombo testimoniano la perizia tecnica del Laboratorio Picchiarini.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Umberto Bottazzi"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 600,
+      "altezza": 303,
+      "megapixel": 0.18,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 5.1,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "vetri opalescenti tedeschi di vari colori; inserti di gemme ovali e tonde di vetro antico opalescente"
+    ],
+    "tecniche": [
+      "Vetro antico di Germania",
+      "soffiato a bocca",
+      "colorato in pasta",
+      "placcato",
+      "Legatura con tessitura a piombo di vario spessore",
+      "totalmente sustagnata"
+    ],
+    "dimensioni": {
+      "testo": "alt. 110 cm larg. 210 cm"
+    }
+  }
+}

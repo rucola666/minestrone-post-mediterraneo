@@ -1,0 +1,22 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "sfinge",
+      "antropomorfo",
+      "creatura",
+      "animale",
+      "leone",
+      "umano"
+    ],
+    "evoca": [
+      "forza",
+      "solennità",
+      "regalità"
+    ],
+    "tema": [
+      "decorato"
+    ]
+  },
+  "immagini": {}
+}

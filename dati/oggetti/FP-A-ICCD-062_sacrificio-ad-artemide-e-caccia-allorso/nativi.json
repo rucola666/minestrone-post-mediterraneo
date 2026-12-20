@@ -1,0 +1,75 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:14:24.581Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Lombardia",
+    "id": "4y010-27539_R03",
+    "url": "https://catalogo.beniculturali.it/detail/Lombardia/HistoricOrArtisticProperty/4y010-27539_R03",
+    "uri_lod": "https://w3id.org/arco/resource/Lombardia/HistoricOrArtisticProperty/4y010-27539_R03",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:44:44.426Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Sacrificio ad Artemide e Caccia all'orso (medaglioni dell'Arco di Costantino)",
+      "origine": "utente"
+    },
+    "tipologia": {
+      "valore": "Disegni",
+      "origine": "catalogo"
+    },
+    "luogo_conservazione": {
+      "valore": "Civiche Raccolte Grafiche e Fotografiche del Castello Sforzesco. Gabinetto dei Disegni",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "disegno",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "grafite",
+      "penna e inchiostro (bruno)",
+      "acquerello (bruno",
+      "grigio)"
+    ],
+    "materia_tecnica_testo": "carta/ grafite/ penna e inchiostro (bruno)/ acquerello (bruno, grigio)",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 1015,
+      "megapixel": 1.3,
+      "dpi_dichiarati": 136,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

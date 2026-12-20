@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA203S22TFG5DBHNSA8V655K",
+  "uid_fusi": [],
+  "codice": "FP-A-BM-067",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Cratere a campana a figure rosse",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "bm:1949,0926.2"
+  ],
+  "revisione": 13,
+  "creato_il": "2026-12-17T12:37:26.210Z",
+  "modificato_il": "2026-12-17T12:42:08.000Z",
+  "modificato_da": "Francesco Palazzo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1000,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 838,
+        "altezza": 1000,
+        "stampa_max_cm": 8.5
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

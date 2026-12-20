@@ -1,0 +1,22 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "tema": [
+      "divinità",
+      "egitto",
+      "uomo",
+      "uccello",
+      "cielo",
+      "guerra"
+    ],
+    "evoca": [
+      "forza",
+      "religione",
+      "solenne"
+    ],
+    "soggetti": [
+      "horus"
+    ]
+  },
+  "immagini": {}
+}

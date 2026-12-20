@@ -1,0 +1,110 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:30:33.230Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500661287",
+    "codice_sistema": "ICCD11165857",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500661287",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500661287",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11165857",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:39:33.336Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Sfinge alata su triangolo rovescio (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: simboli; sfinge alata. Categoria merceologica/ tipo evento: associazioni culturali; manifestazioni culturali; esposizioni; esposizione d'arte; pittura. Nomi: Scholle Muenchen; XXV Ausstellung der Secession. Luoghi: Germania; Monaco",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Munzer Adolf",
+        "date": "1870 / 1952-1953",
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/4e8cc19652cd059bd0c141bd8c9584b0"
+      }
+    ],
+    "datazione": {
+      "valore": "1905-1905",
+      "da": 1905,
+      "a": 1905,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "sfinge alata su triangolo rovescio"
+    ],
+    "notizie_storiche": "Un manifesto uguale a questo è conservato a Vienna, Albertina, Sammlungen Online, inventario DG2003/2189 (http://sammlungenonline.albertina.at/?query=Inventarnummer=[DG2003/2189]&showtype=record)",
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 960,
+      "altezza": 1280,
+      "megapixel": 1.23,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-12-04T10:24:06",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 656,
+      "altezza": 615,
+      "megapixel": 0.4,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-12-04T10:24:06",
+      "qualita": "bassa",
+      "stampa_max_cm": 5.6,
+      "derivata_da": "img01"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "ScavatoreMediterraneo",
+    "data": "2026-12-11T10:03:02.443Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500658085",
+    "codice_sistema": "ICCD10668058",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500658085",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500658085",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD10668058",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:03:35.077Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "San Giorgio e il drago (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: santo; animali fantastici; drago; animali; cavallo; lancia; corona; tessere di mosaico. Categoria merceologica/ tipo evento: industria alimentare; bevande; vini speciali; vermut. Nomi: Vermouth Principe; SVPV; Società Vermouth Principe Ventimiglia; san Giorgio. Luoghi: Genova; Ventimiglia",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Ceschi Ferdinando Alias Ceschi Nando",
+        "date": "1905-1970",
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/46613caaadb57be535ffdf33f84020e2"
+      }
+    ],
+    "datazione": {
+      "valore": "1921",
+      "da": 1921,
+      "a": 1921,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "san Giorgio e il drago"
+    ],
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 914,
+      "altezza": 1280,
+      "megapixel": 1.17,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-07-24T09:56:43",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 305,
+      "altezza": 506,
+      "megapixel": 0.15,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-07-24T09:56:43",
+      "qualita": "bassa",
+      "stampa_max_cm": 4.3,
+      "derivata_da": "img01"
+    },
+    {
+      "id": "img01-r02",
+      "formato": "png",
+      "larghezza": 785,
+      "altezza": 357,
+      "megapixel": 0.28,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-07-24T09:56:43",
+      "qualita": "bassa",
+      "stampa_max_cm": 6.6,
+      "derivata_da": "img01"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T10:52:11.868Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "iccd_minp_5022725242271",
+    "codice_sistema": "ICCD16322726",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/iccd_minp_5022725242271",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/iccd_minp_5022725242271",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16322726",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:06:07.203Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "SINGOLO OGGETTO/ statuetta Statuetta di toro fittile",
+      "origine": "catalogo"
+    },
+    "tipologia": {
+      "valore": "singolo oggetto/ statuetta statuetta di toro fittile",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "luogo_conservazione": {
+      "valore": "Vibo Valentia (VV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "categoria": "archeologico",
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 465,
+      "altezza": 350,
+      "megapixel": 0.16,
+      "dpi_dichiarati": 220,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 3.9,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

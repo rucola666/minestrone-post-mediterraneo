@@ -1,0 +1,44 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T15:13:19.291Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://www.ravennawebtv.it/associazione-clama-m-e-t-a-punta-marina-il-circo-mediatico-dei-pavoni/"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Pavoni a Punta Marina",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 900,
+      "altezza": 504,
+      "megapixel": 0.45,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 7.6,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "foto": {
+    "fotografo": null,
+    "supporto": null,
+    "tecnica": null,
+    "luogo_ripresa": null
+  }
+}

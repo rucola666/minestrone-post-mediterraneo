@@ -1,0 +1,147 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:29:36.401Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0100172262",
+    "codice_sistema": "ICCD2289628",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0100172262",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0100172262",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD2289628",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:46:30.101Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Serie di quattro vasi con pigna sommitale",
+      "origine": "utente"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "vaso (serie)",
+        "origine": "catalogo"
+      },
+      {
+        "valore": "Serie di quattro vasi con plinto ottagonale di base, piedistallo con corpo composto da…",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "vaso",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Serie di quattro vasi con plinto ottagonale di base, piedistallo con corpo composto da un primo elemento circolare scanalato - concavo convesso e una seconda parte concava; un successivo elemento circolare di copertura rudentato reca alla sommità una pigna terminale",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1725-1749",
+      "da": 1725,
+      "a": 1749,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "vaso"
+    ],
+    "iconclass": [
+      "48 A 98 54"
+    ],
+    "notizie_storiche": "I quattro vasi decorativi, che presentano sulla sommità una pigna, sono presenti sulle quinte architettoniche sia del Belvedere nord, ai lati della nicchia ovale, sia della rotonda del Padiglione dei Solinghi, ai lati del frontone (E. Olivero, La Villa della Regina a Torino, Torino 1942, p. 36). L'ampliamento delle strutture delle due rotonde laterali a nord e a sud è da ascriversi ai lavori intrapresi alla villa da Filippo Juvarra a partire dagli anni 1723-24 (interventi di rinnovo interno) e 1729 (rifacimento del corpo centrale) e proseguiti da G. P. Baroni di Tavigliano fino alla metà del Settecento (: G. Gritella, Juvarra. L'architettura, Modena 1992, vol. II, pp. 178-181); a quest'ultima fase del cantiere dovrebbe riferirsi la collocazione della serie di vasi nel complesso, come è già stato indicato da P. Cornaglia scheda OASBASTO). Cornaglia ha infatti sottolineato che vasi identici sono ben individuabili in un disegno del Baroni di Tavigliano per il padiglione non realizzato della terrazza laterale sinistra (G. Gritella, 1992, vol. II, p. 180, fig. 189), e sono confrontabili anche con le urne poste sulle balaustre di coronamento di Palazzo Madama a Torino (1718) e con quelli posti in simile modalità nel Palazzo de la Granja a S. Ildefonso (1735) opera di Giovanni Baratta (G. Gritella, 1992, vol. I, p. 440, vol. II, pp. 433-438). Il Testimoniale di Stato della Vigna della Regina ed annesso palazzo Chiablese, del 1864 (AST, Corte, Genio civile di Torino, versamento 1936, mazzo 17, n. 49) registra, per il Belvedere nord, \"in fronte al secondo pianerottolo prospettiva a semicircolo con riquadro e frontone di finimento ed inferiormente al timpano sfondo con cornice ovale in cui trovasi busto in marmo mutilato e nei laterali è terminata questa prospettiva da due vasi in marmo con fiamma di finimento il tutto abbisognevole di riparazioni meno gli oggetti in marmo\"",
+    "bibliografia": [
+      "Gritella G - 1992",
+      "bibliografia di confronto: Gritella G - 1992",
+      "Olivero E - 1942"
+    ],
+    "luogo_conservazione": {
+      "valore": "Torino (TO)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "ambito piemontese",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "marmo bianco"
+    ],
+    "tecniche": [
+      "scultura"
+    ],
+    "materia_tecnica_testo": "marmo bianco/ scultura",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 898,
+      "altezza": 1280,
+      "megapixel": 1.15,
+      "dpi_dichiarati": 181,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 840,
+      "altezza": 1280,
+      "megapixel": 1.08,
+      "dpi_dichiarati": 181,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 898,
+      "altezza": 1280,
+      "megapixel": 1.15,
+      "dpi_dichiarati": 181,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 898,
+      "altezza": 1280,
+      "megapixel": 1.15,
+      "dpi_dichiarati": 181,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T15:15:47.970Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "L'urlo",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "1893",
+      "da": 1893,
+      "a": 1893,
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Museo nazionale di Oslo",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "espressionismo",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "L'Urlo (Skrik) è un'opera iconica realizzata dal pittore norvegese Edvard Munch a partire dal 1893 (in più versioni, tra cui quella celebre a tempera e pastello su cartone conservata a Oslo) e rappresenta l'angoscia esistenziale, il panico e la solitudine dell'essere umano.",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 3000,
+      "altezza": 3822,
+      "megapixel": 11.47,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.4,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "cartone",
+      "carta",
+      "pannelli"
+    ],
+    "tecniche": [
+      "tempera",
+      "olio",
+      "pastello",
+      "pigmenti sintetici"
+    ],
+    "dimensioni": {
+      "testo": "74cm × 56 cm"
+    }
+  }
+}

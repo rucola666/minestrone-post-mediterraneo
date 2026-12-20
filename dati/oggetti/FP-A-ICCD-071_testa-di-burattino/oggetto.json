@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA218T3V809DDTQ5HTKGRD2T",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-071",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "testa di burattino",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:4p030-00088_R03"
+  ],
+  "revisione": 11,
+  "creato_il": "2026-12-17T12:57:39.707Z",
+  "modificato_il": "2026-12-17T13:00:09.886Z",
+  "modificato_da": "Francesco Palazzo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 768,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 512,
+        "altezza": 768,
+        "stampa_max_cm": 6.5
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

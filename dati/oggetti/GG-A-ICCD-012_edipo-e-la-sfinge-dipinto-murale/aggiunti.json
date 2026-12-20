@@ -1,0 +1,25 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "edipo",
+      "sfinge",
+      "creatura",
+      "uomo",
+      "pastore",
+      "leone",
+      "antropomorfo"
+    ],
+    "tema": [
+      "incontro",
+      "discorso",
+      "guida"
+    ],
+    "evoca": [
+      "complessità",
+      "solennità",
+      "compostezza"
+    ]
+  },
+  "immagini": {}
+}

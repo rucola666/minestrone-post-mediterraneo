@@ -1,0 +1,52 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "rucoletta",
+    "data": "2026-12-10T16:32:10.011Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Pavoni",
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Venezia",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Venezia",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 2256,
+      "altezza": 4000,
+      "megapixel": 9.02,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": "2026-09-27T18:04:03",
+      "qualita": "alta",
+      "stampa_max_cm": 33.9,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JAQW76GYP4QFD0SJVXYX48",
+  "uid_fusi": [],
+  "codice": "GG-A-ICCD-023",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Collezione Castellani A: lotta tra Eracle ed il toro di Creta B: komos In A: scena di…",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1200754130"
+  ],
+  "revisione": 16,
+  "creato_il": "2026-12-11T10:35:19.654Z",
+  "modificato_il": "2026-12-11T10:39:55.033Z",
+  "modificato_da": "Gal",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 800,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 800,
+        "altezza": 610,
+        "stampa_max_cm": 6.8
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "originali/img02.jpg",
+        "lato_lungo": 800,
+        "ridotto": false
+      },
+      "ruolo": "principale",
+      "uscita": {
+        "larghezza": 642,
+        "altezza": 800,
+        "stampa_max_cm": 6.8
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "originali/img03.jpg",
+        "lato_lungo": 800,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 654,
+        "altezza": 800,
+        "stampa_max_cm": 6.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img02",
+    "quadrante": "silhouette-piena"
+  }
+}

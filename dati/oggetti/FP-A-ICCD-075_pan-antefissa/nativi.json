@@ -1,0 +1,82 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:12:45.535Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1600017945",
+    "codice_sistema": "ICCD11301016",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1600017945",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1600017945",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11301016",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T15:27:10.376Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Pan (antefissa)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "antefissa",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "antefissa",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "confronta scheda pregressa allegata",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Pan"
+    ],
+    "luogo_conservazione": {
+      "valore": "Taranto (TA)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla"
+    ],
+    "tecniche": [
+      "ingobbiatura"
+    ],
+    "materia_tecnica_testo": "argilla/ ingobbiatura",
+    "categoria": "archeologico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 871,
+      "altezza": 1024,
+      "megapixel": 0.89,
+      "dpi_dichiarati": 72,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

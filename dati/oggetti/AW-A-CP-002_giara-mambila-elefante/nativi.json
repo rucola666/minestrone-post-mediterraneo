@@ -1,0 +1,105 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T09:01:45.239Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Giara Mambila Elefante",
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Camerun",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Collezione Privata",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Mambila",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Giara in terracotta del popolo Mambila della regione del Grassland. Queste giare sono chiamate \"tadep\" o \"ike\" e portano spesso attributi spirituali.",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img02",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img04",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "terracotta",
+      "ceramica"
+    ],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": "altezza 33 cm, largezza 20 cm, profondità 16cm"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GC43N0MSEZFMCKS98JP465",
+  "uid_fusi": [],
+  "codice": "RU-A-CP-006",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Peacock sanmarco venice",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 9,
+  "creato_il": "2026-12-10T16:21:00.192Z",
+  "modificato_il": "2026-12-11T14:41:14.484Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 736,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 736,
+        "altezza": 505,
+        "stampa_max_cm": 6.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

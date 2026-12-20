@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JDCXDKP1XPZK5R4CP887QG",
+  "uid_fusi": [],
+  "codice": "RO-A-CP-006",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "‘Cannibals on the Caribbean Island’",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 7,
+  "creato_il": "2026-12-11T11:21:46.163Z",
+  "modificato_il": "2026-12-11T11:37:25.864Z",
+  "modificato_da": "Rolandino",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 762,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 762,
+        "altezza": 562,
+        "stampa_max_cm": 6.5
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

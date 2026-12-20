@@ -1,0 +1,99 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9P4DAK5D8N3AH8X93SZSHYV",
+  "uid_fusi": [],
+  "codice": "EL-A-ICCD-007",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Pegaso (statuetta)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0500417500"
+  ],
+  "revisione": 14,
+  "creato_il": "2026-12-12T22:01:40.200Z",
+  "modificato_il": "2026-12-15T19:00:51.172Z",
+  "modificato_da": "babau",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 850,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "lavoro/img02.png",
+        "lato_lungo": 882,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 0,
+        "y": 199,
+        "w": 882,
+        "h": 815
+      },
+      "uscita": {
+        "larghezza": 882,
+        "altezza": 815,
+        "stampa_max_cm": 7.5
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "originali/img03.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1280,
+        "altezza": 850,
+        "stampa_max_cm": 10.8
+      }
+    },
+    {
+      "id": "img04",
+      "master": {
+        "file": "originali/img04.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 850,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    },
+    {
+      "id": "img05",
+      "master": {
+        "file": "originali/img05.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1280,
+        "altezza": 850,
+        "stampa_max_cm": 10.8
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

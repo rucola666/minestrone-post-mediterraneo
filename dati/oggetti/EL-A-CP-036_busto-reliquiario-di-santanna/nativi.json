@@ -1,0 +1,72 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Sintomatico Mistero",
+    "data": "2026-12-17T09:13:46.307Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://museocivicocastelbuono.it/arte-sacra/"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Busto Reliquiario di Sant'Anna",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "1521",
+      "da": 1521,
+      "a": 1521,
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Castelbuono (PA)",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Museo Civico i Castelbuono (Palazzo Ventimiglia)",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Il corpus più prezioso dell'intera collezione, il reliquiario argenteo che custodisce il Teschio di Sant'Anna, custodito nella Cappella Palatina.\n\nCommissionato nel 1521 da Isabella Moncada, è un'opera di oreficeria di eccezionale fattura — non solo un oggetto sacro, ma il simbolo tangibile del patto tra i Ventimiglia e la comunità di Castelbuono.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Ignoto argentiere siciliano"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 3024,
+      "altezza": 4032,
+      "megapixel": 12.19,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": "2026-10-23T15:39:23",
+      "qualita": "alta",
+      "stampa_max_cm": 34.1,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "lamina d'argento e argento d'orato"
+    ],
+    "tecniche": [
+      "Oreficeria"
+    ],
+    "dimensioni": {
+      "testo": "altezza ~80 cm"
+    }
+  }
+}

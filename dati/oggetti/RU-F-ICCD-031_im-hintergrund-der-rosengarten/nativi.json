@@ -1,0 +1,74 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "Rucoletta",
+    "data": "2026-12-16T09:55:09.755Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Alto Adige",
+    "id": "120024345",
+    "url": "https://catalogo.beniculturali.it/detail/AltoAdige/PhotographicHeritage/120024345",
+    "uri_lod": "https://w3id.org/arco/resource/AltoAdige/PhotographicHeritage/120024345",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:53:32.294Z",
+    "categoria_fonte": "PhotographicHeritage"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Im Hintergrund der Rosengarten",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "Positivo",
+        "origine": "catalogo"
+      }
+    ],
+    "descrizione": {
+      "valore": "Jäger mit Jagdhund. Im Hintergrund der Rosengarten.",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1950/01/01-1969/12/31",
+      "da": 1950,
+      "a": 1969,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "Amt für Film und Medien, Autonome Provinz Bozen-Südtirol",
+    "soggetti_fonte": [
+      "veduta",
+      "Jäger",
+      "cane"
+    ]
+  },
+  "foto": {
+    "fotografo": "Foto Löbl, Bad Tölz/oberbayern",
+    "supporto": "positivo",
+    "tecnica": "fotografato (positiva)",
+    "nativa_digitale": false,
+    "luogo_ripresa": null
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 761,
+      "altezza": 999,
+      "megapixel": 0.76,
+      "dpi_dichiarati": 75,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.5,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

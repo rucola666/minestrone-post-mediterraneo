@@ -1,0 +1,76 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Sintomatico Mistero",
+    "data": "2026-12-17T11:07:47.832Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://ilcollezionismodeisantini.wordpress.com/wp-content/uploads/2019/06/img042.jpg?w=1024&h=797"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Santino traforato",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "ca. 1850-1870",
+      "da": 1850,
+      "a": 1870,
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Collezione privata",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Francese",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Immagine devozionale (santino o canivet) rettangolare con bordo traforato a motivi geometrici e floreali realizzato a fustella meccanica. Al centro, entro una cornice lineare, è raffigurata a figura intera Santa Marta di Betania (BEATA MARTHA HOSPITA CHRISTI / ORA PRO NOBIS), stante e nimbata, con velo sul capo e ampio manto drappeggiato; con la mano destra impugna un aspersorio astile sormontato da una stella/croce e con la sinistra regge un secchiello per l'acqua benedetta. Ai suoi piedi giace ammansita la Tarasca, il drago leggendario della Provenza dalla testa ferina e coda squamosa avvolta a spirale; in primo piano sul terreno sono sparsi resti ossei e un teschio umano, mentre sullo sfondo a destra si scorge una fortificazione.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Mlle Renaud"
+      },
+      {
+        "nome": "A. Weschulgen (editore)"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "webp",
+      "larghezza": 1024,
+      "altezza": 796,
+      "megapixel": 0.82,
+      "dpi_dichiarati": null,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null,
+      "gps": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "Carta traforata"
+    ],
+    "tecniche": [
+      "Incisione calcografica",
+      "fustellatura meccanica"
+    ],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}
