@@ -10,7 +10,6 @@ Data: 20 dicembre 2026 · Richiesto da Rocco · Stato: da approvare
 
 - Si pubblicano solo le elaborazioni web (WebP, max 1600 px), mai le foto originali. Dalle immagini si tolgono i dati EXIF.
 - Sito di sola consultazione.
-- La scheda tiene separati "secondo il catalogo" e "secondo noi"; la fonte si vede sempre.
 - **Tutti gli oggetti vanno online**, anche quelli senza diritti dichiarati. Se qualcosa viene escluso (per esempio per un errore nei dati), finisce in un rapporto.
 - Il GPS si pubblica solo dove attivato a mano.
 - Funziona su telefono (da 360 px), è leggera, e ogni vista si può condividere con un link.
