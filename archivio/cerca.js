@@ -82,10 +82,16 @@ export function suggerisci(indice, tag, testo, max = 8) {
   return candidati.slice(0, max).map((c) => c.etichetta);
 }
 
-/** Ordine cronologico sull'anno di inizio; chi non ha anno va sempre in fondo. */
-export function ordina(risultati, verso = 'cresc') {
-  const anno = (r) => (Number.isFinite(r.oggetto.nativi?.datazione?.da) ? r.oggetto.nativi.datazione.da : null);
+/**
+ * campo 'crono': anno di inizio della datazione; chi non ha anno va sempre in fondo.
+ * campo 'reg': ordine di registrazione (l'uid dell'oggetto è un ULID: cresce con la data in cui è stato registrato).
+ */
+export function ordina(risultati, campo = 'crono', verso = 'cresc') {
   const segno = verso === 'decr' ? -1 : 1;
+  if (campo === 'reg') {
+    return [...risultati].sort((a, b) => segno * (a.oggetto.uid < b.oggetto.uid ? -1 : a.oggetto.uid > b.oggetto.uid ? 1 : 0));
+  }
+  const anno = (r) => (Number.isFinite(r.oggetto.nativi?.datazione?.da) ? r.oggetto.nativi.datazione.da : null);
   return [...risultati].sort((a, b) => {
     const x = anno(a), y = anno(b);
     if (x === null || y === null) return (x === null) - (y === null);

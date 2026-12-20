@@ -8,7 +8,7 @@ import { leggiStato, scriviStato, visti, COLONNE_DESKTOP, COLONNE_TELEFONO } fro
 const $ = (id) => document.getElementById(id);
 const campo = $('cerca'), lista = $('suggerimenti'), scelti = $('tag-scelti');
 const griglia = $('griglia'), conta = $('conta'), vuoto = $('vuoto');
-const verso = $('verso'), tratto = $('tratto'), pallini = $('colonne');
+const campoOrdine = $('campo-ordine'), verso = $('verso'), tratto = $('tratto'), pallini = $('colonne');
 
 const misuraTelefono = matchMedia('(max-width: 699px)');
 const giaVisti = visti();
@@ -28,7 +28,7 @@ function aggiornaLink() {
 }
 
 function disegna() {
-  const risultati = ordina(filtra(indice, stato.tag), stato.ord);
+  const risultati = ordina(filtra(indice, stato.tag), stato.ord, stato.verso);
   const nImmagini = risultati.reduce((n, r) => n + r.immagini.length, 0);
   conta.textContent = `${risultati.length} ${risultati.length === 1 ? 'oggetto' : 'oggetti'} · ${nImmagini} ${nImmagini === 1 ? 'immagine' : 'immagini'}`;
   vuoto.hidden = risultati.length > 0;
@@ -199,7 +199,16 @@ document.addEventListener('keydown', (e) => {
   else if (e.key === '-' || e.key === '_') passoColonne(+1);
 });
 
-$('ordina').addEventListener('click', () => cambia(() => { stato.ord = verso.value; }));
+// la freccia cambia il verso scelto; l'ordine si applica premendo "Ordina"
+let versoScelto = 'cresc';
+function mostraVerso() {
+  const cresc = versoScelto === 'cresc';
+  verso.textContent = cresc ? '↑' : '↓';
+  verso.title = cresc ? 'Crescente' : 'Decrescente';
+  verso.setAttribute('aria-label', verso.title);
+}
+verso.addEventListener('click', () => { versoScelto = versoScelto === 'cresc' ? 'decr' : 'cresc'; mostraVerso(); });
+$('ordina').addEventListener('click', () => cambia(() => { stato.ord = campoOrdine.value; stato.verso = versoScelto; }));
 tratto.addEventListener('change', () => cambia(() => { stato.tratto = tratto.checked; }));
 
 // ---------- Griglia: clic, dito tenuto, pizzico ----------
@@ -264,7 +273,9 @@ misuraTelefono.addEventListener('change', () => {
 });
 
 function sincronizzaComandi() {
-  verso.value = stato.ord;
+  campoOrdine.value = stato.ord;
+  versoScelto = stato.verso;
+  mostraVerso();
   tratto.checked = stato.tratto;
 }
 

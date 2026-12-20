@@ -23,7 +23,7 @@ Data: 20 dicembre 2026 · Richiesto da Rocco · Stato: approvato da Rocco
 │ vaso ×       │  ▢ ▢ ▢ ▢ ▢                           │
 │              │  ▢ ▢ ▢ ▢ ▢                           │
 │ Colonne ●●○○ │                                      │
-│ Ordina [▾] ⏎ │                                      │
+│ [Cron.▾|↑|Ordina]│                                      │
 │ (◯ )         │                                      │
 └──────────────┴──────────────────────────────────────┘
 ```
@@ -55,10 +55,11 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 - Niente cursore. 4 densità come pallini cliccabili (4, 6, 8, 10; partenza 6), a pulsanti a segmenti come la scelta della tassonomia nell'app, con i tasti + e − come scorciatoia. Il cambio è animato.
 - Griglia "a cascata" come nel sito di metà laboratorio: colonne di pari larghezza, ogni immagine con le sue proporzioni, nella colonna più corta. Su desktop una colonna non scende sotto i 90 px: le densità che non ci stanno sono spente.
 
-### Ordina
+### Ordine
 
-- Menu a tendina: cronologico crescente / cronologico decrescente, più il bottone "Ordina".
-- Si usa l'anno numerico della datazione (`da`). Gli oggetti senza anno vanno **sempre in fondo** (oggi sono circa 40 su 88).
+- Riquadro "Ordine": menu a tendina (cronologico / registrazione), bottone con freccia ↑/↓ (crescente/decrescente, si cambia cliccando) e bottone "Ordina", uniti come i pulsanti delle colonne. L'ordine si applica premendo "Ordina".
+- Cronologico: anno numerico della datazione (`da`); gli oggetti senza anno vanno **sempre in fondo**.
+- Registrazione: data in cui l'oggetto è stato registrato (l'uid è un ULID, che cresce con la data).
 - Tolti: ordina per codice, ordina per titolo.
 
 ### Rese al passaggio del mouse

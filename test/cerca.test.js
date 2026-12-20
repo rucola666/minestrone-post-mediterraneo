@@ -78,6 +78,12 @@ test('suggerisci mostra il testo originale', () => {
 
 test('ordina: senza anno sempre in fondo', () => {
   const r = filtra(indice, []);
-  assert.deepEqual(ordina(r, 'cresc').map((x) => x.oggetto.uid), ['V', 'S', 'G']);
-  assert.deepEqual(ordina(r, 'decr').map((x) => x.oggetto.uid), ['S', 'V', 'G']);
+  assert.deepEqual(ordina(r, 'crono', 'cresc').map((x) => x.oggetto.uid), ['V', 'S', 'G']);
+  assert.deepEqual(ordina(r, 'crono', 'decr').map((x) => x.oggetto.uid), ['S', 'V', 'G']);
+});
+
+test('ordina per registrazione: il codice uid cresce con la data di registrazione', () => {
+  const r = filtra(indice, []);
+  assert.deepEqual(ordina(r, 'reg', 'cresc').map((x) => x.oggetto.uid), ['G', 'S', 'V']);
+  assert.deepEqual(ordina(r, 'reg', 'decr').map((x) => x.oggetto.uid), ['V', 'S', 'G']);
 });

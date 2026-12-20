@@ -3,8 +3,6 @@
 .ambiguazione { display: grid; grid-template-columns: 240px 1fr; gap: 28px; padding: 20px var(--margine) 48px; align-items: start; }
 .comandi { position: sticky; top: 16px; display: flex; flex-direction: column; gap: 12px; }
 .comandi .t-etichetta { margin: 8px 0 -4px; }
-.riga { display: flex; gap: 8px; }
-.riga select { flex: 1; min-width: 0; }
 .solo-desktop { display: flex; flex-direction: column; gap: 12px; }
 input.interruttore-binario {
   appearance: none; -webkit-appearance: none; position: relative; align-self: flex-start; margin: 0;
@@ -41,6 +39,10 @@ input.interruttore-binario:checked::after { background: var(--carta); transform:
 .segmenti { display: flex; flex-wrap: nowrap; gap: 0; }
 .segmenti > button { flex: 1 1 0; min-height: 38px; padding: 4px 0; margin-left: -1.5px; white-space: nowrap; }
 .segmenti > button:first-child { margin-left: 0; }
+/* Ordine: menu, freccia e "Ordina" uniti come i pulsanti delle colonne */
+.ordine > select { flex: 1 1 auto; min-width: 0; padding: 4px 22px 4px 10px; font-size: 14px; border-radius: var(--raggio) 0 0 var(--raggio); background-position: calc(100% - 13px) 50%, calc(100% - 8px) 50%; }
+.ordine > #verso { flex: 0 0 36px; font-size: 16px; }
+.ordine > #ordina { flex: 0 0 auto; padding: 4px 10px; }
 
 /* Griglia: immagini, una sopra l'altra (base e resa che si rivela) */
 .conta-risultati { margin: 0 0 12px; }

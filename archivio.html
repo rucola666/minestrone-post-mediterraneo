@@ -37,12 +37,13 @@
         <p class="t-etichetta">Colonne</p>
         <div id="colonne" class="segmenti" role="group" aria-label="Colonne"></div>
 
-        <p class="t-etichetta"><label for="verso">Ordine cronologico</label></p>
-        <div class="riga">
-          <select id="verso">
-            <option value="cresc">Crescente</option>
-            <option value="decr">Decrescente</option>
+        <p class="t-etichetta"><label for="campo-ordine">Ordine</label></p>
+        <div class="segmenti ordine" role="group" aria-label="Ordine">
+          <select id="campo-ordine">
+            <option value="crono">Cronologico</option>
+            <option value="reg">Registrazione</option>
           </select>
+          <button id="verso" type="button" aria-label="Crescente" title="Crescente">↑</button>
           <button id="ordina" type="button">Ordina</button>
         </div>
 

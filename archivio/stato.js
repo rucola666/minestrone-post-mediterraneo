@@ -2,7 +2,7 @@
 
 export const COLONNE_DESKTOP = [4, 6, 8, 10];
 export const COLONNE_TELEFONO = { min: 2, max: 5 };
-const partenza = (telefono) => ({ tag: [], col: telefono ? 3 : 6, ord: 'cresc', tratto: false });
+const partenza = (telefono) => ({ tag: [], col: telefono ? 3 : 6, ord: 'crono', verso: 'cresc', tratto: false });
 
 /** Legge il link (la parte dopo "?"). Ciò che non è valido torna al valore di partenza. */
 export function leggiStato(search, telefono) {
@@ -13,7 +13,8 @@ export function leggiStato(search, telefono) {
   const valida = telefono ? Number.isInteger(col) && col >= COLONNE_TELEFONO.min && col <= COLONNE_TELEFONO.max
     : COLONNE_DESKTOP.includes(col);
   if (valida) s.col = col;
-  if (p.get('ord') === 'decr') s.ord = 'decr';
+  if (p.get('ord') === 'reg') s.ord = 'reg';
+  if (p.get('verso') === 'decr' || p.get('ord') === 'decr') s.verso = 'decr'; // ord=decr: link di prima
   if (!telefono && p.get('tratto') === '1') s.tratto = true;
   return s;
 }
@@ -25,6 +26,7 @@ export function scriviStato(stato, telefono = false) {
   for (const t of stato.tag) p.append('tag', t);
   if (stato.col !== base.col) p.set('col', stato.col);
   if (stato.ord !== base.ord) p.set('ord', stato.ord);
+  if (stato.verso !== base.verso) p.set('verso', stato.verso);
   if (stato.tratto) p.set('tratto', '1');
   const q = p.toString();
   return q ? `?${q}` : '';
