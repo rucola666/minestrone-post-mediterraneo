@@ -1,6 +1,6 @@
 # Pagina di ambiguazione: progetto
 
-Data: 20 dicembre 2026 · Richiesto da Rocco · Stato: da approvare
+Data: 20 dicembre 2026 · Richiesto da Rocco · Stato: approvato da Rocco
 
 ## A cosa serve
 
@@ -38,8 +38,8 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 - **Cosa conta come tag**:
   - tutti i tag dei partecipanti (`aggiunti`: tema, evoca, autenticità, soggetti…), sia dell'oggetto sia delle singole immagini;
   - i dati nativi brevi come tag interi: titolo, tipologia, cultura, luoghi, soggetti della fonte, materiali, tecniche, categoria, datazione (testo);
-  - *proposta*: la descrizione è cercabile a parole, ma le sue parole **non** finiscono tra i suggerimenti (si riempirebbero di "con", "della"…).
-- *Proposta*: maiuscole e accenti non contano nel confronto.
+  - la descrizione è cercabile a parole, ma le sue parole **non** finiscono tra i suggerimenti (si riempirebbero di "con", "della"…).
+- maiuscole e accenti non contano nel confronto.
 
 ### Cosa mostra la griglia: immagini, non oggetti
 
@@ -79,13 +79,13 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 ```
 
 - Cerca fisso in alto; sotto, i tag scelti in una riga che scorre di lato.
-- Niente comandi per colonne e ordina. **3 colonne** di partenza; allargando o stringendo con due dita (come lo zoom di una foto) cambia il numero di colonne (*proposta*: da 2 a 5).
-- Tenendo il dito su un'immagine compare la seconda resa (mezzitoni, o tratto se il toggle è acceso); lasciandolo torna la silhouette. Un tocco apre la scheda. *Proposta*: il toggle "tratto" sta in fondo alla riga dei tag.
+- Niente comandi per colonne e ordina. **3 colonne** di partenza; allargando o stringendo con due dita (come lo zoom di una foto) cambia il numero di colonne (da 2 a 5).
+- Tenendo il dito su un'immagine compare la seconda resa (mezzitoni, o tratto se il toggle è acceso); lasciandolo torna la silhouette. Un tocco apre la scheda. Il toggle "tratto" non c'è nel mobile.
 - **Oggetti già visti**: dopo aver aperto la scheda di un oggetto, nella griglia le sue immagini restano in mezzitoni. Il segno resta anche tornando sul sito nei giorni seguenti (salvato sul telefono). Non c'è un tasto per azzerarlo.
 
 ## Link condivisibili
 
-*Proposta*: il link della pagina si aggiorna da solo con tag scelti, colonne, ordine e toggle. Chi lo apre vede la stessa vista.
+il link della pagina si aggiorna da solo con tag scelti, colonne, ordine e toggle. Chi lo apre vede la stessa vista.
 
 ## Scheda dell'oggetto (nota per la parte comune)
 
@@ -112,4 +112,4 @@ Una sola strada sensata: pagina statica, JavaScript semplice senza librerie, com
 
 ## Lasciato al costruttore
 
-Animazioni, aspetto preciso dei suggerimenti (quanti e in che ordine; *proposta*: i più frequenti tra i risultati), tastiera nel cerca (frecce per scegliere un suggerimento), messaggio quando non c'è nessun risultato.
+Animazioni, aspetto preciso dei suggerimenti (ordinati con i più frequenti tra i risultati), tastiera nel cerca (frecce per scegliere un suggerimento), messaggio quando non c'è nessun risultato.
