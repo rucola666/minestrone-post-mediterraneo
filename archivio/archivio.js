@@ -11,7 +11,6 @@ const griglia = $('griglia'), conta = $('conta'), vuoto = $('vuoto');
 const verso = $('verso'), tratto = $('tratto'), pallini = $('colonne');
 
 const misuraTelefono = matchMedia('(max-width: 699px)');
-const tocco = matchMedia('(hover: none)');   // telefono e tablet: niente mouse
 const giaVisti = visti();
 const LARGHEZZA_MINIMA = 90; // px: sotto questa larghezza una colonna non scende (desktop)
 
@@ -36,7 +35,9 @@ function disegna() {
 
   // Griglia "a cascata" (come nel sito di metà laboratorio): colonne di pari larghezza, ogni immagine
   // con le sue proporzioni, messa nella colonna più corta così l'ordine di lettura resta da sinistra a destra.
-  const resa = stato.tratto ? 'tratto' : 'mezzitoni';
+  // base: silhouette, o tratto con l'interruttore acceso; al passaggio sempre mezzitoni.
+  // Un oggetto già aperto nella scheda resta in mezzitoni (segno che è già stato navigato).
+  const resaBase = stato.tratto ? 'tratto' : 'silhouette-piena';
   const n = colonneEffettive();
   const colonne = Array.from({ length: n }, () => { const c = document.createElement('div'); c.className = 'colonna'; return c; });
   const altezze = new Array(n).fill(0);
@@ -56,8 +57,8 @@ function disegna() {
       base.className = 'base'; rivela.className = 'rivela';
       base.alt = rivela.alt = ''; base.loading = rivela.loading = 'lazy'; base.decoding = rivela.decoding = 'async';
       base.draggable = rivela.draggable = false;
-      base.src = urlImmagine(oggetto, id, tocco.matches && giaVisti.ha(oggetto.uid) ? 'mezzitoni' : 'silhouette-piena');
-      rivela.src = urlImmagine(oggetto, id, resa);
+      base.src = urlImmagine(oggetto, id, giaVisti.ha(oggetto.uid) ? 'mezzitoni' : resaBase);
+      rivela.src = urlImmagine(oggetto, id, 'mezzitoni');
       b.append(base, rivela);
       const i = altezze.indexOf(Math.min(...altezze));
       colonne[i].append(b);
@@ -242,10 +243,9 @@ griglia.addEventListener('touchmove', (e) => {
 }, { passive: false });
 griglia.addEventListener('touchend', (e) => { if (e.touches.length < 2) pizzico = null; });
 
-// ---------- Già visti (telefono): dopo la scheda l'oggetto resta in mezzitoni ----------
+// ---------- Già visti: dopo la scheda l'oggetto resta in mezzitoni ----------
 
 document.addEventListener('scheda-aperta', (e) => {
-  if (!tocco.matches) return;
   const { uid } = e.detail;
   giaVisti.segna(uid);
   const oggetto = perUid.get(uid);

@@ -24,7 +24,7 @@ Data: 20 dicembre 2026 · Richiesto da Rocco · Stato: approvato da Rocco
 │              │  ▢ ▢ ▢ ▢ ▢                           │
 │ Colonne ●●○○ │                                      │
 │ Ordina [▾] ⏎ │                                      │
-│ ◯ tratto     │                                      │
+│ (◯ )         │                                      │
 └──────────────┴──────────────────────────────────────┘
 ```
 
@@ -64,7 +64,8 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 ### Rese al passaggio del mouse
 
 - Di base si vede sempre la **silhouette**. Al passaggio del mouse compare il **mezzitoni**.
-- Toggle "tratto": acceso, la base resta silhouette ma al passaggio compare il **disegno al tratto**.
+- Interruttore on/off senza scritta (il tratto): acceso, la base diventa il **disegno al tratto** e al passaggio compare il **mezzitoni**.
+- **Oggetti già visti** (desktop e telefono): dopo aver aperto la scheda, l'oggetto resta in mezzitoni, con l'interruttore acceso o spento. Il segno resta nei giorni seguenti (salvato nel browser), senza tasto per azzerarlo.
 - Il filtro tassonomie del vecchio sito è tolto.
 
 ## Telefono
@@ -81,8 +82,8 @@ Due colonne: a sinistra una colonna stretta con cerca e comandi, a destra la gri
 
 - Cerca fisso in alto; sotto, i tag scelti in una riga che scorre di lato.
 - Niente comandi per colonne e ordina. **3 colonne** di partenza; allargando o stringendo con due dita (come lo zoom di una foto) cambia il numero di colonne (da 2 a 5).
-- Tenendo il dito su un'immagine compare la seconda resa (mezzitoni, o tratto se il toggle è acceso); lasciandolo torna la silhouette. Un tocco apre la scheda. Il toggle "tratto" non c'è nel mobile.
-- **Oggetti già visti**: dopo aver aperto la scheda di un oggetto, nella griglia le sue immagini restano in mezzitoni. Il segno resta anche tornando sul sito nei giorni seguenti (salvato sul telefono). Non c'è un tasto per azzerarlo.
+- Tenendo il dito su un'immagine compare la seconda resa (mezzitoni); lasciandolo torna la silhouette. Un tocco apre la scheda. Il toggle "tratto" non c'è nel mobile.
+- **Oggetti già visti**: dopo aver aperto la scheda di un oggetto, nella griglia le sue immagini restano in mezzitoni. Il segno resta anche tornando sul sito nei giorni seguenti (salvato nel browser). Non c'è un tasto per azzerarlo.
 
 ## Link condivisibili
 
