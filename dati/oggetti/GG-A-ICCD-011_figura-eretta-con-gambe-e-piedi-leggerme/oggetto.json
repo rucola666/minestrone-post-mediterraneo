@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GBZAYPP1AHQSXKCJ8G95KZ",
+  "uid_fusi": [],
+  "codice": "GG-A-ICCD-011",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Figura eretta con gambe e piedi leggermente divaricati",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0800002089RA"
+  ],
+  "revisione": 8,
+  "creato_il": "2026-12-10T16:18:23.830Z",
+  "modificato_il": "2026-12-11T12:09:52.672Z",
+  "modificato_da": "Gal",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 487,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 363,
+        "altezza": 487,
+        "stampa_max_cm": 4.1
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

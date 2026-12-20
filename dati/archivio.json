@@ -1,0 +1,276 @@
+{
+  "formato": "cm-sito/1",
+  "generato_il": "2026-12-16T19:29:21.107Z",
+  "oggetti": [
+    {
+      "uid": "01M9J408X12S5RP7BDBSW46SWD",
+      "codice": "AW-A-CP-001",
+      "titolo": "Giara Mambila Animale",
+      "tipo": "ObjA",
+      "stato": "registrato",
+      "cartella": "AW-A-CP-001_giara-mambila-animale",
+      "revisione": 47,
+      "modificato_il": "2026-12-11T15:14:09.229Z",
+      "copertina": {
+        "immagine": "img02",
+        "quadrante": "silhouette-piena"
+      },
+      "nativi": {
+        "fonte": {
+          "tipo": "personale",
+          "sigla": "CP",
+          "nome": "Collezione privata"
+        },
+        "titolo": "Giara Mambila Animale",
+        "descrizione": "Giara per la conservazione dei medicamenti con raffigurazione animale.",
+        "datazione": {
+          "valore": "Seconda parte XX secolo"
+        },
+        "cultura": "Mambila",
+        "luogo_rinvenimento": "Camerun",
+        "luogo_conservazione": "Collezione Privata - M. Jean Louis VIOT",
+        "materiali": [
+          "terracotta",
+          "ceramica"
+        ]
+      },
+      "aggiunti": {
+        "tema": [
+          "africa",
+          "animali",
+          "terracotta",
+          "vaso",
+          "texture",
+          "fauna",
+          "bocca aperta"
+        ],
+        "evoca": [
+          "riti",
+          "spiritualità",
+          "medicina"
+        ],
+        "autenticità": [
+          "replica",
+          "riproduzione"
+        ],
+        "soggetti": [
+          "vaso",
+          "terracotta"
+        ]
+      },
+      "immagini": [
+        {
+          "id": "img02",
+          "ruolo": "principale",
+          "larghezza": 623,
+          "altezza": 1129,
+          "qualita": "alta",
+          "tassonomie": true
+        },
+        {
+          "id": "img03",
+          "larghezza": 671,
+          "altezza": 1179,
+          "qualita": "alta",
+          "tassonomie": true
+        },
+        {
+          "id": "img04",
+          "larghezza": 629,
+          "altezza": 1162,
+          "qualita": "alta",
+          "tassonomie": true
+        },
+        {
+          "id": "img05",
+          "larghezza": 1060,
+          "altezza": 1394,
+          "qualita": "alta",
+          "tassonomie": true
+        }
+      ]
+    },
+    {
+      "uid": "01M9GBZAYPP1AHQSXKCJ8G95KZ",
+      "codice": "GG-A-ICCD-011",
+      "titolo": "Figura eretta con gambe e piedi leggermente divaricati",
+      "tipo": "ObjA",
+      "stato": "registrato",
+      "cartella": "GG-A-ICCD-011_figura-eretta-con-gambe-e-piedi-leggerme",
+      "revisione": 8,
+      "modificato_il": "2026-12-11T12:09:52.672Z",
+      "copertina": {
+        "immagine": "img01",
+        "quadrante": "silhouette-piena"
+      },
+      "nativi": {
+        "fonte": {
+          "tipo": "catalogo",
+          "sigla": "ICCD",
+          "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+          "id": "0800002089RA",
+          "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/0800002089RA",
+          "attribuzione": "ICCD — Ministero della Cultura",
+          "diritti_immagini": "Beni Culturali Standard (BCS)"
+        },
+        "titolo": "Figura eretta con gambe e piedi leggermente divaricati",
+        "tipologia": "bronzetto/ votivo",
+        "descrizione": "Figura eretta con gambe e piedi leggermente divaricati. Il braccio destro è teso verso l'esterno e tiene una patera nella mano; il braccio sinistro è piegato e la mano è appoggiata sul fianco. I lineamenti del volto sono resi in maniera corsiva. Manca l'indicazione dei capezzoli, mentre il sesso è reso sommariamente. Il retro non è completamente piatto, ma non presenta tracce di lavorazione. Fine II-I sec. a.C",
+        "luogo_conservazione": "Sarsina (FC)",
+        "soggetti_fonte": [
+          "bronzetto/ votivo"
+        ],
+        "materiali": [
+          "bronzo"
+        ],
+        "categoria": "archeologico"
+      },
+      "aggiunti": {
+        "soggetti": [
+          "uomo"
+        ],
+        "tema": [
+          "statuetta"
+        ]
+      },
+      "immagini": [
+        {
+          "id": "img01",
+          "ruolo": "principale",
+          "larghezza": 363,
+          "altezza": 487,
+          "qualita": "bassa",
+          "tassonomie": true,
+          "aggiunti": {
+            "soggetti": [
+              "uomo"
+            ],
+            "tema": [
+              "statuetta"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "uid": "01M9GA6PKT9VNP7CZTAQWYR23D",
+      "codice": "PP-A-ICCD-001",
+      "titolo": "San Pietro (stendardo processionale)",
+      "tipo": "ObjA",
+      "stato": "registrato",
+      "cartella": "PP-A-ICCD-001_san-pietro-stendardo-processionale",
+      "revisione": 26,
+      "modificato_il": "2026-12-11T14:39:17.749Z",
+      "copertina": {
+        "immagine": "img08",
+        "quadrante": "silhouette-piena"
+      },
+      "nativi": {
+        "fonte": {
+          "tipo": "catalogo",
+          "sigla": "ICCD",
+          "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+          "id": "0900441808",
+          "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900441808",
+          "attribuzione": "ICCD — Ministero della Cultura",
+          "diritti_immagini": "Beni Culturali Standard (BCS)"
+        },
+        "titolo": "San Pietro (stendardo processionale)",
+        "tipologia": "stendardo processionale",
+        "descrizione": "La bandinella è di colore rosso ed presenta alle estremità delle placchette con la riproduzione in sbalzo della tavola dell'Annunciazione venerata nella chiesa e con due immagini di santi, di cui è immediatamente riconoscibile san Pietro. Il ricamo ad applicazione è a punto steso su imbottiturae a punto fermato in canutiglia e oro filato riccio. Il fondo del vellutoè arricchito da piccole borchiette tonde d'argento delimitate da un filo d'oro ritorto. Sul ricamo raffigurante una corona sono posti dei vetri strass policromi. La frangia è in oro filato, oro riccio, oro lamellare. Ad essa sono attaccate tre grandi nappe in oro filato, riccio e lamellare. I galloni sono a telaio in seta gialla e in oro filato",
+        "datazione": {
+          "valore": "1850-1899",
+          "da": 1850,
+          "a": 1899
+        },
+        "cultura": "manifattura italiana",
+        "luogo_conservazione": "Firenze (FI)",
+        "soggetti_fonte": [
+          "San Pietro",
+          "Santo papa",
+          "annunciazione"
+        ],
+        "materiali": [
+          "seta"
+        ],
+        "tecniche": [
+          "velluto",
+          "ricamo ad applicazione"
+        ],
+        "categoria": "storico-artistico"
+      },
+      "aggiunti": {
+        "soggetti": [
+          "pietro",
+          "santi",
+          "chiavi",
+          "cielo"
+        ],
+        "tema": [
+          "liturgia",
+          "salvezza",
+          "paradiso"
+        ],
+        "evoca": [
+          "status",
+          "solennità"
+        ]
+      },
+      "immagini": [
+        {
+          "id": "img01",
+          "larghezza": 712,
+          "altezza": 1024,
+          "qualita": "media",
+          "tassonomie": true
+        },
+        {
+          "id": "img03",
+          "larghezza": 659,
+          "altezza": 1024,
+          "qualita": "media",
+          "tassonomie": true
+        },
+        {
+          "id": "img05",
+          "larghezza": 884,
+          "altezza": 1024,
+          "qualita": "media",
+          "tassonomie": true
+        },
+        {
+          "id": "img08",
+          "ruolo": "principale",
+          "larghezza": 338,
+          "altezza": 1024,
+          "qualita": "media",
+          "tassonomie": true
+        }
+      ]
+    }
+  ],
+  "campi": {
+    "soggetti": {
+      "etichetta": "Soggetti",
+      "livelli": [
+        "oggetto",
+        "immagine"
+      ]
+    },
+    "tema": {
+      "etichetta": "Tema",
+      "livelli": [
+        "oggetto",
+        "immagine"
+      ]
+    },
+    "evoca": {
+      "etichetta": "Evoca",
+      "livelli": [
+        "oggetto",
+        "immagine"
+      ]
+    }
+  },
+  "viste": []
+}

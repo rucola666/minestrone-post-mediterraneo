@@ -1,0 +1,5 @@
+/* Stile della pagina Archivio (area di Rocco) */
+.griglia { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1rem; }
+.griglia button { all: unset; cursor: pointer; display: block; }
+.griglia img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #f2f2f2; }
+.griglia span { display: block; font-size: .85rem; margin-top: .3rem; }

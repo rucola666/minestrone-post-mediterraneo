@@ -1,0 +1,7 @@
+/* Finestra modale della scheda (area condivisa) */
+.scheda { max-width: 40rem; width: calc(100% - 2rem); border: 1px solid #000; padding: 1.5rem; }
+.scheda::backdrop { background: rgb(0 0 0 / .5); }
+.scheda img { width: 100%; max-height: 60vh; object-fit: contain; }
+.scheda .chiudi { float: right; }
+.scheda dt { font-weight: bold; margin-top: .5rem; }
+.scheda dd { margin: 0; }

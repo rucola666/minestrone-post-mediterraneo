@@ -1,0 +1,137 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-10T15:47:27.995Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0900441808",
+    "codice_sistema": "ICCD5147443",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900441808",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0900441808",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD5147443",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:44:05.507Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "San Pietro (stendardo processionale)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "stendardo processionale",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "stendardo processionale",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "La bandinella è di colore rosso ed presenta alle estremità delle placchette con la riproduzione in sbalzo della tavola dell'Annunciazione venerata nella chiesa e con due immagini di santi, di cui è immediatamente riconoscibile san Pietro. Il ricamo ad applicazione è a punto steso su imbottiturae a punto fermato in canutiglia e oro filato riccio. Il fondo del vellutoè arricchito da piccole borchiette tonde d'argento delimitate da un filo d'oro ritorto. Sul ricamo raffigurante una corona sono posti dei vetri strass policromi. La frangia è in oro filato, oro riccio, oro lamellare. Ad essa sono attaccate tre grandi nappe in oro filato, riccio e lamellare. I galloni sono a telaio in seta gialla e in oro filato",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1850-1899",
+      "da": 1850,
+      "a": 1899,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "San Pietro",
+      "Santo papa",
+      "annunciazione"
+    ],
+    "luogo_conservazione": {
+      "valore": "Firenze (FI)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "manifattura italiana",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "seta"
+    ],
+    "tecniche": [
+      "velluto",
+      "ricamo ad applicazione"
+    ],
+    "materia_tecnica_testo": "seta/ velluto/ ricamo ad applicazione",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 712,
+      "altezza": 1024,
+      "megapixel": 0.73,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 659,
+      "altezza": 1024,
+      "megapixel": 0.67,
+      "dpi_dichiarati": 96,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 884,
+      "altezza": 1024,
+      "megapixel": 0.91,
+      "dpi_dichiarati": 96,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null,
+      "gps": null
+    },
+    {
+      "id": "img08",
+      "formato": "jpeg",
+      "larghezza": 338,
+      "altezza": 1024,
+      "megapixel": 0.35,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

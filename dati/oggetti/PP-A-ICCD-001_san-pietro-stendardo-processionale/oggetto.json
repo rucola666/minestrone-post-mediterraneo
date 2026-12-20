@@ -1,0 +1,80 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GA6PKT9VNP7CZTAQWYR23D",
+  "uid_fusi": [],
+  "codice": "PP-A-ICCD-001",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "San Pietro (stendardo processionale)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0900441808"
+  ],
+  "revisione": 26,
+  "creato_il": "2026-12-10T15:47:27.995Z",
+  "modificato_il": "2026-12-11T14:39:17.749Z",
+  "modificato_da": "Peter Pauls",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1024,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 712,
+        "altezza": 1024,
+        "stampa_max_cm": 8.7
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "originali/img03.jpg",
+        "lato_lungo": 1024,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 659,
+        "altezza": 1024,
+        "stampa_max_cm": 8.7
+      }
+    },
+    {
+      "id": "img05",
+      "master": {
+        "file": "originali/img05.jpg",
+        "lato_lungo": 1024,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 884,
+        "altezza": 1024,
+        "stampa_max_cm": 8.7
+      }
+    },
+    {
+      "id": "img08",
+      "master": {
+        "file": "originali/img08.jpg",
+        "lato_lungo": 1024,
+        "ridotto": false
+      },
+      "ruolo": "principale",
+      "uscita": {
+        "larghezza": 338,
+        "altezza": 1024,
+        "stampa_max_cm": 8.7
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img08",
+    "quadrante": "silhouette-piena"
+  }
+}

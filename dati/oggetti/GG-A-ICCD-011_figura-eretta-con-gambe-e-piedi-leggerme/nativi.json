@@ -1,0 +1,80 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:18:23.830Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0800002089RA",
+    "codice_sistema": "ICCD16437659",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/0800002089RA",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/0800002089RA",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16437659",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:46:32.635Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Figura eretta con gambe e piedi leggermente divaricati",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "bronzetto/ votivo",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "bronzetto/ votivo",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Figura eretta con gambe e piedi leggermente divaricati. Il braccio destro è teso verso l'esterno e tiene una patera nella mano; il braccio sinistro è piegato e la mano è appoggiata sul fianco. I lineamenti del volto sono resi in maniera corsiva. Manca l'indicazione dei capezzoli, mentre il sesso è reso sommariamente. Il retro non è completamente piatto, ma non presenta tracce di lavorazione. Fine II-I sec. a.C",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "bronzetto/ votivo"
+    ],
+    "luogo_conservazione": {
+      "valore": "Sarsina (FC)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "bronzo"
+    ],
+    "materia_tecnica_testo": "bronzo",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 363,
+      "altezza": 487,
+      "megapixel": 0.18,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.1,
+      "derivata_da": null,
+      "gps": null
+    }
+  ]
+}

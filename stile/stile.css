@@ -1,0 +1,6 @@
+/* Stile comune a tutte le pagine (colori, caratteri, intestazione) */
+:root { --testo: #111; --sfondo: #fff; font-family: system-ui, sans-serif; color: var(--testo); background: var(--sfondo); }
+body { margin: 0; }
+main { padding: 1rem; }
+a { color: inherit; }
+.testata { padding: 1rem; border-bottom: 1px solid #ddd; }
