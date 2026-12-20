@@ -4,20 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Archivio · Minestrone Post-Mediterraneo</title>
+  <link rel="preload" href="stile/font/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="stile/stile.css">
   <link rel="stylesheet" href="archivio/archivio.css">
   <link rel="stylesheet" href="scheda/scheda.css">
 </head>
 <body>
-  <!-- ARCHIVIO: area di Rocco -->
+  <!-- ARCHIVIO: area di Rocco. La "pagina di ambiguazione". -->
   <header class="testata">
-    <nav><a href="index.html">Home</a> · <a href="archivio.html">Archivio</a></nav>
+    <nav><a href="index.html">Home</a> · <a href="archivio.html" aria-current="page">Archivio</a></nav>
   </header>
 
-  <main>
-    <h1>Archivio</h1>
-    <ul id="griglia" class="griglia"></ul>
-  </main>
+  <div class="ambiguazione">
+    <aside class="comandi">
+      <h1 class="nascosto">Archivio</h1>
+      <div class="cerca">
+        <label class="nascosto" for="cerca">Cerca un tag</label>
+        <input id="cerca" type="search" placeholder="Cerca un tag…" autocomplete="off" spellcheck="false"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggerimenti">
+        <ul id="suggerimenti" class="suggerimenti" role="listbox" hidden></ul>
+      </div>
+      <ul id="tag-scelti" class="tag-scelti" aria-label="Tag della ricerca"></ul>
+
+      <div class="solo-desktop">
+        <p class="t-etichetta">Colonne</p>
+        <div id="colonne" class="pallini" role="group" aria-label="Colonne"></div>
+
+        <p class="t-etichetta"><label for="verso">Ordine cronologico</label></p>
+        <div class="riga">
+          <select id="verso">
+            <option value="cresc">Crescente</option>
+            <option value="decr">Decrescente</option>
+          </select>
+          <button id="ordina" type="button">Ordina</button>
+        </div>
+
+        <label class="interruttore"><input id="tratto" type="checkbox"> Tratto</label>
+      </div>
+    </aside>
+
+    <main class="risultati">
+      <p id="conta" class="t-didascalia conta-risultati" aria-live="polite"></p>
+      <ul id="griglia" class="griglia"></ul>
+      <p id="vuoto" class="vuoto" hidden>Nessun risultato. Prova a togliere un tag.</p>
+    </main>
+  </div>
 
   <script type="module" src="archivio/archivio.js"></script>
 </body>
