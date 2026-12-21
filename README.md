@@ -58,11 +58,14 @@ Il sito legge i dati da file, quindi non basta aprire `index.html` con un doppio
 
 ## Aggiornare i dati dell'archivio
 
-Ora in `dati/` ci sono solo 3 oggetti di prova. Per metterli tutti:
+I dati del sito vengono dall'app dell'archivio (la versione con il server locale). Pubblica solo le immagini web, mai le foto originali, e il GPS solo dove è stato attivato a mano.
 
-1. Nell'app dell'archivio usa **Esporta sito** e scarica lo zip.
-2. Dallo zip copia `archivio.json` e la cartella `oggetti/` dentro `dati/`, sostituendo quelli che ci sono.
-3. Commit e Pull Request come sempre.
+1. In GitHub Desktop: **Fetch origin**, poi *Current branch → New branch*, per esempio `dati-aggiornati`.
+2. Doppio clic su **`aggiorna-dati.command`** (la prima volta: tasto destro → *Apri*).
+   - Solo la prima volta ti chiede la cartella dell'app: trascinala nella finestra del Terminale e premi Invio. Poi se la ricorda.
+   - Alla fine scrive quanti oggetti ha pubblicato, quali ha escluso e perché.
+3. Controlla con `anteprima.command`.
+4. In GitHub Desktop: **Commit**, **Publish branch**, **Create Pull Request**, poi *Merge pull request* su GitHub. Dopo un paio di minuti il sito pubblico è aggiornato.
 
 ## Invitare Eli (lo fa Rocco, una volta)
 
