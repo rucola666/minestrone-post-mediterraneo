@@ -1,0 +1,102 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "ScavatoreMediterraneo",
+    "data": "2026-12-11T14:49:49.776Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0900608172",
+    "codice_sistema": "ICCD13491032",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900608172",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0900608172",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD13491032",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:35:27.754Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Sfinge (calco)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "calco (opera isolata)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "calco",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "formella a rilievo",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1800-1899",
+      "da": 1800,
+      "a": 1899,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Ente pubblico territoriale",
+    "soggetti_fonte": [
+      "sfinge"
+    ],
+    "luogo_conservazione": {
+      "valore": "Coreglia Antelminelli (LU)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "Bottega tereglina",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "gesso"
+    ],
+    "materia_tecnica_testo": "gesso",
+    "categoria": "storico-artistico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 933,
+      "altezza": 1280,
+      "megapixel": 1.19,
+      "dpi_dichiarati": 200,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 828,
+      "altezza": 913,
+      "megapixel": 0.76,
+      "dpi_dichiarati": 200,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 7.7,
+      "derivata_da": "img01"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T11:08:34.446Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Giara Mambila",
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Camerun",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Mambila",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Questa giara è un eccellente esempio della tradizione del popolo Mambila nel produrre recipienti in terra cotta nella regione Grassland.\n\nTra i Mambila, queste giarre sono chiamate \"tadep\" o \"kike\" e portano spesso attributi spirituali.",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "png",
+      "larghezza": 1316,
+      "altezza": 1757,
+      "megapixel": 2.31,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 14.9,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "terracotta",
+      "ceramica"
+    ],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": "altezza 35 cm, largezza 16 cm, profondità 16cm"
+    }
+  }
+}

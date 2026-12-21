@@ -1,0 +1,123 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "ScavatoreMediterraneo",
+    "data": "2026-12-11T10:02:54.631Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "NA",
+    "nome": "Wikimedia Commons",
+    "id": "M1478444",
+    "titolo_file": "File:David - Napoleon crossing the Alps - Malmaison2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
+    "url_contesto": "https://it.wikipedia.org/wiki/Napoleone_Bonaparte",
+    "uri_lod": "https://www.wikidata.org/wiki/Q19801071",
+    "diritti_immagini": "Public domain",
+    "attribuzione": "\"Napoleone attraversa il passo del Gran San Bernardo\" di Jacques-Louis David, Public domain, via Wikimedia Commons",
+    "diritti_metadati": "CC0 (dati strutturati); CC BY-SA 4.0 (testi della pagina)",
+    "estratto_il": "2026-12-09T23:05:17.223Z",
+    "categoria_fonte": "commons:Artwork"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Napoleone attraversa il passo del Gran San Bernardo",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "Napoleone Bonaparte",
+        "origine": "catalogo"
+      },
+      {
+        "valore": "francese: Bonaparte franchissant les Alpes au Grand-Saint-Bernard Napoleone attraversa il passo del Gran San Bernardo",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "dipinto",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Bonaparte has an orange cloak, the crispin (cuff) of his gauntlet is embroidered, the horse is piebald, black and white, and the tack is complete and includes a standing martingale. The girth around the horse's belly is a dark faded red. The officer holding a sabre in the background is obscured by the horse's tail. Napoleon's face appears youthful.",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Jacques-Louis David",
+        "ruolo": "autore",
+        "uri": "https://www.wikidata.org/wiki/Q83155"
+      }
+    ],
+    "datazione": {
+      "valore": "1800",
+      "da": 1800,
+      "a": 1800,
+      "origine": "catalogo"
+    },
+    "collezione": "Musée national de Malmaison et Bois-Préau",
+    "inventario": "M.M.49.7.1",
+    "soggetti_fonte": [
+      "Napoleone Bonaparte",
+      "Colle del Gran San Bernardo",
+      "esercito",
+      "Grigio",
+      "Alpi",
+      "cannone",
+      "Equus ferus caballus",
+      "generale",
+      "neve",
+      "pinto horse",
+      "Napoleon Crossing the Alps by David (château de Malmaison)"
+    ],
+    "luogo_conservazione": {
+      "valore": "Castello di Malmaison",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {},
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 3394,
+      "altezza": 4134,
+      "megapixel": 14.03,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 35,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 3282,
+      "altezza": 3726,
+      "megapixel": 12.23,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 31.5,
+      "derivata_da": "img01"
+    },
+    {
+      "id": "img01-r02",
+      "formato": "png",
+      "larghezza": 1831,
+      "altezza": 1289,
+      "megapixel": 2.36,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 15.5,
+      "derivata_da": "img01"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:51:25.400Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500417391",
+    "codice_sistema": "ICCD11173166",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500417391",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500417391",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11173166",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:02:51.207Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Cavallo al passo (statuetta)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "statuetta (opera isolata)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "statuetta",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Cavallo al passo, su base lignea. Fusione cava; patina bruna",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "ca 1500/00/00-ca 1510/00/00",
+      "da": 1500,
+      "a": 1510,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "cavallo al passo"
+    ],
+    "iconclass": [
+      "46C13181"
+    ],
+    "notizie_storiche": "Provenienza: Museo Archeologico Nazionale di Venezia; depositato presso la Galleria Giorgio Franchetti alla Ca’ d’Oro, ca. 1926. Variante di una statuetta equestre nota in numerosi esemplari, il cui tipo era probabilmente ispirato agli schizzi di Leonardo per i monumenti – mai completati – di Francesco Sforza e di Gian Giacomo Trivulzio (Fogolari, Nebbia, Moschini 1929); secondo Weihrauch (1956) il modello riprende le pose dei cavalli sulla facciata della Basilica di San Marco. Convenzionalmente associato al Cavallo al passo conservato al Bayerisches Nationalmuseum di Monaco (Weihrauch 1956), il bronzetto trova confronti nei musei di Berlino, Bode Museum (Krahn 2003); di San Pietroburgo, Ermitage (Androsov 2008); di Modena, Galleria Estense (Bode 1906-12); e di Praga, Národní Galerie (Krahn 2003); per una più completa analisi delle varianti note, si veda Wixom (1975)",
+    "bibliografia": [
+      "Fogolari G./ Nebbia U./ Moschini S - 1929",
+      "bibliografia di confronto: Weihrauch H. R - 1956",
+      "Moschini Marconi S - 1992",
+      "bibliografia di confronto: Ambrosio L./ Capobianco F - 1996",
+      "bibliografia di confronto: Wixom W. D - 1975",
+      "bibliografia di confronto: Natur und - 1985"
+    ],
+    "luogo_conservazione": {
+      "valore": "Venezia (VE)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "bottega veneziana",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "bronzo"
+    ],
+    "tecniche": [
+      "fusione"
+    ],
+    "materia_tecnica_testo": "bronzo/ fusione",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 1173,
+      "megapixel": 1.5,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-12-04T12:10:46",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 1024,
+      "altezza": 766,
+      "megapixel": 0.78,
+      "dpi_dichiarati": 200,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 1136,
+      "megapixel": 1.45,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-12-04T12:06:25",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 1091,
+      "megapixel": 1.4,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-12-04T12:07:13",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 599,
+      "altezza": 1280,
+      "megapixel": 0.77,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-12-04T12:08:25",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img06",
+      "formato": "jpeg",
+      "larghezza": 596,
+      "altezza": 1280,
+      "megapixel": 0.76,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-12-04T12:09:06",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    }
+  ]
+}

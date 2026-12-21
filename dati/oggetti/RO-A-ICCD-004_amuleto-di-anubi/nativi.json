@@ -1,0 +1,66 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Rolandino",
+    "data": "2026-12-11T11:10:34.860Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1500893555"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Amuleto di Anubi",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "ca -664",
+      "da": 664,
+      "a": 664,
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Napoli",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Museo Archeologico Nazionale di Napoli",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Egizia",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Dio Anubi cinocefalo su base parallelepipeda con pilastro dorsale attraversato all'altezza della nuca da foro per la sospensione",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 880,
+      "altezza": 2216,
+      "megapixel": 1.95,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2015-02-17T11:37:39",
+      "qualita": "media",
+      "stampa_max_cm": 18.8,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

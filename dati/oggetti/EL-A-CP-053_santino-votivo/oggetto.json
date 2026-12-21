@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1X3CFEQ9Q5FE8T5DE650SG",
+  "uid_fusi": [],
+  "codice": "EL-A-CP-053",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Santino Votivo",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 21,
+  "creato_il": "2026-12-17T11:44:47.598Z",
+  "modificato_il": "2026-12-21T14:29:22.589Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 550,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 874,
+        "y": 0,
+        "w": 366,
+        "h": 550
+      },
+      "uscita": {
+        "larghezza": 366,
+        "altezza": 550,
+        "stampa_max_cm": 4.7
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

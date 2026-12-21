@@ -1,0 +1,67 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "vitamina_B",
+    "data": "2026-12-11T11:41:58.369Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500664750"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Sicilia. Figura femminile (manifesto pubblicitario)",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "1950",
+      "da": 1950,
+      "a": 1950,
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Museo Nazionale Collezione Salce",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Manifesto pubblicitario turistico della Sicilia del 1950, realizzato dallo studio grafico Studio Artass - Croce (Genova) e commissionato dall'Assessorato al Turismo e allo Spettacolo della Regione Siciliana.",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Studio Artass Croce"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 854,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-12-17T17:00:05",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "riproduzione fotomeccanica"
+    ],
+    "dimensioni": {
+      "testo": "Altezza: 99.7 cm Larghezza: 62.5 cm"
+    }
+  }
+}

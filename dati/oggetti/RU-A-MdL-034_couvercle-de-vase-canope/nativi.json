@@ -1,0 +1,85 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Rucoletta",
+    "data": "2026-12-16T17:36:48.739Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "MdL",
+    "nome": "Musée du Louvre",
+    "id": "E 21467",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010002747",
+    "diritti_immagini": "© Musée du Louvre - see https://collections.louvre.fr/en/page/cgu",
+    "attribuzione": "Musée du Louvre",
+    "estratto_il": "2026-12-08T22:59:39.889Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "couvercle de vase canope",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Hapi (tête de singe)",
+      "origine": "catalogo"
+    },
+    "soggetti_fonte": [
+      "couvercle de vase canope",
+      "tête de singe",
+      "Hapi",
+      "terre cuite",
+      "ronde-bosse"
+    ],
+    "inventario": "E 21467",
+    "collezione": "Département des Antiquités égyptiennes, Musée du Louvre, Département des Antiquités égyptiennes",
+    "luogo_conservazione": {
+      "valore": "Musée du Louvre, Parigi",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "terre cuite"
+    ],
+    "dimensioni": {
+      "testo": "Hauteur: 9,2 cm; Diamètre: 13 cm"
+    },
+    "provenienza": {
+      "previous_owner": "Musée Guimet",
+      "owned_by": "Etat",
+      "held_by": "Musée du Louvre, Département des Antiquités égyptiennes"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1469,
+      "altezza": 1500,
+      "megapixel": 2.2,
+      "dpi_dichiarati": 180,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 1500,
+      "altezza": 1125,
+      "megapixel": 1.69,
+      "dpi_dichiarati": 180,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.7,
+      "derivata_da": null
+    }
+  ]
+}

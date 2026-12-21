@@ -1,0 +1,95 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:38:58.064Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0800053632",
+    "codice_sistema": "ICCD2540603",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0800053632",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0800053632",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD2540603",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:34:41.001Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Sfinge (scultura)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "scultura (insieme)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "scultura",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Le sfingi, caratterizzate da volto e busto di donna e da zampe anteriori e posteriori leonine, sono accucciate e con la testa volta verso sinistra; le spalle avvolte da un mantello con collo di pelliccia; sulla schiena è appoggiata una stola ricamata da un bassorilievo a girali",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1790-1810",
+      "da": 1790,
+      "a": 1810,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà privata",
+    "soggetti_fonte": [
+      "sfinge"
+    ],
+    "notizie_storiche": "Queste sculture fanno parte di una collezione assemblata probabilmente da Agostino Gandolfi Odofredi, uomo d'arme, comandante della cavalleria del re di Polognia Stanislao Augusto II Poniatowski. Verso la fine del XVIII secolo, come attesta una iscrizione al piano terra della villa, egli \"ADORNO' LA CASA/ LA INGRANDI' PER LA COMODITA' DELLA FAMIGLIA E DEGLI OSPITI...\". A quell'epoca dovrebbe risalire la realizzazione della gipsoteca. La raccolta è documentata in un inventario conservato presso l'Archivio di Stato di Bologna, redatto subito dopo la morte (aprile 1808) di Gandolfi Odofredi e che descrive la Galleria di statue posta al piano superiore sopra la loggia d'ingresso della villa. Il gusto dilagante per l'antico portò alla produzione, nella seconda metà del Settecento, di varie copie degli originali antichi in vari materiali e formati. Il gabinetto ideale di Agostino Gandolfi Odofredi è composto da esemplari di varie dimensioni in gesso al naturale che formano così una riduzione di quelle prestigiose gallerie di calchi volute da principi e collezionisti amanti del bello e dell'antico ma realizzate anche a scopi didattici dalle istituzioni accademiche. La qualità dell'esecuzione dei gessi, nonché l'attuale stato di conservazione presenti fratture e pezzi mancanti, è buona, e si direbbe affinata nei secoli dal gusto del pubblico e dalla esigenza conoscitiva degli artisti di possedere copie della statuaria più celebre",
+    "bibliografia": [
+      "Catalogo d'asta - 1998"
+    ],
+    "luogo_conservazione": {
+      "valore": "Bazzano (BO)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "ambito bolognese",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "gesso"
+    ],
+    "materia_tecnica_testo": "gesso",
+    "categoria": "storico-artistico"
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 940,
+      "altezza": 913,
+      "megapixel": 0.86,
+      "dpi_dichiarati": 210,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8,
+      "derivata_da": null
+    }
+  ],
+  "foto": {
+    "fotografo": null,
+    "supporto": null,
+    "tecnica": null,
+    "luogo_ripresa": null
+  }
+}

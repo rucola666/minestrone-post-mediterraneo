@@ -1,0 +1,106 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T11:01:00.656Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0900452300-34",
+    "codice_sistema": "ICCD13155339",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900452300-34",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0900452300-34",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD13155339",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:03:30.314Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Bellerofonte uccide la Chimera (stampa)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "stampa (stampa di traduzione)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "stampa stampa di traduzione",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Eroi: Bellerofonte. Animali mitologici: Pegaso; Chimera",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Van Thulden Theodor",
+        "date": "1606 ca.-1669 ca",
+        "ruolo": "autore"
+      },
+      {
+        "nome": "Rubens Pieter Paul",
+        "date": "1577-1640",
+        "ruolo": "autore"
+      }
+    ],
+    "datazione": {
+      "valore": "1636-1643",
+      "da": 1636,
+      "a": 1643,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Bellerofonte uccide la Chimera"
+    ],
+    "iconclass": [
+      "94 S 32"
+    ],
+    "bibliografia": [
+      "Dutch flemish - 1949-",
+      "Rubens incisione - 1977"
+    ],
+    "luogo_conservazione": {
+      "valore": "Firenze (FI)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "acquaforte"
+    ],
+    "materia_tecnica_testo": "carta/ acquaforte",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 911,
+      "altezza": 1024,
+      "megapixel": 0.93,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:57:39.707Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Lombardia",
+    "id": "4p030-00088_R03",
+    "url": "https://catalogo.beniculturali.it/detail/Lombardia/HistoricOrArtisticProperty/4p030-00088_R03",
+    "uri_lod": "https://w3id.org/arco/resource/Lombardia/HistoricOrArtisticProperty/4p030-00088_R03",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T15:31:29.122Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "testa di burattino",
+      "origine": "catalogo"
+    },
+    "tipologia": {
+      "valore": "Opere/oggetti d'arte",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Corna in rilievo verdi piccole. Sopracciglia scure Pronunciate a forma di cresta. Occhi bianchi con pupilla forata scura, terminanti con occhiaie colorate di rosso. Naso molto pronunciato e sottostanti baffi neri , mento pronunciato.Bocca accennata dipinta di rosso. Integro funzionante.",
+      "origine": "catalogo"
+    },
+    "luogo_conservazione": {
+      "valore": "Musei Civici Polironiani. museo",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "cartapesta modellata"
+    ],
+    "tecniche": [
+      "dipinta"
+    ],
+    "materia_tecnica_testo": "cartapesta modellata/ dipinta",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 512,
+      "altezza": 768,
+      "megapixel": 0.39,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    }
+  ]
+}

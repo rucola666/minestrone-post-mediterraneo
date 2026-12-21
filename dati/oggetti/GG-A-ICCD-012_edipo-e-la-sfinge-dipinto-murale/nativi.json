@@ -1,0 +1,105 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:23:46.275Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0300053565",
+    "codice_sistema": "ICCD8294446",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0300053565",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0300053565",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD8294446",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:34:02.602Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Edipo e la Sfinge (dipinto murale)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "dipinto murale (opera isolata)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "dipinto murale",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Personaggi: Edipo; sfinge",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1890 - 1899~",
+      "da": 1890,
+      "a": 1899,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Edipo e la Sfinge"
+    ],
+    "notizie_storiche": "Fa parte di una serie rappresentante, in altrettanti scomparti sullo zoccolo al di sotto delle due lunette della Galleria divisi da finte lesene scanalate, sette coppie formate da personaggi mitologici famosi.(Ottino Della Chiesa A., Villa Carlotta, Tremezzo s.d. (1962), p. 129)",
+    "luogo_conservazione": {
+      "valore": "Tremezzo (CO)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "ambito tedesco",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "intonaco"
+    ],
+    "tecniche": [
+      "pittura a tempera"
+    ],
+    "materia_tecnica_testo": "intonaco/ pittura a tempera",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1061,
+      "altezza": 1433,
+      "megapixel": 1.52,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 12.1,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 466,
+      "altezza": 533,
+      "megapixel": 0.25,
+      "dpi_dichiarati": 150,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.5,
+      "derivata_da": "img01"
+    }
+  ]
+}

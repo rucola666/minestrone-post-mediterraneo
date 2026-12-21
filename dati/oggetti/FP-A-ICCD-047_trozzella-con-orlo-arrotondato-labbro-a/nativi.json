@@ -1,0 +1,124 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T10:37:10.971Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1600387897",
+    "codice_sistema": "ICCD16802021",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1600387897",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1600387897",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16802021",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:01:01.632Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Trozzella con orlo arrotondato, labbro a tesa, collo troncoconico, spalla arrotondata,…",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "trozzella",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "trozzella",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Trozzella con orlo arrotondato, labbro a tesa, collo troncoconico, spalla arrotondata, corpo globulare, piede troncoconico a fondo concavo. Anse verticali a nastro sormontanti ad angolo, impostate sull’orlo, con coppie di trozze",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "450 a.C-401 a.C",
+      "da": -450,
+      "a": -401,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "trozzella"
+    ],
+    "luogo_conservazione": {
+      "valore": "Fasano (BR)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla"
+    ],
+    "materia_tecnica_testo": "argilla",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 4210,
+      "altezza": 2807,
+      "megapixel": 11.82,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 35.6,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 4332,
+      "altezza": 2888,
+      "megapixel": 12.51,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 36.7,
+      "derivata_da": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 4186,
+      "altezza": 2791,
+      "megapixel": 11.68,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 35.4,
+      "derivata_da": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 400,
+      "altezza": 266,
+      "megapixel": 0.11,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 3.4,
+      "derivata_da": null
+    }
+  ]
+}

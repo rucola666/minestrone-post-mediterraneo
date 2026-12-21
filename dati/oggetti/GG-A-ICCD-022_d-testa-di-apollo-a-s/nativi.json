@@ -1,0 +1,86 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T10:29:53.639Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1200402615",
+    "codice_sistema": "ICCD13306915",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1200402615",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1200402615",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD13306915",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:05:40.495Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "D/ Testa di Apollo a s",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "Litra (?)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "Litra (?)",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "D/ Testa di Apollo a s. , laureato; dietro, scudoR/ Toro androcefalo a d., coronato dalla Vittoria in volo;in esergo, CALENO",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "Post (?) 268-",
+      "da": 268,
+      "a": 268,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "Proprietà Stato",
+    "soggetti_fonte": [
+      "Litra (?)"
+    ],
+    "luogo_conservazione": {
+      "valore": "Tivoli (RM)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "Bronzo",
+      "coniazione"
+    ],
+    "materia_tecnica_testo": "Bronzo; coniazione;",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1216,
+      "altezza": 851,
+      "megapixel": 1.03,
+      "dpi_dichiarati": 216,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.3,
+      "derivata_da": null
+    }
+  ]
+}

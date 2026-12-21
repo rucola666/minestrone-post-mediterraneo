@@ -1,0 +1,159 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Sintomatico Mistero",
+    "data": "2026-12-12T22:01:40.200Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500417500",
+    "codice_sistema": "ICCD11173207",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500417500",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500417500",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11173207",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:02:17.012Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Pegaso (statuetta)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "statuetta (opera isolata)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "statuetta",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Cavallo alato, rampante, in appoggio sulle zampe posteriori; criniera e coda fluenti. Cavo, parzialmente aperto e non lavorato sul lato destro",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Tacca Pietro",
+        "date": null,
+        "ruolo": "cerchia",
+        "uri": "https://w3id.org/arco/resource/Agent/ebc25ae7099453039bb36c919cdb117c"
+      }
+    ],
+    "datazione": {
+      "valore": "ca 1595/00/00-ca 1640/00/00",
+      "da": 1595,
+      "a": 1640,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Pegaso"
+    ],
+    "iconclass": [
+      "93D1(+5)",
+      "46C13185"
+    ],
+    "notizie_storiche": "Bronzo proveniente dal Museo Archeologico Nazionale di Venezia; trasferito nella Galleria G. Franchetti alla Ca' d'Oro ca. nel 1926. Già assegnato alla cerchia di Pietro Tacca da Moschini Marconi (1992) per l'affinità verso i monumenti equestri dalla peculiare posa alla “corvetta”, il modello del Pegaso, senza prescindere dagli studi leonardeschi, trova ampio confronto nel catalogo degli epigoni di Giambologna (Banzato, Pellegrini 1989; Cannata 2011)",
+    "bibliografia": [
+      "bibliografia di confronto: Bode W. von - 1930",
+      "bibliografia di confronto: Banzato D./ Pellegrini F - 1989",
+      "Moschini Marconi S - 1992",
+      "bibliografia di confronto: Cannata P - 2011",
+      "Valentinelli G - 1872"
+    ],
+    "luogo_conservazione": {
+      "valore": "Venezia (VE)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "bronzo"
+    ],
+    "tecniche": [
+      "fusione"
+    ],
+    "materia_tecnica_testo": "bronzo/ fusione",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 850,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-11-20T11:17:10",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 928,
+      "altezza": 1238,
+      "megapixel": 1.15,
+      "dpi_dichiarati": 200,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 850,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-11-20T11:09:46",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 850,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-11-20T11:13:07",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 850,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": "2012-11-20T11:08:10",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    }
+  ]
+}

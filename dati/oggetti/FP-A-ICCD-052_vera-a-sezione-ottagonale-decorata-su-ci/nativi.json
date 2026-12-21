@@ -1,0 +1,123 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T11:33:03.598Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1700029620",
+    "codice_sistema": "ICCD3511458",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/1700029620",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/1700029620",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD3511458",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:03:23.824Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Vera a sezione ottagonale decorata su ciascuna faccia da motivi decorativi vari…",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "puteale",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "puteale",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Vera a sezione ottagonale decorata su ciascuna faccia da motivi decorativi vari (motivi vegetali entro vasi, due fiaccole incrociate, due fioroni, una palma e monogramma \"A\" entro cerchio con croce al vertice e figura frontale nuda che regge un disco solare) sotto arcate a tutto sesto o a sesto leggermente acuto separate da colonnine angolari. La faccia di maggior interesse raffigura \"San Michele Arcangelo vittorioso sul drago\"",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "post 1400-ante 1499",
+      "da": 1400,
+      "a": 1499,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Ente pubblico territoriale",
+    "soggetti_fonte": [
+      "puteale"
+    ],
+    "notizie_storiche": "La vera è citata dal Guarini che la dice \"anteriore [...] alla restaurazione quattrocentesca\" e dal Lipparini che la dice \"opera di grossolano artefice\" e che sembra riferirla genericamente al Medioevo. La consumazione della superficie operatasi col tempo, l'impostazione rigidamente frontale della figura e del rilievo non devono tuttavia trarre in inganno poiché può trattarsi di un'opera di lapicida quattrocentesco eseguita nel solco di una tradizione che è particolarmente ricca a Venezia, nelle cui vere da pozzo ricorre fra l'altro frequentemente il motivo della brocca ansata con fioroni o racemi e non infrequente è il motivo di arcatelle su colonnine. Non è improbabile che il lapicida provenisse dalla vicina Puglia. I motivi del vaso di fiori e delle cornucopie rimandano alla tradizione rinascimentale",
+    "bibliografia": [
+      "Lipparini G - 1908",
+      "Guarini G. B - 1904",
+      "bibliografia di confronto: Raccolta vere - 1911"
+    ],
+    "luogo_conservazione": {
+      "valore": "Montescaglioso (MT)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "bottega Italia meridionale",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "pietra"
+    ],
+    "tecniche": [
+      "scultura"
+    ],
+    "materia_tecnica_testo": "pietra/ scultura",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 504,
+      "altezza": 708,
+      "megapixel": 0.36,
+      "dpi_dichiarati": 150,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 256,
+      "altezza": 253,
+      "megapixel": 0.06,
+      "dpi_dichiarati": 150,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 2.2,
+      "derivata_da": "img01"
+    },
+    {
+      "id": "img01-r02",
+      "formato": "png",
+      "larghezza": 117,
+      "altezza": 234,
+      "megapixel": 0.03,
+      "dpi_dichiarati": 150,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 2,
+      "derivata_da": "img01"
+    }
+  ]
+}

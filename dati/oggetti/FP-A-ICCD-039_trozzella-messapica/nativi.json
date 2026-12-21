@@ -1,0 +1,81 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T09:21:50.321Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Lombardia",
+    "id": "0302023461",
+    "url": "https://catalogo.beniculturali.it/detail/Lombardia/ArchaeologicalProperty/0302023461",
+    "uri_lod": "https://w3id.org/arco/resource/Lombardia/ArchaeologicalProperty/0302023461",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:00:25.582Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "trozzella messapica",
+      "origine": "utente"
+    },
+    "tipologia": {
+      "valore": "Reperti archeologici",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Trozzella messapica a decorazione bicroma.\\nArgila beige-gialla; decorazione in nero e marrone evanida.\\nBocca rotonda, labbro estroflesso; collo concavo, spalla arrotondata, corpo campanulato, piede svasato, fondo cavo. Anse a nastro impostate sull'orlo e sulla spalla. Trozze applicate.",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "ca 399 aC - ca 300 aC",
+      "da": -399,
+      "a": -300,
+      "origine": "catalogo"
+    },
+    "luogo_conservazione": {
+      "valore": "Museo Poldi Pezzoli",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "trozzella",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla"
+    ],
+    "tecniche": [
+      "a tornio"
+    ],
+    "materia_tecnica_testo": "argilla/ a tornio",
+    "categoria": "archeologico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 768,
+      "altezza": 639,
+      "megapixel": 0.49,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    }
+  ]
+}

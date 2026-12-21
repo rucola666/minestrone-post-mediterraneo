@@ -1,0 +1,92 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-11T11:03:06.619Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1500158761-4",
+    "codice_sistema": "ICCD3886709",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/1500158761-4",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/1500158761-4",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD3886709",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:03:41.876Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Cristo Buon Pastore (sportello di tabernacolo)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "sportello di tabernacolo",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "sportello di tabernacolo",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Sportello di tabernacolo di forma ovale, raffigurante Cristo Buon Pastore; Cristo al centro con bastone e cappello reca un'agnello sulle spalle, sul fondo tre pecore",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1700-1799",
+      "da": 1700,
+      "a": 1799,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Ente religioso cattolico",
+    "soggetti_fonte": [
+      "Cristo Buon Pastore"
+    ],
+    "luogo_conservazione": {
+      "valore": "Pontelandolfo (BN)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "bottega campana",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argento"
+    ],
+    "tecniche": [
+      "laminazione",
+      "sbalzo"
+    ],
+    "materia_tecnica_testo": "argento/ laminazione/ sbalzo",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 619,
+      "altezza": 862,
+      "megapixel": 0.53,
+      "dpi_dichiarati": 96,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 7.3,
+      "derivata_da": null
+    }
+  ]
+}

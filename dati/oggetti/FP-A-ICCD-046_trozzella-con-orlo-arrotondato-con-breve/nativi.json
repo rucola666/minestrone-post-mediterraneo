@@ -1,0 +1,85 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T10:34:14.067Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1600385178",
+    "codice_sistema": "ICCD16802815",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1600385178",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1600385178",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16802815",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:00:54.068Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Trozzella con orlo arrotondato con breve labbro a tesa estroflesso",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "trozzella",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "trozzella",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Trozzella con orlo arrotondato con breve labbro a tesa estroflesso; collo troncoconico; spalla arrotondata; ventre arrotondato; piede troncoconico, fondo piatto. Anse a nastro verticali sormontanti ad angolo con 4 dischi (trozze) circolari alle estremità",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "450 a.C-401 a.C",
+      "da": -450,
+      "a": -401,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "trozzella"
+    ],
+    "luogo_conservazione": {
+      "valore": "Fasano (BR)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla"
+    ],
+    "materia_tecnica_testo": "argilla",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 397,
+      "altezza": 596,
+      "megapixel": 0.24,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2023-04-21T10:23:40",
+      "qualita": "bassa",
+      "stampa_max_cm": 5,
+      "derivata_da": null
+    }
+  ]
+}

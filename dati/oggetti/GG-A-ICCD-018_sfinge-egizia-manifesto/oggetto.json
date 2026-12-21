@@ -1,0 +1,81 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GD19F71ZRVQ2G3B78CRH2Q",
+  "uid_fusi": [],
+  "codice": "GG-A-ICCD-018",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Sfinge egizia (manifesto)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0500672472"
+  ],
+  "revisione": 13,
+  "creato_il": "2026-12-10T16:36:56.424Z",
+  "modificato_il": "2026-12-21T05:30:14.743Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1280,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 854,
+        "altezza": 1280,
+        "stampa_max_cm": 10.8
+      }
+    },
+    {
+      "id": "img01-r01",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 72,
+        "y": 78,
+        "w": 710,
+        "h": 895
+      },
+      "master": {
+        "file": "lavoro/img01-r01.png",
+        "lato_lungo": 895,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 710,
+        "altezza": 895,
+        "stampa_max_cm": 7.6
+      }
+    },
+    {
+      "id": "img01-r02",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 77,
+        "y": 94,
+        "w": 677,
+        "h": 878
+      },
+      "master": {
+        "file": "lavoro/img01-r02.png",
+        "lato_lungo": 878,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 677,
+        "altezza": 878,
+        "stampa_max_cm": 7.4
+      },
+      "ruolo": "principale"
+    }
+  ],
+  "copertina": {
+    "immagine": "img01-r02",
+    "quadrante": "silhouette-piena"
+  }
+}

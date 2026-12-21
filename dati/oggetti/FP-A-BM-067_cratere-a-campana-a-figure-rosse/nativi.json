@@ -1,0 +1,78 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:37:26.210Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "1949,0926.2",
+    "url": "https://www.britishmuseum.org/collection/object/G_1949-0926-2",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-09T22:45:00.958Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Cratere a campana a figure rosse",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Red-figure pottery bell krater. Side A: Zeus in a quadriga holding a thunderbolt in his right hand. Side B: Three women.",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "330BC-300BC",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Campanian",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "Campanian",
+      "origine": "catalogo"
+    },
+    "inventario": "1949,0926.2",
+    "collezione": "British Museum, Greek and Roman",
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "bell krater",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "pottery"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Height: 42 centimetres"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 838,
+      "altezza": 1000,
+      "megapixel": 0.84,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2020-11-04T10:36:16",
+      "qualita": "media",
+      "stampa_max_cm": 8.5,
+      "derivata_da": null
+    }
+  ]
+}

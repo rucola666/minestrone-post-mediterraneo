@@ -1,0 +1,68 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "ScavatoreMediterraneo",
+    "data": "2026-12-11T14:46:15.494Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "1871,1209.92",
+    "url": "https://www.britishmuseum.org/collection/object/P_1871-1209-92",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-08T23:00:00.180Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "print; map",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Map of the Mediterranean Sea showing France, Spain, Italy and the north of Africa; a wind rose at the centre . 1780Etching",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1780",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "1780",
+      "origine": "catalogo"
+    },
+    "inventario": "1871,1209.92",
+    "collezione": "British Museum, Prints and Drawings",
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "paper"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Height: 175 millimetres"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 2500,
+      "altezza": 1836,
+      "megapixel": 4.59,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 21.2,
+      "derivata_da": null
+    }
+  ]
+}

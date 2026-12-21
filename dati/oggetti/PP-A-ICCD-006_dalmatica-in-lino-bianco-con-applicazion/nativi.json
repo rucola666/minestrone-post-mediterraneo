@@ -1,0 +1,158 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-11T10:58:30.052Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1200201536-2",
+    "codice_sistema": "ICCD11579756",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/1200201536-2",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/1200201536-2",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11579756",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:44:12.685Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Dalmatica in lino bianco, con applicazioni in gallone dorato",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "dalmatica",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "dalmatica",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "dalmatica in lino bianco, con applicazioni in gallone dorato. In basso è applicato uno stemma coronato eseguito a ricamo con fli d'oro, paillettes e pietre colorate. L'arme risulta così descritta: campo verde con fascia con tre stelle a sei punte, sovrapposta a due spighe e ad un caduceo fuoriuscenti da tre monti e posti sotto un occhio umano aperto",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "post 1700-ante 1799",
+      "da": 1700,
+      "a": 1799,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "dalmatica"
+    ],
+    "notizie_storiche": "Lo stemma non è stato identificato. La corona indica il titolo di conte",
+    "luogo_conservazione": {
+      "valore": "Grottaferrata (RM)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "ambito romano",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "lino"
+    ],
+    "tecniche": [
+      "tessuto",
+      "ricamo ad applicazione"
+    ],
+    "materia_tecnica_testo": "lino/ tessuto/ ricamo ad applicazione",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 519,
+      "altezza": 768,
+      "megapixel": 0.4,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 766,
+      "altezza": 768,
+      "megapixel": 0.59,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 544,
+      "altezza": 768,
+      "megapixel": 0.42,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 884,
+      "altezza": 768,
+      "megapixel": 0.68,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 7.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img05",
+      "formato": "jpeg",
+      "larghezza": 771,
+      "altezza": 768,
+      "megapixel": 0.59,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img06",
+      "formato": "jpeg",
+      "larghezza": 684,
+      "altezza": 768,
+      "megapixel": 0.53,
+      "dpi_dichiarati": 150,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    }
+  ]
+}

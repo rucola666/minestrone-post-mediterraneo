@@ -1,0 +1,51 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "rucoletta",
+    "data": "2026-12-10T16:25:19.830Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Pavoni intrecciati",
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Venezia",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Venezia",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 2256,
+      "altezza": 4000,
+      "megapixel": 9.02,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": "2026-09-26T16:19:50",
+      "qualita": "alta",
+      "stampa_max_cm": 33.9,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

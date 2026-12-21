@@ -1,0 +1,83 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JE6XS587SE0KDXD0B58818",
+  "uid_fusi": [],
+  "codice": "AW-A-CP-008",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Giara Mangbetu",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 31,
+  "creato_il": "2026-12-11T11:35:58.501Z",
+  "modificato_il": "2026-12-11T14:49:48.197Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1394,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1568,
+        "y": 422,
+        "w": 642,
+        "h": 1394
+      },
+      "uscita": {
+        "larghezza": 642,
+        "altezza": 1394,
+        "stampa_max_cm": 11.8
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "lavoro/img03.png",
+        "lato_lungo": 1238,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1606,
+        "y": 489,
+        "w": 600,
+        "h": 1238
+      },
+      "uscita": {
+        "larghezza": 600,
+        "altezza": 1238,
+        "stampa_max_cm": 10.5
+      }
+    },
+    {
+      "id": "img04",
+      "master": {
+        "file": "lavoro/img04.png",
+        "lato_lungo": 1326,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1564,
+        "y": 346,
+        "w": 663,
+        "h": 1326
+      },
+      "uscita": {
+        "larghezza": 663,
+        "altezza": 1326,
+        "stampa_max_cm": 11.2
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

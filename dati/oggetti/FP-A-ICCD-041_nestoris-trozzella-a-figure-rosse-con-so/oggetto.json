@@ -1,0 +1,47 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1N9TSTJ3XF2DJH9T7GVJTT",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-041",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Nestoris/trozzella a figure rosse con sovraddipinture bianche e gialle",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1500921554"
+  ],
+  "revisione": 15,
+  "creato_il": "2026-12-17T09:28:30.266Z",
+  "modificato_il": "2026-12-17T11:07:47.347Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 3950,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 482,
+        "y": 553,
+        "w": 2735,
+        "h": 3950
+      },
+      "uscita": {
+        "larghezza": 2735,
+        "altezza": 3950,
+        "stampa_max_cm": 33.4
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {},
+  "immagini": {
+    "img01": {
+      "soggetti": [
+        "cavallo",
+        "persona",
+        "cavaliere",
+        "testo",
+        "drago",
+        "animali",
+        "fantasia",
+        "lancia"
+      ],
+      "tema": [
+        "battglia tra bene e male",
+        "caccia"
+      ],
+      "evoca": [
+        "vittoria",
+        "potere",
+        "forza"
+      ]
+    },
+    "img01-r01": {
+      "soggetti": [
+        "bastone",
+        "elmo",
+        "sandalo",
+        "spada",
+        "armatura"
+      ],
+      "tema": [
+        "cavaliere"
+      ],
+      "evoca": [
+        "forza",
+        "impetuosità",
+        "vittoria",
+        "potere",
+        "purezza"
+      ]
+    },
+    "img01-r02": {
+      "soggetti": [
+        "drago",
+        "ali",
+        "scaglie",
+        "coda"
+      ],
+      "evoca": [
+        "sconfitta",
+        "maligno"
+      ],
+      "tema": [
+        "morte drago"
+      ]
+    }
+  }
+}

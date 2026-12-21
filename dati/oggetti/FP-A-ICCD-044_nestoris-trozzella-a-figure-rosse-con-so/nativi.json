@@ -1,0 +1,81 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T10:27:33.343Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1500921613",
+    "codice_sistema": "ICCD16097755",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1500921613",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1500921613",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16097755",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:00:50.510Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Nestoris/trozzella a figure rosse con sovraddipinture bianche e gialle",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "trozzella",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "trozzella",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Nestoris/trozzella a figure rosse con sovraddipinture bianche e gialle; labbro svasato con orlo appiattito, distinto mediante un collarino in rilievo; corpo ovoide, alto piede a tromba; anse a nastro impostate obliquamente sulla massima espansione nelle quali si inseriscono due alte anse a nastro sormontanti, caratterizzate da rotelle applicate, impostate sul labbro e sulla spalla",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "trozzella"
+    ],
+    "luogo_conservazione": {
+      "valore": "Napoli (NA)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla"
+    ],
+    "tecniche": [
+      "modellatura al tornio"
+    ],
+    "materia_tecnica_testo": "argilla/ modellatura al tornio",
+    "categoria": "archeologico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 3484,
+      "altezza": 5219,
+      "megapixel": 18.18,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2022-12-20T12:41:01",
+      "qualita": "stampa",
+      "stampa_max_cm": 44.2,
+      "derivata_da": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JCJF5TWEH4A9F4E0K5C3ZZ",
+  "uid_fusi": [],
+  "codice": "PP-A-ICCD-009",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Dio Oro (stampa)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0900475920"
+  ],
+  "revisione": 12,
+  "creato_il": "2026-12-11T11:07:19.611Z",
+  "modificato_il": "2026-12-17T12:04:16.974Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1024,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 674,
+        "altezza": 1024,
+        "stampa_max_cm": 8.7
+      }
+    },
+    {
+      "id": "img01-r01",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 113,
+        "y": 129,
+        "w": 450,
+        "h": 617
+      },
+      "master": {
+        "file": "lavoro/img01-r01.png",
+        "lato_lungo": 617,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 450,
+        "altezza": 617,
+        "stampa_max_cm": 5.2
+      },
+      "ruolo": "principale"
+    }
+  ],
+  "copertina": {
+    "immagine": "img01-r01",
+    "quadrante": "silhouette-piena"
+  }
+}

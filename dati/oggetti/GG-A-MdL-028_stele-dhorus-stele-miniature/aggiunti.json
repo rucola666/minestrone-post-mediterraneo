@@ -1,0 +1,20 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "horus",
+      "coccodrillo"
+    ],
+    "tema": [
+      "eroe",
+      "mostro",
+      "lotta"
+    ],
+    "evoca": [
+      "san michele",
+      "san giorgio",
+      "mito"
+    ]
+  },
+  "immagini": {}
+}

@@ -1,0 +1,54 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {},
+  "immagini": {
+    "img01": {
+      "soggetti": [
+        "cavallo",
+        "persona",
+        "napoleone",
+        "montagne"
+      ],
+      "tema": [
+        "guerra",
+        "invasione"
+      ],
+      "evoca": [
+        "ansia",
+        "forza",
+        "tempestuosità",
+        "potere"
+      ]
+    },
+    "img01-r01": {
+      "soggetti": [
+        "animali",
+        "cavallo",
+        "cavaliere",
+        "mantello",
+        "cappello",
+        "spada",
+        "redini"
+      ],
+      "evoca": [
+        "forza",
+        "impetuosità",
+        "potere"
+      ]
+    },
+    "img01-r02": {
+      "soggetti": [
+        "militari",
+        "cannoni"
+      ],
+      "tema": [
+        "guerra"
+      ],
+      "evoca": [
+        "freneticità",
+        "movimento",
+        "energia"
+      ]
+    }
+  }
+}

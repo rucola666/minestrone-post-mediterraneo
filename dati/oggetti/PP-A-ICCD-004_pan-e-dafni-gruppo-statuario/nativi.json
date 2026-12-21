@@ -1,0 +1,119 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-10T16:24:35.948Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1200134295",
+    "codice_sistema": "ICCD16486581",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1200134295",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1200134295",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD16486581",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T15:29:17.852Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Pan e Dafni (gruppo statuario)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "gruppo statuario",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "gruppo statuario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Il dio Pan, divinità tutelare della natura e protettore dell'ambiente pastorale, è rappresentato nella consueta iconografia per metà umana e per metà animalesca: volto barbato, orecchie appuntite, corna e zampe di capro. Pan insegna al giovane pastore Dafni a suonare la siringa, lo strumento pastorale tipico dei pastori",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "Pan e Dafni"
+    ],
+    "notizie_storiche": "Collezione Boncompagni Ludovisi, dalla collezione Cesi. Il gruppo scultoreo è da ricondursi all'originale ellenistico opera di Heliodoros (scuola rodia 100 a.C.ca)",
+    "luogo_conservazione": {
+      "valore": "Roma (RM)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "marmo greco"
+    ],
+    "materia_tecnica_testo": "marmo greco",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 4565,
+      "altezza": 7360,
+      "megapixel": 33.6,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "stampa",
+      "stampa_max_cm": 62.3,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 4912,
+      "altezza": 7360,
+      "megapixel": 36.15,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "stampa",
+      "stampa_max_cm": 62.3,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "jpeg",
+      "larghezza": 7360,
+      "altezza": 4912,
+      "megapixel": 36.15,
+      "dpi_dichiarati": 240,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "stampa",
+      "stampa_max_cm": 62.3,
+      "derivata_da": null
+    },
+    {
+      "id": "img04",
+      "formato": "jpeg",
+      "larghezza": 4912,
+      "altezza": 7360,
+      "megapixel": 36.15,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "stampa",
+      "stampa_max_cm": 62.3,
+      "derivata_da": null
+    }
+  ]
+}

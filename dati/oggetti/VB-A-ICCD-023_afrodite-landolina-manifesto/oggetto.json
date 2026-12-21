@@ -1,0 +1,47 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JFMGC0HS19CPTAA94PR7YS",
+  "uid_fusi": [],
+  "codice": "VB-A-ICCD-023",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Afrodite Landolina (manifesto)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:0500663254"
+  ],
+  "revisione": 20,
+  "creato_il": "2026-12-11T12:00:52.097Z",
+  "modificato_il": "2026-12-11T14:40:29.748Z",
+  "modificato_da": "vitamina_B",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1184,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 34,
+        "y": 52,
+        "w": 785,
+        "h": 1184
+      },
+      "uscita": {
+        "larghezza": 785,
+        "altezza": 1184,
+        "stampa_max_cm": 10
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

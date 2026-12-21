@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GCAK1BRVZGYBX124MPPGP8",
+  "uid_fusi": [],
+  "codice": "RU-A-CP-008",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Pavoni alla fonte di vita",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 13,
+  "creato_il": "2026-12-10T16:24:32.555Z",
+  "modificato_il": "2026-12-21T04:22:40.273Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 2988,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 234,
+        "y": 385,
+        "w": 1784,
+        "h": 2988
+      },
+      "uscita": {
+        "larghezza": 1784,
+        "altezza": 2988,
+        "stampa_max_cm": 25.3
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

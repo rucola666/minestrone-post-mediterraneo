@@ -1,0 +1,54 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T15:20:03.241Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://www.dancemusicnw.com/why-daft-punk-alive-2007-important/"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Piramide",
+      "origine": "calcolato"
+    },
+    "datazione": {
+      "valore": "2007",
+      "da": 2007,
+      "a": 2007,
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Stage del tour Alive 2007 dei Daaft Punk",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 977,
+      "altezza": 623,
+      "megapixel": 0.61,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.3,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

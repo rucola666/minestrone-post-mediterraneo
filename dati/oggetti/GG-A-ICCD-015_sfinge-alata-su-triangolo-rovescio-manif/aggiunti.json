@@ -1,0 +1,26 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "sfinge",
+      "chimera",
+      "uomo",
+      "creatura",
+      "animale",
+      "antropomorfo",
+      "piramide"
+    ],
+    "tema": [
+      "mito",
+      "austria"
+    ],
+    "evoca": [
+      "tracotanza",
+      "superbia",
+      "forza",
+      "arroganza",
+      "solennità"
+    ]
+  },
+  "immagini": {}
+}

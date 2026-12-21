@@ -1,0 +1,29 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "cavallo",
+      "cavaliere"
+    ],
+    "tema": [
+      "condottiero a cavallo"
+    ],
+    "evoca": [
+      "potere"
+    ]
+  },
+  "immagini": {
+    "img01": {
+      "soggetti": [
+        "cavallo",
+        "cavaliere"
+      ],
+      "tema": [
+        "condottiero a cavallo"
+      ],
+      "evoca": [
+        "potere"
+      ]
+    }
+  }
+}

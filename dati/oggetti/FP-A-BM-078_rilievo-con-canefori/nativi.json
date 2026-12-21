@@ -1,0 +1,78 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:18:31.033Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "1805,0703.331",
+    "url": "https://www.britishmuseum.org/collection/object/G_1805-0703-331",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-09T22:46:23.572Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Rilievo con Canefori",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Terracotta Campana relief: canephori on either side of six-tiered candelabrum.",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "50BC-100",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Roman",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "Roman",
+      "origine": "catalogo"
+    },
+    "inventario": "1805,0703.331",
+    "collezione": "British Museum, Greek and Roman",
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "relief",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "terracotta"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Height: 68.50 centimetres (max)"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1671,
+      "altezza": 2500,
+      "megapixel": 4.18,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 21.2,
+      "derivata_da": null
+    }
+  ]
+}

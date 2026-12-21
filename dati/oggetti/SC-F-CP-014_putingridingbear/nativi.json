@@ -1,0 +1,70 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "ScavatoreMediterraneo",
+    "data": "2026-12-11T15:21:56.034Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "altro",
+    "sigla": "CP",
+    "nome": "Collezione privata",
+    "url": "https://www.tgcom24.mediaset.it/mondo/foto/groenlandia-trump-come-putin-a-petto-nudo-cavalca-un-orso-sulla-copertina-di-economist-_108168639-202602k.shtml"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Putingridingbear",
+      "origine": "calcolato"
+    },
+    "datazione": {
+      "valore": "22 Gen 2026 - 10:30",
+      "da": 2026,
+      "a": 2026,
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "TGCOM24",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "TGCOM24",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Russian",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Modified picture representing Putin, the president of Russian, on the back of a bear",
+      "origine": "utente"
+    },
+    "autori": [
+      {
+        "nome": "Unknown"
+      }
+    ]
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 500,
+      "altezza": 461,
+      "megapixel": 0.23,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.2,
+      "derivata_da": null
+    }
+  ],
+  "foto": {
+    "fotografo": null,
+    "supporto": null,
+    "tecnica": "Photoshop",
+    "luogo_ripresa": null
+  }
+}

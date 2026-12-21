@@ -1,0 +1,102 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9J5CHCM8SMW6R6MQ1TK4MSG",
+  "uid_fusi": [],
+  "codice": "AW-A-CP-002",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Giara Mambila Elefante",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 58,
+  "creato_il": "2026-12-11T09:01:45.239Z",
+  "modificato_il": "2026-12-17T12:25:09.276Z",
+  "modificato_da": "Sintomatico Mistero",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1640,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1441,
+        "y": 253,
+        "w": 915,
+        "h": 1640
+      },
+      "uscita": {
+        "larghezza": 915,
+        "altezza": 1640,
+        "stampa_max_cm": 13.9
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "lavoro/img02.png",
+        "lato_lungo": 1420,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1424,
+        "y": 337,
+        "w": 938,
+        "h": 1420
+      },
+      "uscita": {
+        "larghezza": 938,
+        "altezza": 1420,
+        "stampa_max_cm": 12
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "lavoro/img03.png",
+        "lato_lungo": 1432,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1484,
+        "y": 354,
+        "w": 878,
+        "h": 1432
+      },
+      "uscita": {
+        "larghezza": 878,
+        "altezza": 1432,
+        "stampa_max_cm": 12.1
+      }
+    },
+    {
+      "id": "img04",
+      "master": {
+        "file": "lavoro/img04.png",
+        "lato_lungo": 1584,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1526,
+        "y": 308,
+        "w": 878,
+        "h": 1584
+      },
+      "uscita": {
+        "larghezza": 878,
+        "altezza": 1584,
+        "stampa_max_cm": 13.4
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

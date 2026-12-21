@@ -1,0 +1,39 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JSZ1FB8RMJB4ZBR73NKEX6",
+  "uid_fusi": [],
+  "codice": "SC-F-CP-013",
+  "codici_precedenti": [],
+  "tipo": "ObjF",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Images",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 11,
+  "creato_il": "2026-12-11T15:01:23.051Z",
+  "modificato_il": "2026-12-11T15:12:51.739Z",
+  "modificato_da": "ScavatoreMediterraneo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 579,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 529,
+        "altezza": 579,
+        "stampa_max_cm": 4.9
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

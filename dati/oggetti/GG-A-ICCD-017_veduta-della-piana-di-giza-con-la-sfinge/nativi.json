@@ -1,0 +1,100 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:35:17.648Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500666156",
+    "codice_sistema": "ICCD11306197",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500666156",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500666156",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11306197",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:38:35.273Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Veduta della Piana di Giza con la Sfinge e le piramidi (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: scultura; pietra; Sfinge di Giza; architetture; piramidi; Cheope; Chefren; Micerino; tramonto. Categoria merceologica/ tipo evento: turismo; hotel. Nomi: Semiramis Cairo Hotel. Luoghi: Egitto; Il Cairo",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1910 - 1920 ~",
+      "da": 1910,
+      "a": 1920,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "veduta della Piana di Giza con la Sfinge e le piramidi"
+    ],
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1280,
+      "altezza": 854,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2014-02-21T10:17:18",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 1014,
+      "altezza": 390,
+      "megapixel": 0.4,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2014-02-21T10:17:18",
+      "qualita": "media",
+      "stampa_max_cm": 8.6,
+      "derivata_da": "img01"
+    }
+  ]
+}

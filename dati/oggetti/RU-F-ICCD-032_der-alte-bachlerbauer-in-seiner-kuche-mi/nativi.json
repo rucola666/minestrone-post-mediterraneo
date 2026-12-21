@@ -1,0 +1,74 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjF",
+  "registrazione": {
+    "archivista": "Rucoletta",
+    "data": "2026-12-16T09:57:38.779Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Alto Adige",
+    "id": "120026969",
+    "url": "https://catalogo.beniculturali.it/detail/AltoAdige/PhotographicHeritage/120026969",
+    "uri_lod": "https://w3id.org/arco/resource/AltoAdige/PhotographicHeritage/120026969",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:57:45.021Z",
+    "categoria_fonte": "PhotographicHeritage"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Der alte Bachlerbauer in seiner Küche mit dem Hund",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "Positivo",
+        "origine": "catalogo"
+      }
+    ],
+    "descrizione": {
+      "valore": "Der alte Bachlerbauer in seiner Küche mit dem Hund.",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1950/01/01-1979/12/31",
+      "da": 1950,
+      "a": 1979,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "Amt für Film und Medien, Autonome Provinz Bozen-Südtirol",
+    "soggetti_fonte": [
+      "contadino/contadini",
+      "Bauernhof Bachlerhof",
+      "Bauernküche",
+      "cane"
+    ]
+  },
+  "foto": {
+    "fotografo": "Foto Sallaberger, Innsbruck",
+    "supporto": "positivo",
+    "tecnica": "fotografato (positiva)",
+    "nativa_digitale": false,
+    "luogo_ripresa": null
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 999,
+      "altezza": 692,
+      "megapixel": 0.69,
+      "dpi_dichiarati": 200,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.5,
+      "derivata_da": null
+    }
+  ]
+}

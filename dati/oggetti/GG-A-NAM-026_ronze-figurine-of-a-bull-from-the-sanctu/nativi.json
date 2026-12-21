@@ -1,0 +1,63 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-11T10:56:25.786Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "NAM",
+    "nome": "Museo Archeologico Nazionale di Atene",
+    "id": "9-X-10555",
+    "url": "https://www.namuseum.gr/en/collection/archaiki-periodos-3/#",
+    "diritti_immagini": "© National Archaeological Museum of Athens. All rights reserved.",
+    "attribuzione": "Museo Archeologico Nazionale di Atene",
+    "estratto_il": "2026-12-08T22:59:48.152Z",
+    "scheda_povera": true
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Βronze figurine of a bull, from the sanctuary of Kabeiros in Βοeotia. 600-550 B.C",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "In Greece the import of works of art produced in the wider “East”, such as phialae from Phoenicia, bronze cauldrons decorated with protomes from Asia Minor, Egyptian statuettes etc. is evident already from the mid-8th c. BC onwards. The contact with the East left its imprint on Greek art, with the 7th century BC being termed the “Orientalizing” period. The artists adopted new practices and motifs which they assimilated creatively leaving their own personal mark on their works in a period of intense experimentation. Bronze metalwork was marked by the introduction of the hammered statues and the monstrous creatures of the East. It was dominated by the bronze cauldrons that feature griffin protomes on the rim, with local workshops being established on Samos and at Olympia. Bronze male and female figurines rendered in the “Daedalic” style manifest the progress towards the accomplishment of balance in depicting the human body. The 7th century BC witnessed the emergence of the monumental sculpture and new types of statues were formulated, such as the kouros, which influenced small-scale plastic art. The special group that consisted mainly of bronze jewels, the so-called “Macedonian bronzes” that appeared in the 8th c. BC continued to be produced throughout the 7th c. BC as well. By the end of the 7th c. BC the Greek art had manifested its tendency for anthropocentrism, laying emphasis on the personality of the individual considered as a single entity together with the body.",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Archaic Period",
+      "origine": "catalogo"
+    },
+    "inventario": "9-X-10555",
+    "collezione": "Archaic Period",
+    "luogo_conservazione": {
+      "valore": "Museo Archeologico Nazionale, Atene",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1170,
+      "altezza": 650,
+      "megapixel": 0.76,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 9.9,
+      "derivata_da": null
+    }
+  ]
+}

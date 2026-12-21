@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JCAR3TXHHAQAA571BKWH84",
+  "uid_fusi": [],
+  "codice": "PP-A-ICCD-007",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Cristo Buon Pastore (sportello di tabernacolo)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1500158761-4"
+  ],
+  "revisione": 8,
+  "creato_il": "2026-12-11T11:03:06.619Z",
+  "modificato_il": "2026-12-21T15:01:27.586Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 862,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 619,
+        "altezza": 862,
+        "stampa_max_cm": 7.3
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

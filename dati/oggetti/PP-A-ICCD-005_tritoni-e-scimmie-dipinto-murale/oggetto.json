@@ -1,0 +1,74 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GD0ARFTT194BQB8Y1HNG4B",
+  "uid_fusi": [],
+  "codice": "PP-A-ICCD-005",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Tritoni e Scimmie (dipinto murale)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1200186300-96"
+  ],
+  "revisione": 15,
+  "creato_il": "2026-12-10T16:36:24.976Z",
+  "modificato_il": "2026-12-17T12:25:19.861Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1090,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1072,
+        "altezza": 1090,
+        "stampa_max_cm": 9.2
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "originali/img03.jpg",
+        "lato_lungo": 1956,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1956,
+        "altezza": 1292,
+        "stampa_max_cm": 16.6
+      }
+    },
+    {
+      "id": "img03-r01",
+      "derivata_da": "img03",
+      "ritaglio": {
+        "x": 273,
+        "y": 294,
+        "w": 1178,
+        "h": 951
+      },
+      "master": {
+        "file": "lavoro/img03-r01.png",
+        "lato_lungo": 1178,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 1178,
+        "altezza": 951,
+        "stampa_max_cm": 10
+      },
+      "ruolo": "principale"
+    }
+  ],
+  "copertina": {
+    "immagine": "img03-r01",
+    "quadrante": "silhouette-piena"
+  }
+}

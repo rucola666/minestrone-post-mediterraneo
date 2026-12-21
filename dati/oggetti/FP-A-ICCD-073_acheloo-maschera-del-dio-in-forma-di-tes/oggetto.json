@@ -1,0 +1,54 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA21Q8NBXPVQM4KT19A3BZ2W",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-073",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Acheloo: maschera del dio in forma di testa di toro - sulla parte superiore del cranio…",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1200753631"
+  ],
+  "revisione": 13,
+  "creato_il": "2026-12-17T13:05:33.355Z",
+  "modificato_il": "2026-12-20T16:23:41.125Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1213,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 822,
+        "altezza": 1213,
+        "stampa_max_cm": 10.3
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "originali/img02.jpg",
+        "lato_lungo": 1227,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 816,
+        "altezza": 1227,
+        "stampa_max_cm": 10.4
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -88,8 +88,7 @@
       "data_ripresa": null,
       "qualita": "media",
       "stampa_max_cm": 8.7,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03",
@@ -102,8 +101,7 @@
       "data_ripresa": null,
       "qualita": "media",
       "stampa_max_cm": 8.7,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img05",
@@ -116,8 +114,7 @@
       "data_ripresa": null,
       "qualita": "media",
       "stampa_max_cm": 8.7,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img08",
@@ -130,8 +127,7 @@
       "data_ripresa": null,
       "qualita": "media",
       "stampa_max_cm": 8.7,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     }
   ]
 }

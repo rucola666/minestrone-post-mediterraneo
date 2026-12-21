@@ -1,0 +1,67 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T10:55:04.343Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Lombardia",
+    "id": "P0010-00076_R03",
+    "url": "https://catalogo.beniculturali.it/detail/Lombardia/ArchaeologicalProperty/P0010-00076_R03",
+    "uri_lod": "https://w3id.org/arco/resource/Lombardia/ArchaeologicalProperty/P0010-00076_R03",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:00:13.770Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "trozzella yntema 2, var.6",
+      "origine": "catalogo"
+    },
+    "tipologia": {
+      "valore": "Reperti archeologici",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Orlo arrotondato estroflesso, collo cilindrico, corpo globulare, piede troncoconico, anse a triplo bastoncello. Decorazione monocroma a linee, fasce, svastiche , rosette, triangoli campiti a puntini, sul collo elementi floreali stilizzati, raggera sulle rotelle.",
+      "origine": "catalogo"
+    },
+    "luogo_conservazione": {
+      "valore": "Museo Civico Ala Ponzone",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "argilla depurata tornio"
+    ],
+    "materia_tecnica_testo": "argilla depurata tornio",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 768,
+      "altezza": 512,
+      "megapixel": 0.39,
+      "dpi_dichiarati": 150,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    }
+  ]
+}

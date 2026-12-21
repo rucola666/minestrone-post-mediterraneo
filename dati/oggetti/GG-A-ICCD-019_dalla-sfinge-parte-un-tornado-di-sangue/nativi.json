@@ -1,0 +1,111 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:38:26.359Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500675921",
+    "codice_sistema": "ICCD11791861",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500675921",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500675921",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11791861",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:37:25.913Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Dalla sfinge parte un tornado di sangue mentre ai suoi piedi giacciono gli occhi accecati di Edipo (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (teatrale)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto teatrale",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: sfinge; sangue; occhi. Categoria merceologica/ tipo evento: spettacolo; teatro; tragedia greca; riduzioni ferroviarie. Nomi: teatro greco; Baccanti; Euripide; Edipo re; Sofocle; Ettore Romagnoli; Giuseppe Mulè; Duilio Cambellotti; Annibale Ninchi; compagnia drammatica italiana di Annibale Ninchi. Luoghi: Siracusa",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Cambellotti Duilio",
+        "date": "1876-1960",
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/1bc5e73d1613109754a352bfbb71f546"
+      }
+    ],
+    "datazione": {
+      "valore": "1922 - 1922 ~",
+      "da": 1922,
+      "a": 1922,
+      "origine": "utente"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "dalla sfinge parte un tornado di sangue mentre ai suoi piedi giacciono gli occhi accecati di Edipo"
+    ],
+    "bibliografia": [
+      "Sipario di carta - 1994"
+    ],
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 854,
+      "altezza": 1280,
+      "megapixel": 1.09,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 579,
+      "altezza": 549,
+      "megapixel": 0.32,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 4.9,
+      "derivata_da": "img01"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1NE7QHDVS43HPFTH6JYQZS",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-042",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Nestoris a figure rosse con sovraddipinture bianche, gialle e arancio",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1500921598"
+  ],
+  "revisione": 16,
+  "creato_il": "2026-12-17T09:30:54.577Z",
+  "modificato_il": "2026-12-17T11:18:36.212Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 3313,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 405,
+        "y": 697,
+        "w": 2525,
+        "h": 3313
+      },
+      "uscita": {
+        "larghezza": 2525,
+        "altezza": 3313,
+        "stampa_max_cm": 28.1
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

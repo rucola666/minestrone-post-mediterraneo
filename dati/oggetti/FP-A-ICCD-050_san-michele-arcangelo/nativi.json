@@ -1,0 +1,82 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T11:05:55.347Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD), Lombardia",
+    "id": "C0050-00095_R03",
+    "url": "https://catalogo.beniculturali.it/detail/Lombardia/HistoricOrArtisticProperty/C0050-00095_R03",
+    "uri_lod": "https://w3id.org/arco/resource/Lombardia/HistoricOrArtisticProperty/C0050-00095_R03",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/",
+    "diritti_metadati": "CC BY 4.0",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T19:03:20.205Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "San Michele Arcangelo",
+      "origine": "utente"
+    },
+    "tipologia": {
+      "valore": "Opere/oggetti d'arte",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "San Michele Arcangelo trafigge il Diavolo",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Accademia Carrara",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "dipinto",
+        "origine": "catalogo"
+      }
+    ],
+    "datazione": {
+      "valore": "1488",
+      "da": 1488,
+      "a": 1488,
+      "origine": "utente"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "oro"
+    ],
+    "tecniche": [
+      "punzonatura tavola",
+      "pittura a tempera"
+    ],
+    "materia_tecnica_testo": "oro/ punzonatura tavola/ pittura a tempera",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 294,
+      "altezza": 768,
+      "megapixel": 0.23,
+      "dpi_dichiarati": 1500,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.5,
+      "derivata_da": null
+    }
+  ]
+}

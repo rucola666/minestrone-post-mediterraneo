@@ -1,0 +1,110 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Gal",
+    "data": "2026-12-10T16:26:18.877Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0500656238",
+    "codice_sistema": "ICCD11226148",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0500656238",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0500656238",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11226148",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:41:50.344Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Uomo con mantello e cappuccio rosso (manifesto)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "manifesto (pubblicitario)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "manifesto pubblicitario",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Lettura iconografica: figura maschile; mantello; cappuccio; sabbia; statua; Egitto. Categoria merceologica/ tipo evento: trasporti; trasporto marittimo; compagnia di navigazione; tempo libero; turismo; industria meccanica; mezzi di trasporto navali; navi e imbarcazioni. Nomi: Lloyd Triestino; Österreichischer Lloyd-Lloyd Austriaco. Luoghi: Mediterraneo; Trieste; Vienna",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Riccobaldi Del Bava Giuseppe",
+        "date": "1887-1976",
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/5146638fb1f65f577bd401e50d477e5b"
+      }
+    ],
+    "datazione": {
+      "valore": "1934-1934",
+      "da": 1934,
+      "a": 1934,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "uomo con mantello e cappuccio rosso",
+      "sullo sfondo La Sfinge"
+    ],
+    "notizie_storiche": "La compagnia di navigazione Lloyd Triestino di navigazione nacque nel 1836 come una branca dell' \"Österreichischer Lloyd-Lloyd Austriaco\" sotto l'Impero asburgico ed è fra le più antiche Compagnie di Navigazione del mondo. La sede centrale e la direzione si trovano a Trieste. Nel 1906 la sede centrale venne trasferita da Trieste a Vienna. Con il passaggio di Trieste all'Italia nel 1919 la compagnia cambiò nome in Lloyd Triestino di Navigazione. Vedi: http://it.wikipedia.org/wiki/Italia_Marittima",
+    "luogo_conservazione": {
+      "valore": "Treviso (TV)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "cromolitografia"
+    ],
+    "materia_tecnica_testo": "carta/ cromolitografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 858,
+      "altezza": 1280,
+      "megapixel": 1.1,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-03-22T09:29:01",
+      "qualita": "media",
+      "stampa_max_cm": 10.8,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 774,
+      "altezza": 846,
+      "megapixel": 0.65,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2013-03-22T09:29:01",
+      "qualita": "bassa",
+      "stampa_max_cm": 7.2,
+      "derivata_da": "img01"
+    }
+  ]
+}

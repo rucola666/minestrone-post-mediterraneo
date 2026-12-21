@@ -1,0 +1,24 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {
+    "soggetti": [
+      "priapo",
+      "divinità",
+      "capra",
+      "falce",
+      "animali",
+      "piante",
+      "asino"
+    ],
+    "evoca": [
+      "potenza",
+      "abbondanza",
+      "natura"
+    ],
+    "tema": [
+      "icona",
+      "virtù"
+    ]
+  },
+  "immagini": {}
+}

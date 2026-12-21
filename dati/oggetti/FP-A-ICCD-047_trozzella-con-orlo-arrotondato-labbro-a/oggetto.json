@@ -1,0 +1,86 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1S7JXV42A7YW349DYPSPQA",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-047",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Trozzella con orlo arrotondato, labbro a tesa, collo troncoconico, spalla arrotondata,…",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1600387897"
+  ],
+  "revisione": 27,
+  "creato_il": "2026-12-17T10:37:10.971Z",
+  "modificato_il": "2026-12-17T13:05:17.679Z",
+  "modificato_da": "Sintomatico Mistero",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img02",
+      "master": {
+        "file": "lavoro/img02.png",
+        "lato_lungo": 2632,
+        "ridotto": false
+      },
+      "ruolo": "principale",
+      "inquadratura": {
+        "x": 764,
+        "y": 24,
+        "w": 2632,
+        "h": 2475
+      },
+      "uscita": {
+        "larghezza": 2632,
+        "altezza": 2475,
+        "stampa_max_cm": 22.3
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "originali/img03.jpg",
+        "lato_lungo": 4332,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 4332,
+        "altezza": 2888,
+        "stampa_max_cm": 36.7
+      }
+    },
+    {
+      "id": "img04",
+      "master": {
+        "file": "originali/img04.jpg",
+        "lato_lungo": 4186,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 4186,
+        "altezza": 2791,
+        "stampa_max_cm": 35.4
+      }
+    },
+    {
+      "id": "img05",
+      "master": {
+        "file": "originali/img05.jpg",
+        "lato_lungo": 400,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 400,
+        "altezza": 266,
+        "stampa_max_cm": 3.4
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img02",
+    "quadrante": "silhouette-piena"
+  }
+}

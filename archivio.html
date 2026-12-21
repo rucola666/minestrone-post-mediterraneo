@@ -4,20 +4,63 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Archivio · Minestrone Post-Mediterraneo</title>
+  <link rel="preload" href="stile/font/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="stile/stile.css">
   <link rel="stylesheet" href="archivio/archivio.css">
   <link rel="stylesheet" href="scheda/scheda.css">
 </head>
 <body>
-  <!-- ARCHIVIO: area di Rocco -->
+  <!-- ARCHIVIO: area di Rocco. La "pagina di ambiguazione". -->
   <header class="testata">
-    <nav><a href="index.html">Home</a> · <a href="archivio.html">Archivio</a></nav>
+    <div class="testata-titolo cornice">
+      <p class="t-display"><a href="index.html">Minestrone<br>Post-Mediterraneo</a></p>
+      <p class="t-testo">Un archivio collettivo degli scambi nel Mar Mediterraneo</p>
+    </div>
+    <nav class="schede-nav" aria-label="Sezioni">
+      <a href="index.html">01 Home</a>
+      <a href="archivio.html" aria-current="page">02 Archivio</a>
+    </nav>
   </header>
 
-  <main>
-    <h1>Archivio</h1>
-    <ul id="griglia" class="griglia"></ul>
-  </main>
+  <div class="ambiguazione">
+    <aside class="comandi">
+      <h1 class="nascosto">Archivio</h1>
+      <div class="cerca">
+        <label class="nascosto" for="cerca">Cerca un tag</label>
+        <input id="cerca" type="search" placeholder="Cerca un tag…" autocomplete="off" spellcheck="false"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggerimenti">
+        <ul id="suggerimenti" class="suggerimenti" role="listbox" hidden></ul>
+      </div>
+      <ul id="tag-scelti" class="tag-scelti" aria-label="Tag della ricerca"></ul>
+
+      <div class="solo-desktop">
+        <p class="t-etichetta">Colonne</p>
+        <div id="colonne" class="segmenti" role="group" aria-label="Colonne"></div>
+
+        <p class="t-etichetta"><label for="campo-ordine">Ordine</label></p>
+        <div class="segmenti ordine" role="group" aria-label="Ordine">
+          <select id="campo-ordine">
+            <option value="crono">Cronologico</option>
+            <option value="reg">Registrazione</option>
+          </select>
+          <button id="verso" type="button" aria-label="Crescente" title="Crescente">↑</button>
+          <button id="ordina" type="button">Ordina</button>
+        </div>
+
+        <div id="rese" class="segmenti" role="group" aria-label="Resa delle immagini">
+          <button type="button" data-resa="mezzitoni">Mezzitoni</button>
+          <button type="button" data-resa="tratto">Tratti</button>
+          <button type="button" data-resa="silhouette">Silhouette</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="risultati">
+      <p id="conta" class="t-didascalia conta-risultati" aria-live="polite"></p>
+      <div id="griglia" class="griglia"></div>
+      <p id="vuoto" class="vuoto" hidden>Nessun risultato. Prova a togliere un tag.</p>
+    </main>
+  </div>
 
   <script type="module" src="archivio/archivio.js"></script>
 </body>

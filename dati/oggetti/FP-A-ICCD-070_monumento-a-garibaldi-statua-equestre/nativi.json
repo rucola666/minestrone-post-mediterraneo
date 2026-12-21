@@ -1,0 +1,84 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:53:56.888Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0900403217A",
+    "codice_sistema": "ICCD9705908",
+    "url": "https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/0900403217A",
+    "uri_lod": "https://w3id.org/arco/resource/ArchitecturalOrLandscapeHeritage/0900403217A",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD9705908",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:45:58.057Z",
+    "categoria_fonte": "ArchitecturalOrLandscapeHeritage"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Monumento a Garibaldi (statua equestre)",
+      "origine": "utente"
+    },
+    "tipologia": {
+      "valore": "statua-equestre",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "1891-1892",
+      "da": 1891,
+      "a": 1892,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Ente pubblico territoriale",
+    "soggetti_fonte": [
+      "Monumento a Garibaldi"
+    ],
+    "bibliografia": [
+      "bibliografia di confronto: Torriti P - 1988, 1992",
+      "bibliografia di confronto: Rossi F - 1981",
+      "bibliografia di confronto: Romagnoli E - 1840",
+      "bibliografia di confronto: AA.VV - 1981",
+      "bibliografia di confronto: Bortolotti L - 1983"
+    ],
+    "luogo_conservazione": {
+      "valore": "Siena (SI)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "Monumento a Garibaldi (statua equestre)statua ( equestre)",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 863,
+      "altezza": 1253,
+      "megapixel": 1.08,
+      "dpi_dichiarati": 180,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.6,
+      "derivata_da": null
+    }
+  ]
+}

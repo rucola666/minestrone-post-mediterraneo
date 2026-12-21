@@ -1,6 +1,160 @@
-/* Stile comune a tutte le pagine (colori, caratteri, intestazione) */
-:root { --testo: #111; --sfondo: #fff; font-family: system-ui, sans-serif; color: var(--testo); background: var(--sfondo); }
-body { margin: 0; }
-main { padding: 1rem; }
+/* Stile comune a tutte le pagine del sito.
+   Viene dallo stile unico dell'app Correnti Mediterranee (shared/stile/stile.css):
+   font Inter variabile con i suoi pesi, carta grigia, un solo inchiostro scuro,
+   arancio solo per lo STATO (selezionato, attivo, sotto il puntatore). */
+
+@font-face {
+  font-family: "InterVariable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("font/InterVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "InterVariable";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("font/InterVariable-Italic.woff2") format("woff2");
+}
+
+:root {
+  /* Font: una sola famiglia; i numeri d'inventario usano le cifre tabellari */
+  --font-testo: "InterVariable", system-ui, sans-serif;
+
+  /* Colori: carta grigia, inchiostro quasi nero, grigi neutri */
+  --carta: #DCDCDC;          /* fondo di tutte le pagine (più chiaro del #B7B7B7 della bozza) */
+  /* Palette ridotta a quattro colori: carta (grigio chiaro), grigio scuro, nero, arancio.
+     I vecchi nomi restano come alias, così il resto del codice non cambia. */
+  --grigio-scuro: #5C5C5C;   /* l'unico grigio per i testi: etichette, didascalie, disattivati */
+  --carta-chiara: var(--carta);
+  --nero: #151515;           /* inchiostro: testo, filetti, pulsanti pieni */
+  --grigio-90: var(--nero);  --grigio-70: var(--grigio-scuro);  --grigio-50: var(--grigio-scuro);
+  --grigio-30: var(--grigio-scuro);  --grigio-15: var(--carta);  --grigio-05: var(--carta);
+  --bianco: #FFFFFF;         /* solo dove serve il bianco vero: scacchiera, riquadro di ritaglio */
+
+  /* Stato: l'unico colore. Selezionato / attivo / spuntato = pieno; sotto il puntatore = tenue */
+  --stato: #FF5A00;
+  /* niente arancio in trasparenza: "sotto il puntatore" = filetto o testo arancio, mai un velo */
+
+  /* Stili tipografici: corpo, interlinea, peso, spaziatura (vedi docs/styleguide.md).
+     Spaziatura delle lettere: sempre 0, quella disegnata nel font. Non si altera. */
+  --display-corpo: clamp(34px, 6vw, 76px); --display-interlinea: 0.92;  --display-peso: 500; --display-spaziatura: 0;
+  --titolo-corpo: 30px;       --titolo-interlinea: 1.05;       --titolo-peso: 520; --titolo-spaziatura: 0;
+  --sottotitolo-corpo: 20px;  --sottotitolo-interlinea: 1.2;   --sottotitolo-peso: 560; --sottotitolo-spaziatura: 0;
+  --testo-corpo: 15px;        --testo-interlinea: 1.4;         --testo-peso: 440; --testo-spaziatura: 0;
+  --etichetta-corpo: 13px;    --etichetta-interlinea: 1.3;     --etichetta-peso: 650; --etichetta-spaziatura: 0;
+  --didascalia-corpo: 13px;   --didascalia-interlinea: 1.3;    --didascalia-peso: 460; --didascalia-spaziatura: 0;
+  --peso-evidenza: 580;       /* "grassetto" dentro uno stile: variante, non stile nuovo */
+  /* Pesi: Inter è variabile, quindi si usano pesi intermedi. Sulla carta grigia il 400 risulta
+     sottile: il testo sta a 440, i corpi piccoli salgono (didascalia 460, etichetta 650) per
+     reggere il corpo ridotto, i titoli grandi restano più leggeri (titolo 520, display 500). */
+
+
+  /* Filetti e raggi della bozza */
+  --linea: 1.5px;
+  --bordo: var(--linea) solid var(--nero);
+  --bordo-sottile: 1px solid var(--grigio-30);
+  --bordo-forte: 2px solid var(--nero);
+  --raggio: 6px;
+  --raggio-grande: 16px;
+}
+
+/* ---------- Gli stili tipografici ---------- */
+.t-display     { font: var(--display-peso) var(--display-corpo)/var(--display-interlinea) var(--font-testo); letter-spacing: var(--display-spaziatura); }
+.t-titolo      { font: var(--titolo-peso) var(--titolo-corpo)/var(--titolo-interlinea) var(--font-testo); letter-spacing: var(--titolo-spaziatura); }
+.t-sottotitolo { font: var(--sottotitolo-peso) var(--sottotitolo-corpo)/var(--sottotitolo-interlinea) var(--font-testo); letter-spacing: var(--sottotitolo-spaziatura); }
+.t-testo       { font: var(--testo-peso) var(--testo-corpo)/var(--testo-interlinea) var(--font-testo); letter-spacing: var(--testo-spaziatura); }
+.t-etichetta   { font: var(--etichetta-peso) var(--etichetta-corpo)/var(--etichetta-interlinea) var(--font-testo); letter-spacing: var(--etichetta-spaziatura); text-transform: uppercase; }
+.t-didascalia  { font: var(--didascalia-peso) var(--didascalia-corpo)/var(--didascalia-interlinea) var(--font-testo); letter-spacing: var(--didascalia-spaziatura); color: var(--grigio-70); }
+/* Varianti (non sono stili nuovi) */
+.t-dato        { font-size: var(--didascalia-corpo); line-height: var(--didascalia-interlinea); font-variant-numeric: tabular-nums; } /* = didascalia, cifre tabellari */
+.t-evidenza    { font-weight: var(--peso-evidenza); }
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { color-scheme: light; background: var(--carta); }
+body {
+  margin: 0;
+  background: var(--carta);
+  color: var(--nero);
+  font: var(--testo-peso) var(--testo-corpo)/var(--testo-interlinea) var(--font-testo);
+  font-feature-settings: "tnum" 1, "ss01" 1;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, figure { margin: 0; }
 a { color: inherit; }
-.testata { padding: 1rem; border-bottom: 1px solid #ddd; }
+code { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--nero); outline-offset: 2px; }
+
+/* ---------- Controlli: ereditano lo stile Testo ---------- */
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button, .pulsante {
+  background: transparent; color: var(--nero);
+  border: var(--bordo); border-radius: var(--raggio);
+  min-height: 36px; padding: 6px 12px; cursor: pointer; font-weight: var(--peso-evidenza); font-size: 14px;
+  text-decoration: none;
+}
+button:hover:not(:disabled), .pulsante:hover { border-color: var(--stato); color: var(--stato); }
+button.primario, .pulsante.primario { background: var(--nero); color: var(--carta); border-color: var(--nero); }
+button.primario:hover:not(:disabled), .pulsante.primario:hover { background: var(--grigio-70); border-color: var(--grigio-70); }
+button:disabled { color: var(--grigio-50); border-color: var(--grigio-30); background: transparent; cursor: not-allowed; }
+button[aria-pressed="true"], .pulsante[aria-current="true"],
+button[aria-pressed="true"]:hover:not(:disabled) { background: var(--stato); color: var(--carta); border-color: var(--stato); }
+/* Regola: su un fondo arancio pieno il testo non è mai nero, è nel grigio della carta */
+:is(button[aria-pressed="true"], .pulsante[aria-current="true"], .schede-nav a[aria-current="page"]) * { color: inherit; }
+input[type="text"], input[type="number"], input[type="search"], select, textarea {
+  background: transparent; border: var(--bordo); border-radius: var(--raggio);
+  min-height: 38px; padding: 6px 10px;
+}
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--stato); outline-offset: 0; }
+select {
+  appearance: none; padding-right: 28px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--nero) 50%), linear-gradient(135deg, var(--nero) 50%, transparent 50%);
+  background-position: calc(100% - 15px) 50%, calc(100% - 10px) 50%; background-size: 5px 5px; background-repeat: no-repeat;
+}
+select option { color: var(--nero); background: var(--bianco); }
+::placeholder { color: var(--grigio-50); }
+input[type="range"] { accent-color: var(--nero); cursor: pointer; }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--stato); width: 16px; height: 16px; }
+input[type="color"] { background: transparent; border: var(--bordo); border-radius: var(--raggio); }
+.obbligatorio { border-color: var(--nero); }
+
+/* Gruppo di pulsanti a segmenti (bozza: .segmenti) */
+.segmenti > button { border-radius: 0; }
+.segmenti > button:first-child { border-radius: var(--raggio) 0 0 var(--raggio); }
+.segmenti > button:last-child { border-radius: 0 var(--raggio) var(--raggio) 0; }
+
+/* Voce dell'indice / faccetta: pillola (bozza: .voce) */
+button.pillola { border-width: 1px; border-radius: 999px; font-weight: var(--testo-peso); font-size: var(--didascalia-corpo); min-height: 0; }
+
+dialog::backdrop { background: color-mix(in srgb, var(--grigio-scuro) 75%, transparent); }
+dialog { border: var(--bordo); border-radius: var(--raggio-grande); color: var(--nero); background: var(--carta); }
+.interruttore { border: 1px solid var(--nero); border-radius: 999px; font-size: var(--didascalia-corpo); font-weight: var(--peso-evidenza); color: var(--nero); }
+.interruttore:hover { border-color: var(--stato); color: var(--stato); }
+.interruttore:has(input:checked):hover { color: var(--carta); }
+.interruttore:has(input:checked) { background: var(--nero); color: var(--carta); }
+.interruttore input[type="checkbox"] { accent-color: var(--nero); }
+.interruttore:has(input:checked) input[type="checkbox"] { accent-color: var(--carta); }
+
+/* ---------- Testata e menu delle sezioni (dalla bozza) ---------- */
+.cornice { border: var(--bordo); border-radius: var(--raggio-grande); }
+.testata-titolo a { text-decoration: none; }
+.schede-nav { border-bottom: var(--bordo); }
+.schede-nav a {
+  text-decoration: none; border: var(--bordo); border-bottom: 0; border-radius: var(--raggio) var(--raggio) 0 0;
+  font-weight: var(--peso-evidenza); font-size: 14px;
+}
+.schede-nav a:hover { color: var(--stato); }
+.schede-nav a[aria-current="page"] { background: var(--stato); color: var(--carta); border-color: transparent; } /* scheda attiva: niente filetto, testo nel grigio della carta */
+
+/* ---------- Sito: impaginazione della testata (dalla base.css dell'app) ---------- */
+:root { --margine: clamp(12px, 2.2vw, 28px); }
+main { padding: 16px var(--margine); }
+.testata { display: grid; gap: 10px; padding: var(--margine) var(--margine) 0; }
+.testata-titolo { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 24px; padding: 14px 16px; }
+.testata-titolo .t-testo { max-width: 24ch; text-align: right; }
+.schede-nav { display: flex; flex-wrap: wrap; margin-top: 6px; }
+.schede-nav a { padding: 9px 16px 8px; margin-right: -1.5px; }
+@media (max-width: 900px) { .testata-titolo .t-testo { text-align: left; } }
+.nascosto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

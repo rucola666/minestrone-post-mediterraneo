@@ -1,0 +1,126 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T12:22:57.331Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0700032164",
+    "codice_sistema": "ICCD5534978",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0700032164",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0700032164",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD5534978",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-07T18:49:04.792Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Atalanta e Meleagro a caccia del cinghiale calidonio (matrice)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "matrice (serie)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "matrice",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Personaggi: Meleagro; Atalanta. Figure: satiri. Animali: cinghiale; cane. Attività umane: caccia",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Greuter Mattheus",
+        "date": "1564-1566 ca. / 1638",
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/70442c170d8334805baceacc6f40684a"
+      }
+    ],
+    "datazione": {
+      "valore": "ca 1631-ca 1631",
+      "da": 1631,
+      "a": 1631,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà privata",
+    "soggetti_fonte": [
+      "Atalanta e Meleagro a caccia del cinghiale calidonio"
+    ],
+    "notizie_storiche": "L'opera cui si riferisce la matrice non è stata finora individuata nè sugli inventari, nè tra le sculture tuttora conservate",
+    "bibliografia": [
+      "bibliografia di confronto: Parigi P - 2001",
+      "Assini A - 2001"
+    ],
+    "luogo_conservazione": {
+      "valore": "Roma (RM)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "rame"
+    ],
+    "tecniche": [
+      "bulino"
+    ],
+    "materia_tecnica_testo": "rame/ bulino",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 991,
+      "altezza": 943,
+      "megapixel": 0.93,
+      "dpi_dichiarati": 96,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.4,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 928,
+      "altezza": 834,
+      "megapixel": 0.77,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 7.9,
+      "derivata_da": "img01"
+    },
+    {
+      "id": "img01-r02",
+      "formato": "png",
+      "larghezza": 396,
+      "altezza": 353,
+      "megapixel": 0.14,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 3.4,
+      "derivata_da": "img01"
+    }
+  ]
+}

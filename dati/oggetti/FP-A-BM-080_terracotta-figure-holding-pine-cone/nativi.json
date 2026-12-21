@@ -1,0 +1,78 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:25:45.349Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "BM",
+    "nome": "British Museum",
+    "id": "1904,1113.3",
+    "url": "https://www.britishmuseum.org/collection/object/G_1904-1113-3",
+    "diritti_immagini": "CC BY-NC-SA 4.0 where marked; see https://www.britishmuseum.org/terms-use/copyright-and-permissions",
+    "attribuzione": "British Museum",
+    "estratto_il": "2026-12-09T22:46:12.767Z"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Terracotta figure holding pine-cone",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Terracotta figure holding pine-cone.The middle part of a large figure of a male celebrant in a striding pose, modelled in the round, the head missing and much of the legs lost. He wears a short tunic with sleeves, tied at the waist, and holds a pine cone against his body with his left hand. His lowered right hand holds an uncertain object, perhaps a folded… wreath or cloth. The front of the figure appears to be intact, but there has been much modern patching with plaster at the back and possible overpainting. Hollow; two-piece mould. Micaceous brown Nile silt with a greybrown core. The figure seems to have been almost entirely painted black, over which was applied an off-white colour to show the tunic, leaving the arms and legs black. The legs and arms were then touched up in black paint, and a vertical stripe down the right side of the tunic was added, together with details of the V of the garment; the wreath or cloth is painted red, and there appears to be brown and grey paint on the pine cone.View more about description",
+      "origine": "catalogo"
+    },
+    "datazione": {
+      "valore": "3rdC BC-1stC BC",
+      "origine": "catalogo"
+    },
+    "periodo": {
+      "valore": "Ptolemaic (probably)",
+      "origine": "catalogo"
+    },
+    "cultura": {
+      "valore": "Ptolemaic (probably)",
+      "origine": "catalogo"
+    },
+    "inventario": "1904,1113.3",
+    "collezione": "British Museum, Greek and Roman",
+    "luogo_conservazione": {
+      "valore": "British Museum, Londra",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "figure",
+        "origine": "catalogo"
+      }
+    ]
+  },
+  "artefatto": {
+    "materiali": [
+      "terracotta"
+    ],
+    "dimensioni": {
+      "testo": "dimensions: Height: 18.70 centimetres (max)"
+    },
+    "tecniche": []
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 1914,
+      "altezza": 2500,
+      "megapixel": 4.79,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 21.2,
+      "derivata_da": null
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Peter Pauls",
+    "data": "2026-12-11T11:07:19.611Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "0900475920",
+    "codice_sistema": "ICCD8089929",
+    "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0900475920",
+    "uri_lod": "https://w3id.org/arco/resource/HistoricOrArtisticProperty/0900475920",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD8089929",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T22:47:00.127Z",
+    "categoria_fonte": "HistoricOrArtisticProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Dio Oro (stampa)",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "stampa (stampa di interpretazione, elemento d'insieme)",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "stampa stampa di interpretazione",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Soggetti profani",
+      "origine": "catalogo"
+    },
+    "autori": [
+      {
+        "nome": "Ferroverde Filippo - notizie 1615-1647",
+        "date": null,
+        "ruolo": "autore",
+        "uri": "https://w3id.org/arco/resource/Agent/55992b3d2880bb2c8f095211228a4c84"
+      }
+    ],
+    "datazione": {
+      "valore": "1615-1615",
+      "da": 1615,
+      "a": 1615,
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "dio Oro"
+    ],
+    "notizie_storiche": "La prima edizione di quest'opera con la quale s'identifica la personalità dell'autore Vincenzo Cartari, erudito emiliano nato nel 1531 e di cui si hanno notizie fino al 1569, apparve a Venezia nel 1556 con un titolo leggermente diverso: \" LE IMAGINI CON LA SPOSIZIONE DE I DEI DEGLI ANTICHI RACCOLTE PER VINCENZO CARTARI\". Per comprendere l'importanza e il successo che ebbe quest'opera nell'ambito della cultura tardo-rinascimentale prima e barocca poi, basterà ricordare che varie furono le edizioni italiane: sette a Venezia (1556, 1566, 1571, 1580, 1624, 1647, 1674) e quattro a Padova (1603, 1608, 1615, 16269),tra le quali compare anche la nostra edizione. La prima edizione illustrata dell'opera è quella veneziana del 1571 a cura dell'incisore Bolognino Zaltieri. Più tardi l'erudito e antiquario padovano Lorenzo Pignoria curò le edizioni padovane del 1615, 1626 e del 1647, inserendo aggiunte e commenti di maggiore documentazione iconografica rispetto (SEGUE IN OSSERVAZIONI:)",
+    "bibliografia": [
+      "Cartari V - 1987",
+      "Seznec J - 1953"
+    ],
+    "luogo_conservazione": {
+      "valore": "Siena (SI)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "carta"
+    ],
+    "tecniche": [
+      "xilografia"
+    ],
+    "materia_tecnica_testo": "carta/ xilografia",
+    "categoria": "storico-artistico",
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 674,
+      "altezza": 1024,
+      "megapixel": 0.69,
+      "dpi_dichiarati": 96,
+      "canali": 1,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 8.7,
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 450,
+      "altezza": 617,
+      "megapixel": 0.28,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 5.2,
+      "derivata_da": "img01"
+    }
+  ]
+}

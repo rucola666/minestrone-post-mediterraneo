@@ -1,0 +1,51 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "rucoletta",
+    "data": "2026-12-10T16:21:00.192Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Peacock sanmarco venice",
+      "origine": "calcolato"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Basilica di San Marco",
+      "origine": "utente"
+    },
+    "luogo_conservazione": {
+      "valore": "Venezia",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 736,
+      "altezza": 505,
+      "megapixel": 0.37,
+      "dpi_dichiarati": 72,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 6.2,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  }
+}

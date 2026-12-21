@@ -1,0 +1,93 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Francesco Palazzo",
+    "data": "2026-12-17T13:05:33.355Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "cartella"
+  },
+  "fonte": {
+    "tipo": "catalogo",
+    "sigla": "ICCD",
+    "nome": "Catalogo Generale dei Beni Culturali (ICCD)",
+    "id": "1200753631",
+    "codice_sistema": "ICCD11914345",
+    "url": "https://catalogo.beniculturali.it/detail/ArchaeologicalProperty/1200753631",
+    "uri_lod": "https://w3id.org/arco/resource/ArchaeologicalProperty/1200753631",
+    "url_pdf": "http://sigecweb.beniculturali.it/sigec/item/print/ICCD11914345",
+    "diritti_metadati": "CC BY 4.0",
+    "diritti_immagini": "Beni Culturali Standard (BCS)",
+    "attribuzione": "ICCD — Ministero della Cultura",
+    "estratto_il": "2026-12-09T23:05:56.259Z",
+    "categoria_fonte": "ArchaeologicalProperty"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Acheloo: maschera del dio in forma di testa di toro - sulla parte superiore del cranio…",
+      "origine": "catalogo"
+    },
+    "titoli_alternativi": [
+      {
+        "valore": "applique",
+        "origine": "catalogo"
+      }
+    ],
+    "tipologia": {
+      "valore": "applique",
+      "origine": "catalogo"
+    },
+    "descrizione": {
+      "valore": "Acheloo: maschera del dio in forma di testa di toro - sulla parte superiore del cranio alcune rughe della pelle pesante dell''animale - tre file di riccioli a chiocciola partenti da una riga in mezzo sulla fronte, due corna appuntite, barba lunga composta da singoli cordoncini, moustache attorcigliato; occhi in osso con iride di nastro di bronzo; il retro incavato ripete le linee esternei. Non ci sono tracce del fissaggio della protome su un mobile o altro oggetto",
+      "origine": "catalogo"
+    },
+    "condizione_giuridica": "proprietà Stato",
+    "soggetti_fonte": [
+      "applique"
+    ],
+    "luogo_conservazione": {
+      "valore": "Roma (RM)",
+      "origine": "catalogo"
+    }
+  },
+  "artefatto": {
+    "materiali": [
+      "bronzo",
+      "fusione a cera persa"
+    ],
+    "materia_tecnica_testo": "bronzo, fusione a cera persa",
+    "categoria": "archeologico",
+    "tecniche": [],
+    "dimensioni": {
+      "testo": null
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "jpeg",
+      "larghezza": 822,
+      "altezza": 1213,
+      "megapixel": 1,
+      "dpi_dichiarati": 903,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.3,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "jpeg",
+      "larghezza": 816,
+      "altezza": 1227,
+      "megapixel": 1,
+      "dpi_dichiarati": 903,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10.4,
+      "derivata_da": null
+    }
+  ]
+}

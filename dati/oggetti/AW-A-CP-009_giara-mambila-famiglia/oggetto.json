@@ -1,0 +1,83 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JFDEN8JEB3N9TAGBHSRZWY",
+  "uid_fusi": [],
+  "codice": "AW-A-CP-009",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Giara Mambila Famiglia",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 31,
+  "creato_il": "2026-12-11T11:57:00.969Z",
+  "modificato_il": "2026-12-11T15:13:39.257Z",
+  "modificato_da": "Aby Warburg",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1449,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1564,
+        "y": 219,
+        "w": 828,
+        "h": 1449
+      },
+      "uscita": {
+        "larghezza": 828,
+        "altezza": 1449,
+        "stampa_max_cm": 12.3
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "lavoro/img02.png",
+        "lato_lungo": 1364,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1513,
+        "y": 308,
+        "w": 845,
+        "h": 1364
+      },
+      "uscita": {
+        "larghezza": 845,
+        "altezza": 1364,
+        "stampa_max_cm": 11.5
+      }
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "lavoro/img03.png",
+        "lato_lungo": 1314,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 1505,
+        "y": 329,
+        "w": 823,
+        "h": 1314
+      },
+      "uscita": {
+        "larghezza": 823,
+        "altezza": 1314,
+        "stampa_max_cm": 11.1
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

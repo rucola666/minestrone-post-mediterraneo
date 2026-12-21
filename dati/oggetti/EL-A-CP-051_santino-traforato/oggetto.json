@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA1TZMQRZBDKYJJH3BJF07R2",
+  "uid_fusi": [],
+  "codice": "EL-A-CP-051",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "Santino traforato",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 21,
+  "creato_il": "2026-12-17T11:07:47.832Z",
+  "modificato_il": "2026-12-21T14:28:13.909Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 796,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 0,
+        "y": 0,
+        "w": 531,
+        "h": 796
+      },
+      "uscita": {
+        "larghezza": 531,
+        "altezza": 796,
+        "stampa_max_cm": 6.7
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9JC2A0J7SCBRXH1HZFT4QBY",
+  "uid_fusi": [],
+  "codice": "PP-A-ICCD-006",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Dalmatica in lino bianco, con applicazioni in gallone dorato",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1200201536-2"
+  ],
+  "revisione": 14,
+  "creato_il": "2026-12-11T10:58:30.052Z",
+  "modificato_il": "2026-12-21T14:47:20.318Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 768,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 519,
+        "altezza": 768,
+        "stampa_max_cm": 6.5
+      }
+    },
+    {
+      "id": "img02",
+      "master": {
+        "file": "originali/img02.jpg",
+        "lato_lungo": 768,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 766,
+        "altezza": 768,
+        "stampa_max_cm": 6.5
+      },
+      "ruolo": "principale"
+    },
+    {
+      "id": "img03",
+      "master": {
+        "file": "originali/img03.jpg",
+        "lato_lungo": 768,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 544,
+        "altezza": 768,
+        "stampa_max_cm": 6.5
+      }
+    },
+    {
+      "id": "img04",
+      "master": {
+        "file": "originali/img04.jpg",
+        "lato_lungo": 884,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 884,
+        "altezza": 768,
+        "stampa_max_cm": 7.5
+      }
+    },
+    {
+      "id": "img05",
+      "master": {
+        "file": "originali/img05.jpg",
+        "lato_lungo": 771,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 771,
+        "altezza": 768,
+        "stampa_max_cm": 6.5
+      }
+    },
+    {
+      "id": "img06",
+      "master": {
+        "file": "originali/img06.jpg",
+        "lato_lungo": 768,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 684,
+        "altezza": 768,
+        "stampa_max_cm": 6.5
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img02",
+    "quadrante": "silhouette-piena"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "formato": "cm-nativi/1",
+  "tipo": "ObjA",
+  "registrazione": {
+    "archivista": "Aby Warburg",
+    "data": "2026-12-11T10:46:29.576Z",
+    "app": "correnti-archivio@0.1.0",
+    "modo": "manuale"
+  },
+  "fonte": {
+    "tipo": "personale",
+    "sigla": "CP",
+    "nome": "Collezione privata"
+  },
+  "descrizione": {
+    "titolo": {
+      "valore": "Giara Mambila Capra",
+      "origine": "utente"
+    },
+    "datazione": {
+      "valore": "Seconda parte XX secolo",
+      "da": null,
+      "a": null,
+      "origine": "utente"
+    },
+    "luogo_rinvenimento": {
+      "valore": "Camerun",
+      "origine": "utente"
+    },
+    "cultura": {
+      "valore": "Mambila",
+      "origine": "utente"
+    },
+    "descrizione": {
+      "valore": "Questa anfora è un ottimo esempio della tradizione del popolo Mambila di produrre recipienti in terracotta nella regione del Grassland.\n\nTra i Mambila, queste giare sono chiamate 'adep' o 'kike' e spesso portano attributi spirituali.\n\nQuesta giara particolare utilizza caratteristiche femminili: ha una bocca triangolare che assomiglia a quella di una rana e dei punti incisi sopra la testa.\n\nL'espressività esagerata dell'arte Mambila è così sostenuta da un dinamismo visivo basato su un movimento sinusoidale: gli occhi sembrano fuoriuscire dalla cavità orbitale concava che fa eco alla parte superiore, creando un gioco di curve e contro-curve che è supportato dalla rotondità del suo corpo e dalla finezza del suo collo.",
+      "origine": "utente"
+    }
+  },
+  "immagini": [
+    {
+      "id": "img01",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img02",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img03",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null
+    },
+    {
+      "id": "img04",
+      "formato": "png",
+      "larghezza": 3840,
+      "altezza": 2088,
+      "megapixel": 8.02,
+      "dpi_dichiarati": 96,
+      "canali": 4,
+      "data_ripresa": null,
+      "qualita": "alta",
+      "stampa_max_cm": 32.5,
+      "derivata_da": null
+    }
+  ],
+  "artefatto": {
+    "materiali": [
+      "terracotta",
+      "ceramica"
+    ],
+    "tecniche": [],
+    "dimensioni": {
+      "testo": "altezza 29 cm, largezza 16 cm, profondità 16cm"
+    }
+  }
+}

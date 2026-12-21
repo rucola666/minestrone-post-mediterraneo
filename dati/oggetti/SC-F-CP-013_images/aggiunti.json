@@ -1,0 +1,19 @@
+{
+  "formato": "cm-aggiunti/1",
+  "oggetto": {},
+  "immagini": {
+    "img01": {
+      "soggetti": [
+        "persona",
+        "cavallo"
+      ],
+      "tema": [
+        "politica"
+      ],
+      "evoca": [
+        "potere",
+        "condottiere"
+      ]
+    }
+  }
+}

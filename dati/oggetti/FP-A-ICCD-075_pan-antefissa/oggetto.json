@@ -1,0 +1,41 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01MA224EPZ76QD8VCYNKNQCJ3S",
+  "uid_fusi": [],
+  "codice": "FP-A-ICCD-075",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": "ObjA",
+  "titolo": "Pan (antefissa)",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [
+    "iccd:1600017945"
+  ],
+  "revisione": 12,
+  "creato_il": "2026-12-17T13:12:45.535Z",
+  "modificato_il": "2026-12-17T13:15:53.556Z",
+  "modificato_da": "Francesco Palazzo",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "originali/img01.jpg",
+        "lato_lungo": 1024,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 871,
+        "altezza": 1024,
+        "stampa_max_cm": 8.7
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}

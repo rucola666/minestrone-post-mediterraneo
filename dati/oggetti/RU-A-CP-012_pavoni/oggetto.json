@@ -1,0 +1,45 @@
+{
+  "formato": "cm-oggetto/1",
+  "uid": "01M9GCGAJ9TFXKWRMXVH06NP5C",
+  "uid_fusi": [],
+  "codice": "RU-A-CP-012",
+  "codici_precedenti": [],
+  "tipo": "ObjA",
+  "tipo_confermato": true,
+  "tipo_proposto": null,
+  "titolo": "pavoni",
+  "stato": "registrato",
+  "passo": "d",
+  "chiavi_fonte": [],
+  "revisione": 16,
+  "creato_il": "2026-12-10T16:27:40.489Z",
+  "modificato_il": "2026-12-21T04:21:44.588Z",
+  "modificato_da": "Rucoletta",
+  "app": "correnti-archivio@0.1.0",
+  "immagini": [
+    {
+      "id": "img01",
+      "ruolo": "principale",
+      "master": {
+        "file": "lavoro/img01.png",
+        "lato_lungo": 1646,
+        "ridotto": false
+      },
+      "inquadratura": {
+        "x": 333,
+        "y": 1248,
+        "w": 1646,
+        "h": 1561
+      },
+      "uscita": {
+        "larghezza": 1646,
+        "altezza": 1561,
+        "stampa_max_cm": 13.9
+      }
+    }
+  ],
+  "copertina": {
+    "immagine": "img01",
+    "quadrante": "silhouette-piena"
+  }
+}
