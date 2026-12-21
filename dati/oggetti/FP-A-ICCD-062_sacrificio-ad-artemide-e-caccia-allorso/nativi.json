@@ -68,8 +68,20 @@
       "data_ripresa": null,
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 1186,
+      "altezza": 814,
+      "megapixel": 0.97,
+      "dpi_dichiarati": 136,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "media",
+      "stampa_max_cm": 10,
+      "derivata_da": "img01"
     }
   ]
 }

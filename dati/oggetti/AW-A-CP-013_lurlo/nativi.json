@@ -48,8 +48,20 @@
       "data_ripresa": null,
       "qualita": "alta",
       "stampa_max_cm": 32.4,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 768,
+      "altezza": 986,
+      "megapixel": 0.76,
+      "dpi_dichiarati": 96,
+      "canali": 3,
+      "data_ripresa": null,
+      "qualita": "bassa",
+      "stampa_max_cm": 8.3,
+      "derivata_da": "img01"
     }
   ],
   "artefatto": {

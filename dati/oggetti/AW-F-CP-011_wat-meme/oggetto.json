@@ -11,24 +11,30 @@
   "stato": "registrato",
   "passo": "d",
   "chiavi_fonte": [],
-  "revisione": 13,
+  "revisione": 15,
   "creato_il": "2026-12-11T14:59:40.022Z",
-  "modificato_il": "2026-12-11T15:13:14.013Z",
-  "modificato_da": "Aby Warburg",
+  "modificato_il": "2026-12-21T04:13:35.277Z",
+  "modificato_da": "Rucoletta",
   "app": "correnti-archivio@0.1.0",
   "immagini": [
     {
       "id": "img01",
       "ruolo": "principale",
       "master": {
-        "file": "originali/img01.jpg",
-        "lato_lungo": 602,
+        "file": "lavoro/img01.png",
+        "lato_lungo": 475,
         "ridotto": false
       },
+      "inquadratura": {
+        "x": 82,
+        "y": 33,
+        "w": 475,
+        "h": 368
+      },
       "uscita": {
-        "larghezza": 602,
-        "altezza": 401,
-        "stampa_max_cm": 5.1
+        "larghezza": 475,
+        "altezza": 368,
+        "stampa_max_cm": 4
       }
     }
   ],

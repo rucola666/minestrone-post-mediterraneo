@@ -13,15 +13,14 @@
   "chiavi_fonte": [
     "iccd:1200201536-2"
   ],
-  "revisione": 12,
+  "revisione": 14,
   "creato_il": "2026-12-11T10:58:30.052Z",
-  "modificato_il": "2026-12-11T14:41:45.038Z",
-  "modificato_da": "Peter Pauls",
+  "modificato_il": "2026-12-21T14:47:20.318Z",
+  "modificato_da": "Rucoletta",
   "app": "correnti-archivio@0.1.0",
   "immagini": [
     {
       "id": "img01",
-      "ruolo": "principale",
       "master": {
         "file": "originali/img01.jpg",
         "lato_lungo": 768,
@@ -44,7 +43,8 @@
         "larghezza": 766,
         "altezza": 768,
         "stampa_max_cm": 6.5
-      }
+      },
+      "ruolo": "principale"
     },
     {
       "id": "img03",
@@ -100,7 +100,7 @@
     }
   ],
   "copertina": {
-    "immagine": "img01",
+    "immagine": "img02",
     "quadrante": "silhouette-piena"
   }
 }

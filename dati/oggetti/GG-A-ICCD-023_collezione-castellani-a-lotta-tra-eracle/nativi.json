@@ -74,8 +74,7 @@
       "data_ripresa": null,
       "qualita": "bassa",
       "stampa_max_cm": 6.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img02",
@@ -88,8 +87,7 @@
       "data_ripresa": null,
       "qualita": "bassa",
       "stampa_max_cm": 6.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03",
@@ -102,8 +100,7 @@
       "data_ripresa": null,
       "qualita": "bassa",
       "stampa_max_cm": 6.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     }
   ]
 }

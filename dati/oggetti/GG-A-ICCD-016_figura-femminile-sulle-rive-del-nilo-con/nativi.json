@@ -90,8 +90,20 @@
       "data_ripresa": "2014-01-21T15:02:45",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
+    },
+    {
+      "id": "img01-r01",
+      "formato": "png",
+      "larghezza": 665,
+      "altezza": 601,
+      "megapixel": 0.4,
+      "dpi_dichiarati": 300,
+      "canali": 3,
+      "data_ripresa": "2014-01-21T15:02:45",
+      "qualita": "bassa",
+      "stampa_max_cm": 5.6,
+      "derivata_da": "img01"
     }
   ]
 }

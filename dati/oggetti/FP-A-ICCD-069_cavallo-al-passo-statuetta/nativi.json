@@ -97,8 +97,7 @@
       "data_ripresa": "2012-12-04T12:10:46",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img02",
@@ -111,8 +110,7 @@
       "data_ripresa": null,
       "qualita": "media",
       "stampa_max_cm": 8.7,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03",
@@ -125,8 +123,7 @@
       "data_ripresa": "2012-12-04T12:06:25",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img04",
@@ -139,8 +136,7 @@
       "data_ripresa": "2012-12-04T12:07:13",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img05",
@@ -153,8 +149,7 @@
       "data_ripresa": "2012-12-04T12:08:25",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img06",
@@ -167,8 +162,7 @@
       "data_ripresa": "2012-12-04T12:09:06",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     }
   ]
 }

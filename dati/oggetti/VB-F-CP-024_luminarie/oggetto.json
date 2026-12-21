@@ -11,15 +11,14 @@
   "stato": "registrato",
   "passo": "d",
   "chiavi_fonte": [],
-  "revisione": 14,
+  "revisione": 17,
   "creato_il": "2026-12-11T15:06:38.598Z",
-  "modificato_il": "2026-12-11T15:23:53.596Z",
-  "modificato_da": "vitamina_B",
+  "modificato_il": "2026-12-21T04:32:22.164Z",
+  "modificato_da": "Rucoletta",
   "app": "correnti-archivio@0.1.0",
   "immagini": [
     {
       "id": "img01",
-      "ruolo": "principale",
       "master": {
         "file": "originali/img01.jpg",
         "lato_lungo": 990,
@@ -30,10 +29,31 @@
         "altezza": 660,
         "stampa_max_cm": 8.4
       }
+    },
+    {
+      "id": "img01-r01",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 243,
+        "y": 64,
+        "w": 518,
+        "h": 486
+      },
+      "master": {
+        "file": "lavoro/img01-r01.png",
+        "lato_lungo": 518,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 518,
+        "altezza": 486,
+        "stampa_max_cm": 4.4
+      },
+      "ruolo": "principale"
     }
   ],
   "copertina": {
-    "immagine": "img01",
+    "immagine": "img01-r01",
     "quadrante": "silhouette-piena"
   }
 }

@@ -98,8 +98,7 @@
       "data_ripresa": "2011-05-26T08:14:43",
       "qualita": "media",
       "stampa_max_cm": 9.2,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03",
@@ -112,8 +111,7 @@
       "data_ripresa": "2011-05-27T10:20:11",
       "qualita": "media",
       "stampa_max_cm": 16.6,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03-r01",

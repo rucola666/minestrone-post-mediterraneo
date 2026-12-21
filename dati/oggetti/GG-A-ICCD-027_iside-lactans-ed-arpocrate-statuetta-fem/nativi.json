@@ -82,8 +82,7 @@
       "data_ripresa": "2022-10-25T14:25:56",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img02",
@@ -96,8 +95,7 @@
       "data_ripresa": "2022-10-25T14:28:09",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03",
@@ -110,8 +108,7 @@
       "data_ripresa": "2022-10-25T14:22:52",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img04",
@@ -124,8 +121,7 @@
       "data_ripresa": "2022-10-25T14:24:39",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img05",
@@ -138,8 +134,7 @@
       "data_ripresa": "2022-10-25T14:28:43",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img06",
@@ -152,8 +147,7 @@
       "data_ripresa": "2022-10-25T14:29:59",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img07",
@@ -166,8 +160,7 @@
       "data_ripresa": "2022-10-25T14:27:03",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img08",
@@ -180,8 +173,7 @@
       "data_ripresa": "2022-10-25T14:27:30",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img09",
@@ -194,8 +186,7 @@
       "data_ripresa": "2022-10-25T14:21:25",
       "qualita": "media",
       "stampa_max_cm": 10.8,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     }
   ]
 }

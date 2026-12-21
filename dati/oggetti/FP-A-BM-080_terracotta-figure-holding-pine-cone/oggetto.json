@@ -13,24 +13,30 @@
   "chiavi_fonte": [
     "bm:1904,1113.3"
   ],
-  "revisione": 12,
+  "revisione": 14,
   "creato_il": "2026-12-17T13:25:45.349Z",
-  "modificato_il": "2026-12-17T13:28:10.265Z",
-  "modificato_da": "Francesco Palazzo",
+  "modificato_il": "2026-12-21T05:22:23.660Z",
+  "modificato_da": "Rucoletta",
   "app": "correnti-archivio@0.1.0",
   "immagini": [
     {
       "id": "img01",
       "ruolo": "principale",
       "master": {
-        "file": "originali/img01.jpg",
-        "lato_lungo": 2500,
+        "file": "lavoro/img01.png",
+        "lato_lungo": 2175,
         "ridotto": false
       },
+      "inquadratura": {
+        "x": 85,
+        "y": 150,
+        "w": 1595,
+        "h": 2175
+      },
       "uscita": {
-        "larghezza": 1914,
-        "altezza": 2500,
-        "stampa_max_cm": 21.2
+        "larghezza": 1595,
+        "altezza": 2175,
+        "stampa_max_cm": 18.4
       }
     }
   ],

@@ -42,8 +42,7 @@
       "data_ripresa": null,
       "qualita": "alta",
       "stampa_max_cm": 32.5,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img02",
@@ -56,8 +55,7 @@
       "data_ripresa": null,
       "qualita": "alta",
       "stampa_max_cm": 32.5,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img03",
@@ -70,8 +68,7 @@
       "data_ripresa": null,
       "qualita": "alta",
       "stampa_max_cm": 32.5,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     },
     {
       "id": "img04",
@@ -84,8 +81,7 @@
       "data_ripresa": null,
       "qualita": "alta",
       "stampa_max_cm": 32.5,
-      "derivata_da": null,
-      "gps": null
+      "derivata_da": null
     }
   ],
   "artefatto": {

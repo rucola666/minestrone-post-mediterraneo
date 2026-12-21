@@ -11,15 +11,14 @@
   "stato": "registrato",
   "passo": "d",
   "chiavi_fonte": [],
-  "revisione": 26,
+  "revisione": 29,
   "creato_il": "2026-12-11T15:15:47.970Z",
-  "modificato_il": "2026-12-17T09:14:16.191Z",
+  "modificato_il": "2026-12-21T04:37:50.475Z",
   "modificato_da": "Rucoletta",
   "app": "correnti-archivio@0.1.0",
   "immagini": [
     {
       "id": "img01",
-      "ruolo": "principale",
       "master": {
         "file": "originali/img01.jpg",
         "lato_lungo": 3822,
@@ -30,10 +29,31 @@
         "altezza": 3822,
         "stampa_max_cm": 32.4
       }
+    },
+    {
+      "id": "img01-r01",
+      "derivata_da": "img01",
+      "ritaglio": {
+        "x": 1181,
+        "y": 1771,
+        "w": 768,
+        "h": 986
+      },
+      "master": {
+        "file": "lavoro/img01-r01.png",
+        "lato_lungo": 986,
+        "ridotto": false
+      },
+      "uscita": {
+        "larghezza": 768,
+        "altezza": 986,
+        "stampa_max_cm": 8.3
+      },
+      "ruolo": "principale"
     }
   ],
   "copertina": {
-    "immagine": "img01",
+    "immagine": "img01-r01",
     "quadrante": "silhouette-piena"
   }
 }

@@ -13,37 +13,49 @@
   "chiavi_fonte": [
     "iccd:1500569926"
   ],
-  "revisione": 14,
+  "revisione": 18,
   "creato_il": "2026-12-17T13:09:39.263Z",
-  "modificato_il": "2026-12-17T13:12:28.203Z",
-  "modificato_da": "Francesco Palazzo",
+  "modificato_il": "2026-12-21T03:57:56.101Z",
+  "modificato_da": "Rucoletta",
   "app": "correnti-archivio@0.1.0",
   "immagini": [
     {
       "id": "img02",
       "master": {
-        "file": "originali/img02.jpg",
-        "lato_lungo": 1920,
+        "file": "lavoro/img02.png",
+        "lato_lungo": 989,
         "ridotto": false
       },
       "ruolo": "principale",
+      "inquadratura": {
+        "x": 1060,
+        "y": 108,
+        "w": 811,
+        "h": 989
+      },
       "uscita": {
-        "larghezza": 1920,
-        "altezza": 1280,
-        "stampa_max_cm": 16.3
+        "larghezza": 811,
+        "altezza": 989,
+        "stampa_max_cm": 8.4
       }
     },
     {
       "id": "img03",
       "master": {
-        "file": "originali/img03.jpg",
-        "lato_lungo": 1920,
+        "file": "lavoro/img03.png",
+        "lato_lungo": 1539,
         "ridotto": false
+      },
+      "inquadratura": {
+        "x": 0,
+        "y": 156,
+        "w": 1280,
+        "h": 1539
       },
       "uscita": {
         "larghezza": 1280,
-        "altezza": 1920,
-        "stampa_max_cm": 16.3
+        "altezza": 1539,
+        "stampa_max_cm": 13
       }
     }
   ],
